@@ -15,8 +15,8 @@ const AquarellLips = () => {
     '/aquarell-lips-ergebnis.jpg',
     '/aquarell-lips-vorher-nachher.jpg',
     '/aquarell-lips-detail.jpg',
-    '/aquarell-lips-behandlung.jpg',
-    '/aquarell-lips-resultat.jpg',
+    '/aquarell-lips-behandlung.webp',
+    '/aquarell-lips-resultat.webp',
   ];
 
   const photoGallery = (
@@ -49,7 +49,7 @@ const AquarellLips = () => {
           description={language === 'de' ? 'Klassisch oder Volumentechnik' : language === 'ru' ? 'Классика или объём' : 'Класика або об\'єм'}
           icon={Sparkles}
           href="/services/wimpernverlaengerung"
-          image="/wimpernverlaengerung-ergebnis-muenchen.png"
+          image="/wimpernverlaengerung-ergebnis-muenchen-opt.webp"
         />
       </div>
     </div>

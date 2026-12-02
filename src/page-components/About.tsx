@@ -17,7 +17,7 @@ const About = () => {
         <div
           className="absolute inset-0"
           style={{
-            backgroundImage: 'url(/renew-biorepair-pro-maske.png)',
+            backgroundImage: 'url(/renew-biorepair-pro-maske.webp)',
             backgroundSize: 'cover',
             backgroundPosition: 'center center',
             backgroundRepeat: 'no-repeat',
@@ -179,7 +179,7 @@ const About = () => {
             </div>
             <div className="relative h-[400px] md:h-[500px] overflow-hidden rounded-2xl">
               <Image
-                src="/natalia-studio-arbeit.png"
+                src="/natalia-studio-arbeit.webp"
                 alt="Natalia - Studio work"
                 fill
                 className="object-cover hover:scale-105 transition-transform duration-700"
@@ -188,7 +188,7 @@ const About = () => {
             </div>
             <div className="relative h-[400px] md:h-[500px] overflow-hidden rounded-2xl">
               <Image
-                src="/natalia-kosmetik-behandlung.png"
+                src="/natalia-kosmetik-behandlung.webp"
                 alt="Natalia - Treatment"
                 fill
                 className="object-cover hover:scale-105 transition-transform duration-700"

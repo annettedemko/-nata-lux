@@ -19,8 +19,8 @@ const Professional = () => {
         : language === 'ru'
         ? "Освежающий увлажняющий лосьон"
         : "Освіжальний зволожувальний лосьйон",
-      image: "/Renew/renew-professional-hydrofresh-lotion.png",
-      hoverImage: "/Renew/renew-professional-hydrofresh-lotion-detail.png",
+      image: "/Renew/renew-professional-hydrofresh-lotion.webp",
+      hoverImage: "/Renew/renew-professional-hydrofresh-lotion-detail.webp",
       variants: [{ volume: "250ml" }, { volume: "500ml" }],
       fitContain: true,
       hoverFitContain: true
@@ -34,7 +34,7 @@ const Professional = () => {
         ? "Профессиональное очищающее средство для всех типов кожи"
         : "Професійний очищувальний засіб для всіх типів шкіри",
       image: "/Renew/renew-professional-dermakey-cleanser.webp",
-      hoverImage: "/Renew/renew-professional-dermakey-cleanser-detail.png",
+      hoverImage: "/Renew/renew-professional-dermakey-cleanser-detail.webp",
       variants: [{ volume: "250ml" }, { volume: "500ml" }],
       hoverFitContain: true
     },
@@ -70,7 +70,7 @@ const Professional = () => {
         ? "Восстанавливающий крем для поврежденной кожи"
         : "Відновлювальний крем для пошкодженої шкіри",
       image: "/Renew/renew-professional-skin-recover-cream.png",
-      hoverImage: "/Renew/renew-professional-skin-recover-cream-detail.png",
+      hoverImage: "/Renew/renew-professional-skin-recover-cream-detail.webp",
       variants: [{ volume: "100ml" }, { volume: "250ml" }],
       fitContain: true
     },
@@ -94,7 +94,7 @@ const Professional = () => {
         ? "Успокаивающий гель с алоэ вера для раздраженной кожи"
         : "Заспокійливий гель з алое вера для подразненої шкіри",
       image: "/Renew/renew-professional-aloevend-gel.webp",
-      hoverImage: "/Renew/renew-professional-aloevend-gel-detail.png",
+      hoverImage: "/Renew/renew-professional-aloevend-gel-detail.webp",
       variants: [{ volume: "100ml" }, { volume: "250ml" }],
       fitContain: true,
       hoverFitContain: true
@@ -118,7 +118,7 @@ const Professional = () => {
       <ProductLineSchema lineName="Professional" products={products.map(p => ({ name: p.name, image: p.image }))} />
       <div className="fixed inset-0 z-0">
         <Image
-          src="/renew-kosmetik-shop-hintergrund.png"
+          src="/renew-kosmetik-shop-hintergrund.webp"
           alt="Background"
           fill
           priority

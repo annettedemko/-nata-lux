@@ -9,7 +9,7 @@ import { ServiceCard } from '@/components/ServiceCard';
 const WimpernAugenbrauenLaminierung = () => {
   const { language } = useLanguage();
 
-  const galleryImages = ['/wimpern-laminierung-muenchen.jpg', '/wimpernverlaengerung-volume-muenchen.jpg', '/augenbrauen-laminierung-muenchen.jpg', '/wimpern-laminierung-ergebnis.jpg'];
+  const galleryImages = ['/wimpern-laminierung-muenchen.jpg', '/wimpernverlaengerung-volume-muenchen.jpg', '/augenbrauen-laminierung-muenchen.jpg', '/wimpern-laminierung-ergebnis.webp'];
 
   const photoGallery = (
     <PremiumGallery images={galleryImages} />
@@ -27,7 +27,7 @@ const WimpernAugenbrauenLaminierung = () => {
           description={language === 'de' ? 'Klassisch oder Volumentechnik' : language === 'ru' ? 'Классика или объём' : 'Класика або об\'єм'}
           icon={Sparkles}
           href="/services/wimpernverlaengerung"
-          image="/wimpernverlaengerung-ergebnis-muenchen.png"
+          image="/wimpernverlaengerung-ergebnis-muenchen-opt.webp"
         />
         <ServiceCard
           title="Powder Brows"

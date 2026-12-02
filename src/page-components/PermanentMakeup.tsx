@@ -32,14 +32,14 @@ const PermanentMakeup = () => {
       description: t('pmu.eyeliner.desc'),
       icon: Eye,
       href: '/services/wimpernkranz',
-      image: '/wimpernkranz-ergebnis.jpeg',
+      image: '/wimpernkranz-ergebnis.webp',
     },
     {
       title: t('pmu.removal'),
       description: t('pmu.removal.desc'),
       icon: Eraser,
       href: '/services/pmu-remover',
-      image: '/pmu-remover-behandlung.jpg',
+      image: '/pmu-remover-behandlung.webp',
     },
   ];
 

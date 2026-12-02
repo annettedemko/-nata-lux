@@ -13,8 +13,8 @@ const RFVakuum = () => {
   // Schema section
   const SchemaSection = () => (
     <ProcedureSchema
-      germanImages={['/rf-vakuum-zertifikat-muenchen.jpg']}
-      russianImages={['/rf-vakuum-ergebnis.jpg']}
+      germanImages={['/rf-vakuum-zertifikat-muenchen.webp']}
+      russianImages={['/rf-vakuum-ergebnis.webp']}
       altTextGerman="RF-Vakuum Schema"
       altTextRussian="Схема RF-вакуум"
       scale={0.5}
@@ -25,7 +25,7 @@ const RFVakuum = () => {
   const AdditionalSections = () => (
     <>
       <PremiumGallery
-        images={['/apparative-massage-geraet.png', '/rf-vakuum-geraet-muenchen.png', '/renew-rf-vakuum-vorher.webp', '/renew-professional-konzentrat.webp', '/renew-rf-vakuum-ergebnis.webp', '/renew-rf-vakuum-nachher.webp', '/renew-rf-vakuum-detail.webp', '/renew-rf-vakuum-behandlung.webp']}
+        images={['/apparative-massage-geraet.webp', '/rf-vakuum-geraet-muenchen.webp', '/renew-rf-vakuum-vorher.webp', '/renew-professional-konzentrat.webp', '/renew-rf-vakuum-ergebnis.webp', '/renew-rf-vakuum-nachher.webp', '/renew-rf-vakuum-detail.webp', '/renew-rf-vakuum-behandlung.webp']}
         title={language === 'de' ? 'Unsere Arbeiten' : language === 'ru' ? 'Наши работы' : 'Наші роботи'}
       />
       <div className="mt-12">
@@ -38,7 +38,7 @@ const RFVakuum = () => {
             description={language === 'de' ? 'Ultraschall zur Unterstützung der Körperformung' : language === 'ru' ? 'Ультразвук для моделирования фигуры' : 'Ультразвук для моделювання фігури'}
             icon={Waves}
             href="/services/koerperbehandlungen/kavitation"
-            image="/rf-vakuum-koerperbehandlung-muenchen.jpg"
+            image="/rf-vakuum-koerperbehandlung-muenchen.webp"
           />
           <ServiceCard
             title="RF-Lifting"

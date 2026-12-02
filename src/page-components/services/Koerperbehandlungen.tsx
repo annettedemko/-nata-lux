@@ -17,7 +17,7 @@ const Koerperbehandlungen = () => {
         : 'Радіочастоти з вакуумом для більш підтягнутої та гладкої шкіри',
       icon: Star,
       href: '/services/koerperbehandlungen/rf-vakuum',
-      image: '/rf-vakuum-koerperbehandlung-muenchen.jpg',
+      image: '/rf-vakuum-koerperbehandlung-muenchen.webp',
     },
     {
       title: language === 'de' ? 'Kavitation' : language === 'ru' ? 'Кавитация' : 'Кавітація',

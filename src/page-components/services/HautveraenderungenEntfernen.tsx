@@ -18,7 +18,7 @@ const HautveraenderungenEntfernen = () => {
         <div className="text-center">
           <div className="relative aspect-square rounded-xl overflow-hidden mb-2">
             <Image
-              src="/hautveraenderungen-entfernen-vorher.jpeg"
+              src="/hautveraenderungen-entfernen-vorher.webp"
               alt={language === 'de' ? 'Vorher' : language === 'ru' ? 'До' : 'До'}
               fill
               className="object-cover"
@@ -30,7 +30,7 @@ const HautveraenderungenEntfernen = () => {
         <div className="text-center">
           <div className="relative aspect-square rounded-xl overflow-hidden mb-2">
             <Image
-              src="/hautveraenderungen-entfernen-nachher.jpeg"
+              src="/hautveraenderungen-entfernen-nachher.webp"
               alt={language === 'de' ? 'Nachher' : language === 'ru' ? 'После' : 'После'}
               fill
               className="object-cover"

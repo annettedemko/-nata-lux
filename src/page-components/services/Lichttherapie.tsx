@@ -11,8 +11,8 @@ const Lichttherapie = () => {
   // Schema section with 2 images
   const SchemaSection = () => (
     <ProcedureSchema
-      germanImages={['/biostrom-zertifikat-muenchen.jpg', '/lichttherapie-zertifikat-muenchen.jpg']}
-      russianImages={['/biostrom-lichttherapie.jpg', '/lichttherapie-led-muenchen.jpeg']}
+      germanImages={['/biostrom-zertifikat-muenchen.webp', '/lichttherapie-zertifikat-muenchen.jpg']}
+      russianImages={['/biostrom-lichttherapie.webp', '/lichttherapie-led-muenchen.jpeg']}
       altTextGerman="LED-Lichttherapie Schema"
       altTextRussian="Схема LED-светотерапии"
       scale={0.5}

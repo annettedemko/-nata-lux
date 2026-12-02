@@ -16,7 +16,7 @@ const Laser = () => {
   const [selectedImage, setSelectedImage] = useState<number | null>(null);
   const { isDialogOpen, openDikidi, closeDialog } = useDikidiConsent();
 
-  const galleryImages = ['/laser-galerie-muenchen.png', '/laser-haarentfernung-muenchen.jpg', '/dioden-laser-behandlung-muenchen.jpg', '/alexandrit-laser-muenchen.jpg', '/laser-haarentfernung-beine-muenchen.jpg'];
+  const galleryImages = ['/laser-galerie-muenchen.webp', '/laser-haarentfernung-muenchen.webp', '/dioden-laser-behandlung-muenchen.webp', '/alexandrit-laser-muenchen.webp', '/laser-haarentfernung-beine-muenchen.webp'];
 
   const openLightbox = (index: number) => setSelectedImage(index);
   const closeLightbox = () => setSelectedImage(null);
@@ -581,9 +581,9 @@ const Laser = () => {
             </h2>
           </motion.div>
           <ProcedureSchema
-            germanImages={['/laser-zertifikat-muenchen.png']}
-            russianImages={['/laser-behandlungsraum-muenchen.png']}
-            ukrainianImages={['/laser-behandlungsraum-muenchen.png']}
+            germanImages={['/laser-zertifikat-muenchen.webp']}
+            russianImages={['/laser-behandlungsraum-muenchen.webp']}
+            ukrainianImages={['/laser-behandlungsraum-muenchen.webp']}
             altTextGerman="Laser-Haarentfernung Behandlungsablauf"
             altTextRussian="Схема лазерной эпиляции"
             altTextUkrainian="Схема лазерної епіляції"

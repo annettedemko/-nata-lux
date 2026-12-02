@@ -70,7 +70,7 @@ const Aqualia = () => {
         ? "Feuchtigkeitscreme verleiht der Haut sofort Ausstrahlung und gesundes Aussehen. Erhält den Feuchtigkeitshaushalt, stellt Barriereeigenschaften wieder her, verbessert die Durchblutung. SPF 25"
         : language === 'ru' ? "Увлажняющий крем мгновенно придает коже сияние и здоровый вид. Поддерживает баланс увлажненности, восстанавливает барьерные свойства эпидермиса, улучшает кровообращение. SPF 25"
         : "Зволожувальний крем миттєво надає шкірі сяйво та здоровий вигляд. Підтримує баланс зволоженості, відновлює бар'єрні властивості епідермісу, покращує кровообіг. SPF 25",
-      image: "/Renew/renew-aqualia-produkt-6.png",
+      image: "/Renew/renew-aqualia-produkt-6.webp",
       hoverImage: "/Renew/renew-aqualia-produkt-6-detail.jpeg",
       variants: [{ volume: "50ml" }, { volume: "250ml" }],
       fitContain: true
@@ -104,7 +104,7 @@ const Aqualia = () => {
       <ProductLineSchema lineName="Aqualia" products={products.map(p => ({ name: p.name, image: p.image }))} />
       <div className="fixed inset-0 z-0">
         <Image
-          src="/renew-kosmetik-shop-hintergrund.png"
+          src="/renew-kosmetik-shop-hintergrund.webp"
           alt="Background"
           fill
           priority

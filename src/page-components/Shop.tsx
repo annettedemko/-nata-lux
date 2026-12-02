@@ -27,7 +27,7 @@ const Shop = () => {
         ? "Premium Anti-Aging mit Gold und Peptiden"
         : language === 'ru' ? "Премиум антивозрастной уход с золотом и пептидами"
         : "Преміум антивіковий догляд із золотом та пептидами",
-      image: "/Renew/renew-shop-golden-age-vorschau.jpg",
+      image: "/Renew/renew-shop-golden-age-vorschau.webp",
       link: "/shop/renew/golden-age",
       lines: ["Golden Age"]
     },
@@ -49,7 +49,7 @@ const Shop = () => {
         ? "Intensive Zellerneuerung"
         : language === 'ru' ? "Интенсивное обновление клеток"
         : "Інтенсивне оновлення клітин",
-      image: "/Renew/renew-shop-retinol-vorschau.jpg",
+      image: "/Renew/renew-shop-retinol-vorschau.webp",
       link: "/shop/renew/retinol",
       lines: ["Retinol"]
     },
@@ -60,7 +60,7 @@ const Shop = () => {
         ? "Professionelle Meso-Konzentrate"
         : language === 'ru' ? "Профессиональные мезо-концентраты"
         : "Професійні мезо-концентрати",
-      image: "/Renew/renew-shop-biorepair-pro-vorschau.jpg",
+      image: "/Renew/renew-shop-biorepair-pro-vorschau.webp",
       link: "/shop/renew/biorepair-pro",
       lines: ["Biorepair Pro"]
     },
@@ -93,7 +93,7 @@ const Shop = () => {
         ? "Professionelle Peelings für Hauterneuerung"
         : language === 'ru' ? "Профессиональные пилинги для обновления кожи"
         : "Професійні пілінги для оновлення шкіри",
-      image: "/Renew/renew-shop-masken-vorschau.jpg",
+      image: "/Renew/renew-shop-masken-vorschau.webp",
       link: "/shop/renew/peelings",
       lines: ["Peelings"]
     },
@@ -115,7 +115,7 @@ const Shop = () => {
         ? "Gele und Cremes für die tägliche Pflege"
         : language === 'ru' ? "Гели и кремы для ежедневного ухода"
         : "Гелі та креми для щоденного догляду",
-      image: "/Renew/renew-shop-sensitive-skin-vorschau.jpeg",
+      image: "/Renew/renew-shop-sensitive-skin-vorschau.webp",
       link: "/shop/renew/basic-care",
       lines: ["Gels & Creams"]
     },
@@ -137,7 +137,7 @@ const Shop = () => {
         ? "Beruhigende Pflege für empfindliche Haut und Rötungen"
         : language === 'ru' ? "Успокаивающий уход для чувствительной кожи и покраснений"
         : "Заспокійливий догляд для чутливої шкіри та почервонінь",
-      image: "/Renew/renew-shop-basic-care-vorschau.jpg",
+      image: "/Renew/renew-shop-basic-care-vorschau.webp",
       link: "/shop/renew/sensitive-skin",
       lines: ["Redness"]
     },
@@ -159,7 +159,7 @@ const Shop = () => {
         ? "Antioxidativer Schutz und strahlende Haut"
         : language === 'ru' ? "Антиоксидантная защита и сияние кожи"
         : "Антиоксидантний захист та сяйво шкіри",
-      image: "/Renew/renew-shop-vitamin-c-vorschau.jpg",
+      image: "/Renew/renew-shop-vitamin-c-vorschau.webp",
       link: "/shop/renew/vitamin-c",
       lines: ["Vitamin C"]
     },
@@ -183,7 +183,7 @@ const Shop = () => {
       {/* Background Image */}
       <div className="fixed inset-0 z-0">
         <Image
-          src="/renew-kosmetik-shop-hintergrund.png"
+          src="/renew-kosmetik-shop-hintergrund.webp"
           alt="Background"
           fill
           priority

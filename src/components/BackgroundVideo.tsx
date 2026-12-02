@@ -81,7 +81,7 @@ export const BackgroundVideo = () => {
       <div
         className="absolute inset-0"
         style={{
-          backgroundImage: 'url(/hautpflege-behandlung.png)',
+          backgroundImage: 'url(/hautpflege-behandlung.webp)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
         }}

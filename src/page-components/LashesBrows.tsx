@@ -39,7 +39,7 @@ const LashesBrows = () => {
       description: t('lashesbrows.browstyling.desc'),
       icon: Scissors,
       href: '/services/wimpern-augenbrauen-laminierung',
-      image: '/powder-brows-fertig.jpeg',
+      image: '/powder-brows-fertig.webp',
     },
   ];
 

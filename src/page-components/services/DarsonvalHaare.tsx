@@ -11,7 +11,7 @@ const DarsonvalHaare = () => {
   // Schema section
   const SchemaSection = () => (
     <ProcedureSchema
-      germanImages={['/darsonval-haarbehandlung.jpg']}
+      germanImages={['/darsonval-haarbehandlung.webp']}
       russianImages={['/190 1.jpg']}
       altTextGerman="Darsonval Schema"
       altTextRussian="Схема дарсонваль"

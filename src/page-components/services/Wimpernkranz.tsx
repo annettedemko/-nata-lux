@@ -9,7 +9,7 @@ import { ServiceCard } from '@/components/ServiceCard';
 const Wimpernkranz = () => {
   const { language } = useLanguage();
 
-  const galleryImages = ['/wimpernkranz-behandlung.jpg', '/wimpernkranz-detail.jpg', '/wimpernkranz-resultat.jpg', '/permanent-makeup-ergebnis-muenchen.jpg', '/wimpernkranz-vorher-nachher.jpeg', '/wimpernkranz-ergebnis.jpeg'];
+  const galleryImages = ['/wimpernkranz-behandlung.jpg', '/wimpernkranz-detail.jpg', '/wimpernkranz-resultat.webp', '/permanent-makeup-ergebnis-muenchen.jpg', '/wimpernkranz-vorher-nachher.webp', '/wimpernkranz-ergebnis.webp'];
 
   const photoGallery = (
     <PremiumGallery images={galleryImages} />
@@ -34,14 +34,14 @@ const Wimpernkranz = () => {
           description={language === 'de' ? 'Natürliche Lippenpigmentierung' : language === 'ru' ? 'Естественная пигментация губ' : 'Природна пігментація губ'}
           icon={Heart}
           href="/services/aquarell-lips"
-          image="/permanent-makeup-behandlung.jpeg"
+          image="/permanent-makeup-behandlung.webp"
         />
         <ServiceCard
           title={language === 'de' ? 'Wimpernverlängerung' : language === 'ru' ? 'Наращивание ресниц' : 'Нарощування вій'}
           description={language === 'de' ? 'Klassisch oder Volumentechnik' : language === 'ru' ? 'Классика или объём' : 'Класика або об\'єм'}
           icon={Sparkles}
           href="/services/wimpernverlaengerung"
-          image="/wimpernverlaengerung-ergebnis-muenchen.png"
+          image="/wimpernverlaengerung-ergebnis-muenchen-opt.webp"
         />
       </div>
     </div>

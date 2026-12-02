@@ -109,7 +109,7 @@ const Peelings = () => {
         : language === 'ru'
         ? "Пенящийся пилинг для профессионального сияния. Мгновенный эффект благодаря комбинации кислот и кислородной технологии."
         : "Пінистий пілінг для професійного сяйва. Миттєвий ефект завдяки комбінації кислот та кисневої технології.",
-      image: "/Renew/renew-peeling-produkt-8.png",
+      image: "/Renew/renew-peeling-produkt-8.webp",
       variants: [{ volume: "150ml" }]
     },
     {
@@ -120,7 +120,7 @@ const Peelings = () => {
         : language === 'ru'
         ? "Биоэнзимная терапия с пробиотиками. Укрепляет кожный барьер, мягко обновляет и способствует здоровому микробиому кожи."
         : "Біоензимна терапія з пробіотиками. Зміцнює шкірний бар'єр, м'яко оновлює та сприяє здоровому мікробіому шкіри.",
-      image: "/Renew/renew-peeling-produkt-9.png",
+      image: "/Renew/renew-peeling-produkt-9.webp",
       variants: [{ volume: "70ml" }]
     },
     {
@@ -141,7 +141,7 @@ const Peelings = () => {
       <ProductLineSchema lineName="Peelings" products={products.map(p => ({ name: p.name, image: p.image }))} />
       <div className="fixed inset-0 z-0">
         <Image
-          src="/renew-kosmetik-shop-hintergrund.png"
+          src="/renew-kosmetik-shop-hintergrund.webp"
           alt="Background"
           fill
           priority

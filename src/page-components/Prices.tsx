@@ -435,7 +435,7 @@ const Prices = () => {
       {/* Background Image */}
       <div className="fixed inset-0 z-0">
         <Image
-          src="/kosmetik-behandlung-preise.png"
+          src="/kosmetik-behandlung-preise.webp"
           alt="Background"
           fill
           priority

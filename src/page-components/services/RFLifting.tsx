@@ -12,8 +12,8 @@ const RFLifting = () => {
   // Schema section
   const SchemaSection = () => (
     <ProcedureSchema
-      germanImages={['/rf-lifting-zertifikat-muenchen.jpg']}
-      russianImages={['/rf-lifting-gesicht.jpg']}
+      germanImages={['/rf-lifting-zertifikat-muenchen.webp']}
+      russianImages={['/rf-lifting-gesicht.webp']}
       altTextGerman="RF-Lifting Gesicht Schema"
       altTextRussian="Схема RF-лифтинга лица"
       scale={0.67}
@@ -120,7 +120,7 @@ const RFLifting = () => {
 
       {/* Gallery */}
       <PremiumGallery
-        images={['/rf-lifting-behandlung-muenchen.jpeg', '/rf-lifting-ergebnis.jpg', '/rf-lifting-vorher-nachher.jpg']}
+        images={['/rf-lifting-behandlung-muenchen.jpeg', '/rf-lifting-ergebnis.webp', '/rf-lifting-vorher-nachher.webp']}
         title={language === 'de' ? 'Vorher-Nachher Ergebnisse' : language === 'ru' ? 'Результаты до и после' : 'Результати до та після'}
       />
 
@@ -142,7 +142,7 @@ const RFLifting = () => {
             description={language === 'de' ? 'Radiofrequenz mit Vakuum für Körperstraffung' : language === 'ru' ? 'Радиочастоты с вакуумом для подтяжки тела' : 'Радіочастоти з вакуумом для підтяжки тіла'}
             icon={Star}
             href="/services/koerperbehandlungen/rf-vakuum"
-            image="/rf-vakuum-koerperbehandlung-muenchen.jpg"
+            image="/rf-vakuum-koerperbehandlung-muenchen.webp"
           />
           <ServiceCard
             title={language === 'de' ? 'Biostrom' : language === 'ru' ? 'Биотоки' : 'Біоструми'}

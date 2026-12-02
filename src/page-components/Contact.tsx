@@ -66,7 +66,7 @@ const Contact = () => {
         <div
           className="absolute inset-0"
           style={{
-            backgroundImage: 'url(/kosmetik-behandlung-preise.png)',
+            backgroundImage: 'url(/kosmetik-behandlung-preise.webp)',
             backgroundSize: 'cover',
             backgroundPosition: 'center center',
             backgroundRepeat: 'no-repeat',
@@ -404,7 +404,7 @@ const Contact = () => {
             {/* Studio Photo */}
             <div className="mt-6 rounded-xl overflow-hidden">
               <Image
-                src="/nata-lux-studio-innenansicht.jpeg"
+                src="/nata-lux-studio-innenansicht.webp"
                 alt="NataLux Studio"
                 width={800}
                 height={600}

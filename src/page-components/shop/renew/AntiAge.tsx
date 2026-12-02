@@ -19,7 +19,7 @@ const AntiAge = () => {
         ? "Straffende Maske mit Kollagen und Elastin. Sofortiger Lifting-Effekt und intensive Feuchtigkeitsversorgung. Ideal vor besonderen Anlässen."
         : language === 'ru' ? "Укрепляющая маска с коллагеном и эластином. Мгновенный лифтинг-эффект и интенсивное увлажнение. Идеально перед особыми мероприятиями."
         : "Зміцнювальна маска з колагеном та еластином. Миттєвий ліфтинг-ефект та інтенсивне зволоження. Ідеально перед особливими заходами.",
-      image: "/Renew/renew-anti-age-produkt-1.png",
+      image: "/Renew/renew-anti-age-produkt-1.webp",
       hoverImage: "/Renew/renew-anti-age-produkt-1-detail.jpeg",
       variants: [{ volume: "50ml" }, { volume: "250ml" }]
     },
@@ -31,7 +31,7 @@ const AntiAge = () => {
         ? "Intensivserum mit Stammzellen-Extrakt. Stimuliert die Zellerneuerung und verjüngt die Haut von innen. Sichtbare Ergebnisse nach 2 Wochen."
         : language === 'ru' ? "Интенсивная сыворотка с экстрактом стволовых клеток. Стимулирует обновление клеток и омолаживает кожу изнутри. Видимые результаты через 2 недели."
         : "Інтенсивна сироватка з екстрактом стовбурових клітин. Стимулює оновлення клітин та омолоджує шкіру зсередини. Видимі результати через 2 тижні.",
-      image: "/Renew/renew-anti-age-produkt-2.png",
+      image: "/Renew/renew-anti-age-produkt-2.webp",
       variants: [{ volume: "30ml" }]
     },
     {
@@ -42,7 +42,7 @@ const AntiAge = () => {
         ? "Regenerierende Augencreme mit Peptiden. Glättet Fältchen, festigt die empfindliche Augenpartie und reduziert Anzeichen von Müdigkeit."
         : language === 'ru' ? "Восстанавливающий крем для глаз с пептидами. Разглаживает морщинки, укрепляет нежную кожу вокруг глаз и уменьшает признаки усталости."
         : "Відновлювальний крем для очей з пептидами. Розгладжує зморшки, зміцнює ніжну шкіру навколо очей та зменшує ознаки втоми.",
-      image: "/Renew/renew-anti-age-produkt-3.png",
+      image: "/Renew/renew-anti-age-produkt-3.webp",
       hoverImage: "/Renew/renew-anti-age-produkt-3-detail.jpeg",
       variants: [{ volume: "30ml" }, { volume: "250ml" }]
     },
@@ -54,7 +54,7 @@ const AntiAge = () => {
         ? "Revitalisierende Creme mit Hyaluronsäure. Durchfeuchtet alle Hautschichten, polstert Falten auf und verleiht der Haut neue Vitalität."
         : language === 'ru' ? "Ревитализирующий крем с гиалуроновой кислотой. Увлажняет все слои кожи, заполняет морщины и придает коже новую жизненную силу."
         : "Ревіталізувальний крем з гіалуроновою кислотою. Зволожує всі шари шкіри, заповнює зморшки та надає шкірі нову життєву силу.",
-      image: "/Renew/renew-anti-age-produkt-4.png",
+      image: "/Renew/renew-anti-age-produkt-4.webp",
       hoverImage: "/Renew/renew-anti-age-produkt-4-detail.jpeg",
       variants: [{ volume: "50ml" }, { volume: "250ml" }]
     },
@@ -66,7 +66,7 @@ const AntiAge = () => {
         ? "Energiespendende Creme mit Coenzym Q10. Belebt müde Haut, schützt vor freien Radikalen und verleiht neue Energie und Ausstrahlung."
         : language === 'ru' ? "Энергетический крем с коэнзимом Q10. Оживляет уставшую кожу, защищает от свободных радикалов и придает новую энергию и сияние."
         : "Енергетичний крем з коензимом Q10. Оживлює втомлену шкіру, захищає від вільних радикалів та надає нову енергію та сяйво.",
-      image: "/Renew/renew-anti-age-produkt-5.png",
+      image: "/Renew/renew-anti-age-produkt-5.webp",
       hoverImage: "/Renew/renew-anti-age-produkt-5-detail.jpeg",
       variants: [{ volume: "50ml" }, { volume: "250ml" }]
     },
@@ -77,7 +77,7 @@ const AntiAge = () => {
       <ProductLineSchema lineName="Anti Age" products={products.map(p => ({ name: p.name, image: p.image }))} />
       <div className="fixed inset-0 z-0">
         <Image
-          src="/renew-kosmetik-shop-hintergrund.png"
+          src="/renew-kosmetik-shop-hintergrund.webp"
           alt="Background"
           fill
           priority

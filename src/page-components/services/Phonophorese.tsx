@@ -12,8 +12,8 @@ const Phonophorese = () => {
   // Schema section
   const SchemaSection = () => (
     <ProcedureSchema
-      germanImages={['/phonophorese-behandlung.jpg']}
-      russianImages={['/phonophorese-zertifikat-muenchen.jpg']}
+      germanImages={['/phonophorese-behandlung.webp']}
+      russianImages={['/phonophorese-zertifikat-muenchen.webp']}
       altTextGerman="Ultraschall-Phonophorese Schema"
       altTextRussian="Схема ультразвукового фонофореза"
       scale={0.5}

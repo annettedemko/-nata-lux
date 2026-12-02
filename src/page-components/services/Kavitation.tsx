@@ -13,8 +13,8 @@ const Kavitation = () => {
   // Schema section with 2 images
   const SchemaSection = () => (
     <ProcedureSchema
-      germanImages={['/kavitation-behandlung.jpg', '/189 1.jpg']}
-      russianImages={['/kavitation-zertifikat-muenchen.jpg', '/kavitation-vorher-nachher.jpg']}
+      germanImages={['/kavitation-behandlung.webp', '/189 1.jpg']}
+      russianImages={['/kavitation-zertifikat-muenchen.webp', '/kavitation-vorher-nachher.webp']}
       altTextGerman="Kavitation Schema"
       altTextRussian="Схема кавитации"
       scale={0.25}
@@ -38,7 +38,7 @@ const Kavitation = () => {
             description={language === 'de' ? 'Radiofrequenz mit Vakuum für ein glatteres Hautbild bei Cellulite' : language === 'ru' ? 'Радиочастоты с вакуумом для более гладкого вида кожи при целлюлите' : 'Радіочастоти з вакуумом для більш гладкого вигляду шкіри при целюліті'}
             icon={Star}
             href="/services/koerperbehandlungen/rf-vakuum"
-            image="/rf-vakuum-koerperbehandlung-muenchen.jpg"
+            image="/rf-vakuum-koerperbehandlung-muenchen.webp"
           />
           <ServiceCard
             title="RF-Lifting"

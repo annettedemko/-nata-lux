@@ -41,7 +41,7 @@ const GoldenAge = () => {
         : language === 'ru'
         ? "Специальный уход за глазами с пептидами и гиалуроновой кислотой. Уменьшает отечность, темные круги и гусиные лапки. Подтягивает нежную кожу вокруг глаз."
         : "Спеціальний догляд за очима з пептидами та гіалуроновою кислотою. Зменшує набряклість, темні кола та гусячі лапки. Підтягує ніжну шкіру навколо очей.",
-      image: "/Renew/renew-anti-aging-produkt-3.png",
+      image: "/Renew/renew-anti-aging-produkt-3.webp",
       hoverImage: "/Renew/renew-anti-aging-produkt-3-detail.jpeg",
       variants: [
         { volume: "30ml" },
@@ -56,7 +56,7 @@ const GoldenAge = () => {
         : language === 'ru'
         ? "Интенсивный ночной крем с ретинолом и коллагеном. Восстанавливает кожу во время сна, разглаживает морщины и улучшает текстуру кожи."
         : "Інтенсивний нічний крем з ретинолом та колагеном. Відновлює шкіру під час сну, розгладжує зморшки та покращує текстуру шкіри.",
-      image: "/Renew/renew-anti-aging-produkt-4.png",
+      image: "/Renew/renew-anti-aging-produkt-4.webp",
       hoverImage: "/Renew/renew-anti-aging-produkt-4-detail.jpeg",
       variants: [
         { volume: "50ml" },
@@ -71,7 +71,7 @@ const GoldenAge = () => {
         : language === 'ru'
         ? "Дневной крем с мгновенным лифтинг-эффектом. Увлажняет, подтягивает контуры лица и защищает от воздействия окружающей среды."
         : "Денний крем з миттєвим ліфтинг-ефектом. Зволожує, підтягує контури обличчя та захищає від впливу навколишнього середовища.",
-      image: "/Renew/renew-anti-aging-produkt-5.png",
+      image: "/Renew/renew-anti-aging-produkt-5.webp",
       hoverImage: "/Renew/renew-anti-aging-produkt-5-detail.jpeg",
       variants: [
         { volume: "50ml" },
@@ -85,7 +85,7 @@ const GoldenAge = () => {
       <ProductLineSchema lineName="Golden Age" products={products.map(p => ({ name: p.name, image: p.image }))} />
       <div className="fixed inset-0 z-0">
         <Image
-          src="/renew-kosmetik-shop-hintergrund.png"
+          src="/renew-kosmetik-shop-hintergrund.webp"
           alt="Background"
           fill
           priority

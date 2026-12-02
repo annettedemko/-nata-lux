@@ -38,7 +38,7 @@ const BasicCare = () => {
         ? "Spezielle Pflege für Hals und Dekolleté mit Peptiden und Vitamin E. Strafft erschlaffte Haut, reduziert Falten und verbessert die Hautelastizität in diesen empfindlichen Bereichen."
         : language === 'ru' ? "Специальный уход за шеей и декольте с пептидами и витамином Е. Подтягивает дряблую кожу, уменьшает морщины и улучшает эластичность в этих деликатных зонах."
         : "Спеціальний догляд за шиєю та декольте з пептидами та вітаміном Е. Підтягує в'ялу шкіру, зменшує зморшки та покращує еластичність у цих делікатних зонах.",
-      image: "/Renew/renew-basic-care-produkt-3.png",
+      image: "/Renew/renew-basic-care-produkt-3.webp",
       hoverImage: "/Renew/renew-basic-care-produkt-3-detail.jpeg",
       variants: [{ volume: "50ml" }, { volume: "250ml" }]
     },
@@ -71,7 +71,7 @@ const BasicCare = () => {
       <ProductLineSchema lineName="Basic Care" products={products.map(p => ({ name: p.name, image: p.image }))} />
       <div className="fixed inset-0 z-0">
         <Image
-          src="/renew-kosmetik-shop-hintergrund.png"
+          src="/renew-kosmetik-shop-hintergrund.webp"
           alt="Background"
           fill
           priority

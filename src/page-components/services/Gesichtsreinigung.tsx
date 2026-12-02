@@ -11,7 +11,7 @@ const Gesichtsreinigung = () => {
   const { language } = useLanguage();
   const [selectedImage, setSelectedImage] = useState<number | null>(null);
 
-  const galleryImages = ['/gesichtsbehandlung-apparativ.jpg', '/gesichtsreinigung-behandlung.jpg', '/gesichtsreinigung-ergebnis.jpg', '/gesichtsreinigung-muenchen.jpg', '/gesichtsreinigung-vorher-nachher.jpeg'];
+  const galleryImages = ['/gesichtsbehandlung-apparativ.jpg', '/gesichtsreinigung-behandlung.webp', '/gesichtsreinigung-ergebnis.webp', '/gesichtsreinigung-muenchen.webp', '/gesichtsreinigung-vorher-nachher.webp'];
 
   const openLightbox = (index: number) => setSelectedImage(index);
   const closeLightbox = () => setSelectedImage(null);

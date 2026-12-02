@@ -12,7 +12,7 @@ import { PremiumGallery } from '@/components/PremiumGallery';
 const Wimpernverlaengerung = () => {
   const { language } = useLanguage();
 
-  const galleryImages = ['/wimpernverlaengerung-ergebnis-muenchen.png', '/wimpernverlaengerung-vorher-nachher.jpg', '/wimpernverlaengerung-volume-muenchen.jpg', '/wimpernverlaengerung-classic-muenchen.jpg', '/wimpernverlaengerung-mega-volume.jpg', '/wimpernverlaengerung-natural-look.jpg', '/wimpernverlaengerung-3d-volume.jpg', '/wimpernverlaengerung-ergebnis-nah.jpg', '/wimpernverlaengerung-arbeit.jpeg', '/wimpernverlaengerung-resultat.jpeg', '/wimpernverlaengerung-detail.jpeg', '/wimpernverlaengerung-vorher.jpeg', '/wimpernverlaengerung-nachher.jpeg'];
+  const galleryImages = ['/wimpernverlaengerung-ergebnis-muenchen-opt.webp', '/wimpernverlaengerung-vorher-nachher.jpg', '/wimpernverlaengerung-volume-muenchen.jpg', '/wimpernverlaengerung-classic-muenchen.jpg', '/wimpernverlaengerung-mega-volume.jpg', '/wimpernverlaengerung-natural-look.webp', '/wimpernverlaengerung-3d-volume.webp', '/wimpernverlaengerung-ergebnis-nah.webp', '/wimpernverlaengerung-arbeit.webp', '/wimpernverlaengerung-resultat.webp', '/wimpernverlaengerung-detail.webp', '/wimpernverlaengerung-vorher.webp', '/wimpernverlaengerung-nachher.webp'];
 
   return (
     <div className="relative min-h-screen">

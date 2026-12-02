@@ -9,7 +9,7 @@ import { ServiceCard } from '@/components/ServiceCard';
 const PMURemover = () => {
   const { language } = useLanguage();
 
-  const galleryImages = ['/pmu-remover-behandlung.jpg', '/pmu-remover-ergebnis.jpg', '/pmu-remover-resultat.jpg', '/pmu-remover-vorher.jpg', '/pmu-remover-nachher.jpg'];
+  const galleryImages = ['/pmu-remover-behandlung.webp', '/pmu-remover-ergebnis.webp', '/pmu-remover-resultat.webp', '/pmu-remover-vorher.webp', '/pmu-remover-nachher.webp'];
 
   const photoGallery = (
     <PremiumGallery images={galleryImages} />
@@ -34,7 +34,7 @@ const PMURemover = () => {
           description={language === 'de' ? 'Natürliche Lippenpigmentierung' : language === 'ru' ? 'Естественная пигментация губ' : 'Природна пігментація губ'}
           icon={Heart}
           href="/services/aquarell-lips"
-          image="/permanent-makeup-behandlung.jpeg"
+          image="/permanent-makeup-behandlung.webp"
         />
         <ServiceCard
           title={language === 'de' ? 'Wimpernkranz' : language === 'ru' ? 'Межресничка' : 'Міжвійка'}

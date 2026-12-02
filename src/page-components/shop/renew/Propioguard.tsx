@@ -30,7 +30,7 @@ const Propioguard = () => {
         : language === 'ru'
         ? "Тонирующий лечебный крем с антибактериальным действием. Маскирует несовершенства, ухаживает и лечит проблемную кожу одновременно."
         : "Тонувальний лікувальний крем з антибактеріальною дією. Маскує недосконалості, доглядає та лікує проблемну шкіру одночасно.",
-      image: "/Renew/renew-problemhaut-produkt-11.png",
+      image: "/Renew/renew-problemhaut-produkt-11.webp",
       variants: [{ volume: "50ml" }]
     },
     {
@@ -90,7 +90,7 @@ const Propioguard = () => {
       <ProductLineSchema lineName="Propioguard" products={products.map(p => ({ name: p.name, image: p.image }))} />
       <div className="fixed inset-0 z-0">
         <Image
-          src="/renew-kosmetik-shop-hintergrund.png"
+          src="/renew-kosmetik-shop-hintergrund.webp"
           alt="Background"
           fill
           priority

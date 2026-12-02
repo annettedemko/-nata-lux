@@ -68,7 +68,7 @@ const Services = () => {
       description: t('pmu.removal.desc'),
       icon: Shield,
       href: '/services/pmu-remover',
-      image: '/pmu-remover-behandlung.jpg',
+      image: '/pmu-remover-behandlung.webp',
       imagePosition: 'center 80%',
     },
   ];
@@ -80,7 +80,7 @@ const Services = () => {
       description: t('laser.triwave.desc'),
       icon: Zap,
       href: '/laser',
-      image: '/laser-haarentfernung-muenchen.jpg',
+      image: '/laser-haarentfernung-muenchen.webp',
     },
   ];
 
@@ -98,14 +98,14 @@ const Services = () => {
       description: t('antiaging.body.desc'),
       icon: Star,
       href: '/services/koerperbehandlungen',
-      image: '/rf-vakuum-koerperbehandlung-muenchen.jpg',
+      image: '/rf-vakuum-koerperbehandlung-muenchen.webp',
     },
     {
       title: t('antiaging.facial'),
       description: t('antiaging.facial.desc'),
       icon: Droplet,
       href: '/services/gesichtsreinigung',
-      image: '/apparative-kosmetik-behandlung.jpg',
+      image: '/apparative-kosmetik-behandlung.webp',
       imagePosition: 'center 60%',
     },
     {
@@ -120,7 +120,7 @@ const Services = () => {
       description: t('antiaging.microneedling.desc'),
       icon: Scissors,
       href: '/services/microneedling',
-      image: '/apparative-kosmetik-muenchen.png',
+      image: '/apparative-kosmetik-muenchen.webp',
     },
     {
       title: t('antiaging.darsonval'),
@@ -141,7 +141,7 @@ const Services = () => {
         : 'Лімфодренаж, антицелюлітний, бодіформінг, підтяжка шкіри — RF-вакуум з інфрачервоним світлом',
       icon: Heart,
       href: '/massagen',
-      image: '/rf-vakuum-koerperbehandlung-muenchen.jpg',
+      image: '/rf-vakuum-koerperbehandlung-muenchen.webp',
     },
   ];
 
@@ -152,7 +152,7 @@ const Services = () => {
         <div
           className="absolute inset-0"
           style={{
-            backgroundImage: 'url(/beauty-behandlung-hintergrund.png)',
+            backgroundImage: 'url(/beauty-behandlung-hintergrund.webp)',
             backgroundSize: 'cover',
             backgroundPosition: 'center center',
             backgroundRepeat: 'no-repeat',

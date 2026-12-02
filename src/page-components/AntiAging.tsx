@@ -25,14 +25,14 @@ const AntiAging = () => {
       description: t('antiaging.body.desc'),
       icon: Zap,
       href: '/services/koerperbehandlungen',
-      image: '/rf-vakuum-koerperbehandlung-muenchen.jpg',
+      image: '/rf-vakuum-koerperbehandlung-muenchen.webp',
     },
     {
       title: t('antiaging.facial'),
       description: t('antiaging.facial.desc'),
       icon: Droplet,
       href: '/services/gesichtsreinigung',
-      image: '/gesichtsreinigung-muenchen.jpg',
+      image: '/gesichtsreinigung-muenchen.webp',
     },
     {
       title: t('antiaging.phonophoresis'),
@@ -46,14 +46,14 @@ const AntiAging = () => {
       description: t('antiaging.microneedling.desc'),
       icon: Scissors,
       href: '/services/microneedling',
-      image: '/microneedling-gesicht-muenchen.jpg',
+      image: '/microneedling-gesicht-muenchen.webp',
     },
     {
       title: t('antiaging.darsonval'),
       description: t('antiaging.darsonval.desc'),
       icon: Sparkles,
       href: '/services/darsonval-haare',
-      image: '/darsonval-haarbehandlung.jpg',
+      image: '/darsonval-haarbehandlung.webp',
     },
   ];
 

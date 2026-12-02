@@ -23,7 +23,7 @@ const Training = () => {
   const isGerman = language === 'de';
   const [selectedImage, setSelectedImage] = useState<number | null>(null);
 
-  const galleryImages = ['/wimpernverlaengerung-kurs-muenchen.jpg', '/beauty-schulung-teilnehmer.jpg', '/pmu-kurs-muenchen.jpg', '/beauty-schulung-praxis-uebung.jpg', '/beauty-kurs-material.jpeg', '/beauty-schulung-ergebnis.jpg', '/beauty-kurs-zertifikat.jpeg', '/beauty-schulung-abschluss.jpeg'];
+  const galleryImages = ['/wimpernverlaengerung-kurs-muenchen.webp', '/beauty-schulung-teilnehmer.webp', '/pmu-kurs-muenchen.webp', '/beauty-schulung-praxis-uebung.webp', '/beauty-kurs-material.webp', '/beauty-schulung-ergebnis.webp', '/beauty-kurs-zertifikat.webp', '/beauty-schulung-abschluss.webp'];
 
   const openLightbox = (index: number) => setSelectedImage(index);
   const closeLightbox = () => setSelectedImage(null);
@@ -35,7 +35,7 @@ const Training = () => {
       title: t('training.lashes'),
       description: t('training.lashes.desc'),
       icon: GraduationCap,
-      image: '/beauty-schulung-praxis.png',
+      image: '/beauty-schulung-praxis.webp',
       includes: language === 'de'
         ? ['Theorie und Praxis', 'Zertifikat']
         : language === 'ru'
@@ -47,7 +47,7 @@ const Training = () => {
       title: t('training.pmu'),
       description: t('training.pmu.desc'),
       icon: Award,
-      image: '/beauty-kurs-zertifikat-muenchen.png',
+      image: '/beauty-kurs-zertifikat-muenchen.webp',
       includes: language === 'de'
         ? ['Theorie und Praxis', 'Zertifikat']
         : language === 'ru'
@@ -59,7 +59,7 @@ const Training = () => {
       title: t('training.advanced'),
       description: t('training.advanced.desc'),
       icon: FileText,
-      image: '/natalia-studio-arbeit.png',
+      image: '/natalia-studio-arbeit.webp',
       imagePosition: 'center 20%',
       includes: language === 'de'
         ? ['Theorie und Praxis', 'Zertifikat']

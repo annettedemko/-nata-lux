@@ -11,8 +11,8 @@ const Biostrom = () => {
   // Schema section
   const SchemaSection = () => (
     <ProcedureSchema
-      germanImages={['/biostrom-zertifikat-muenchen.jpg']}
-      russianImages={['/biostrom-lichttherapie.jpg']}
+      germanImages={['/biostrom-zertifikat-muenchen.webp']}
+      russianImages={['/biostrom-lichttherapie.webp']}
       altTextGerman="Mikrostromtherapie Schema"
       altTextRussian="Схема микротоковой терапии"
       scale={0.67}

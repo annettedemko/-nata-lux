@@ -45,49 +45,49 @@ const Index = () => {
       description: t('categories.lashesbrows.desc'),
       icon: Sparkles,
       href: '/services#lashes-brows',
-      image: '/wimpernverlaengerung-kategorie-muenchen.png',
+      image: '/wimpernverlaengerung-kategorie-muenchen.webp',
     },
     {
       title: t('categories.pmu'),
       description: t('categories.pmu.desc'),
       icon: Palette,
       href: '/services#pmu',
-      image: '/permanent-makeup-kategorie-muenchen.png',
+      image: '/permanent-makeup-kategorie-muenchen.webp',
     },
     {
       title: t('categories.laser'),
       description: t('categories.laser.desc'),
       icon: Zap,
       href: '/laser',
-      image: '/laser-haarentfernung-kategorie-muenchen.png',
+      image: '/laser-haarentfernung-kategorie-muenchen.webp',
     },
     {
       title: t('categories.antiaging'),
       description: t('categories.antiaging.desc'),
       icon: Star,
       href: '/services#anti-aging',
-      image: '/anti-aging-behandlung-kategorie-muenchen.png',
+      image: '/anti-aging-behandlung-kategorie-muenchen.webp',
     },
     {
       title: t('categories.massagen'),
       description: t('categories.massagen.desc'),
       icon: Heart,
       href: '/massagen',
-      image: '/apparative-massage-kategorie-muenchen.png',
+      image: '/apparative-massage-kategorie-muenchen.webp',
     },
     {
       title: t('categories.training'),
       description: t('categories.training.desc'),
       icon: GraduationCap,
       href: '/training',
-      image: '/beauty-schulung-kategorie-muenchen.png',
+      image: '/beauty-schulung-kategorie-muenchen.webp',
     },
     {
       title: t('categories.shop'),
       description: t('categories.shop.desc'),
       icon: ShoppingBag,
       href: '/shop',
-      image: '/kosmetik-shop-kategorie-muenchen.jpeg',
+      image: '/kosmetik-shop-kategorie-muenchen.webp',
     },
   ];
 
@@ -101,7 +101,7 @@ const Index = () => {
         : 'Природне ущільнення вій для виразного погляду',
       icon: Sparkles,
       href: '/services/wimpernverlaengerung',
-      image: '/wimpernverlaengerung-ergebnis-muenchen.png',
+      image: '/wimpernverlaengerung-ergebnis-muenchen-opt.webp',
     },
     {
       title: language === 'de' ? 'Diodenlaser-Haarentfernung' : language === 'ru' ? 'Диодный лазер (удаление волос)' : 'Діодний лазер (видалення волосся)',
@@ -112,7 +112,7 @@ const Index = () => {
         : 'Тривале зменшення росту волосся за допомогою сучасної діодної лазерної технології',
       icon: Zap,
       href: '/laser',
-      image: '/laser-haarentfernung-muenchen.jpg',
+      image: '/laser-haarentfernung-muenchen.webp',
     },
     {
       title: language === 'de' ? 'RF-Lifting für den Körper' : language === 'ru' ? 'РФ лифтинг для тела' : 'РФ ліфтинг для тіла',
@@ -134,7 +134,7 @@ const Index = () => {
         : 'Інноваційна процедура, яка може стимулювати вироблення колагену та підтримувати оновлення шкіри',
       icon: Star,
       href: '/services/microneedling',
-      image: '/apparative-kosmetik-muenchen.png',
+      image: '/apparative-kosmetik-muenchen.webp',
     },
   ];
 

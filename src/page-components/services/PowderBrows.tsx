@@ -9,7 +9,7 @@ import { ServiceCard } from '@/components/ServiceCard';
 const PowderBrows = () => {
   const { language } = useLanguage();
 
-  const galleryImages = ['/powder-brows-detail.jpeg', '/powder-brows-ergebnis-nah.jpeg', '/powder-brows-permanent-makeup-muenchen.jpg', '/wimpernverlaengerung-ergebnis-muenchen.png', '/powder-brows-vorher-nachher.jpeg', '/powder-brows-arbeit.jpeg', '/powder-brows-resultat.jpeg', '/powder-brows-vorher.jpeg', '/powder-brows-nachher.jpeg', '/powder-brows-fertig.jpeg'];
+  const galleryImages = ['/powder-brows-detail.webp', '/powder-brows-ergebnis-nah.webp', '/powder-brows-permanent-makeup-muenchen.jpg', '/wimpernverlaengerung-ergebnis-muenchen-opt.webp', '/powder-brows-vorher-nachher.webp', '/powder-brows-arbeit.webp', '/powder-brows-resultat.webp', '/powder-brows-vorher.webp', '/powder-brows-nachher.webp', '/powder-brows-fertig.webp'];
 
   const photoGallery = (
     <PremiumGallery images={galleryImages} />
@@ -27,7 +27,7 @@ const PowderBrows = () => {
           description={language === 'de' ? 'Natürliche Lippenpigmentierung' : language === 'ru' ? 'Естественная пигментация губ' : 'Природна пігментація губ'}
           icon={Heart}
           href="/services/aquarell-lips"
-          image="/permanent-makeup-behandlung.jpeg"
+          image="/permanent-makeup-behandlung.webp"
         />
         <ServiceCard
           title={language === 'de' ? 'Wimpernkranz' : language === 'ru' ? 'Межресничка' : 'Міжвійка'}

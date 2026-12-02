@@ -290,7 +290,7 @@ const Massagen = () => {
               {[
                 {
                   href: '/services/koerperbehandlungen/rf-vakuum',
-                  image: '/apparative-massage-geraet.png',
+                  image: '/apparative-massage-geraet.webp',
                   title: language === 'de' ? 'RF-Vakuum Massage' : language === 'ru' ? 'RF-Вакуумный массаж' : 'RF-Вакуумний масаж',
                   desc: language === 'de'
                     ? 'Radiofrequenz + Vakuum für Lymphdrainage, ein glatteres Hautbild bei Cellulite und Hautstraffung am Körper'
@@ -342,14 +342,14 @@ const Massagen = () => {
           {/* Gallery */}
           <PremiumGallery
             images={[
-              '/massage-behandlung-1.png',
-              '/massage-behandlung-2.jpg',
-              '/massage-behandlung-3.jpg',
-              '/massage-behandlung-4.jpg',
-              '/massage-behandlung-5.jpg',
+              '/massage-behandlung-1.webp',
+              '/massage-behandlung-2.webp',
+              '/massage-behandlung-3.webp',
+              '/massage-behandlung-4.webp',
+              '/massage-behandlung-5.webp',
               '/massage-behandlung-6.jpg',
-              '/massage-behandlung-7.jpg',
-              '/massage-ergebnis.png',
+              '/massage-behandlung-7.webp',
+              '/massage-ergebnis.webp',
             ]}
             title={language === 'de' ? 'Unsere Behandlungen' : language === 'ru' ? 'Наши процедуры' : 'Наші процедури'}
           />

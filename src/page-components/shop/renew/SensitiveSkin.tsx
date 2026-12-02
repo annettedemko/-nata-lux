@@ -39,8 +39,8 @@ const SensitiveSkin = () => {
         ? "Beruhigender Balsam mit Centella Asiatica für gerötete und irritierte Haut. Lindert Irritationen, stärkt die Hautbarriere und reduziert Empfindlichkeit langfristig."
         : language === 'ru' ? "Успокаивающий бальзам с центеллой азиатской для покрасневшей и раздраженной кожи. Снимает раздражение, укрепляет кожный барьер и долгосрочно уменьшает чувствительность."
         : "Заспокійливий бальзам з центелою азіатською для почервонілої та подразненої шкіри. Знімає подразнення, зміцнює шкірний бар'єр та довгостроково зменшує чутливість.",
-      image: "/Renew/renew-sensitive-skin-produkt-3.jpg",
-      hoverImage: "/Renew/renew-sensitive-skin-produkt-3-detail.png",
+      image: "/Renew/renew-sensitive-skin-produkt-3.webp",
+      hoverImage: "/Renew/renew-sensitive-skin-produkt-3-detail.webp",
       hoverFitContain: true,
       variants: [{ volume: "50ml" }]
     },
@@ -62,7 +62,7 @@ const SensitiveSkin = () => {
       <ProductLineSchema lineName="Sensitive Skin" products={products.map(p => ({ name: p.name, image: p.image }))} />
       <div className="fixed inset-0 z-0">
         <Image
-          src="/renew-kosmetik-shop-hintergrund.png"
+          src="/renew-kosmetik-shop-hintergrund.webp"
           alt="Background"
           fill
           priority

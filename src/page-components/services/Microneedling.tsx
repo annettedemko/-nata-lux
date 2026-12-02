@@ -9,14 +9,14 @@ import { ProcedureSchema } from '@/components/ProcedureSchema';
 const Microneedling = () => {
   const { language } = useLanguage();
 
-  const galleryImages = ['/microneedling-gesicht-muenchen.jpg', '/microneedling-behandlung.jpg', '/microneedling-ergebnis.jpg', '/microneedling-vorher-nachher.jpg', '/microneedling-resultat.jpg'];
+  const galleryImages = ['/microneedling-gesicht-muenchen.webp', '/microneedling-behandlung.webp', '/microneedling-ergebnis.webp', '/microneedling-vorher-nachher.webp', '/microneedling-resultat.webp'];
 
   // Schema section
   const schemaSection = (
     <ProcedureSchema
-      germanImages={['/microneedling-zertifikat-muenchen.png']}
-      russianImages={['/microneedling-detail.jpg']}
-      ukrainianImages={['/microneedling-detail.jpg']}
+      germanImages={['/microneedling-zertifikat-muenchen.webp']}
+      russianImages={['/microneedling-detail.webp']}
+      ukrainianImages={['/microneedling-detail.webp']}
       altTextGerman="Microneedling Schema"
       altTextRussian="Схема микронидлинга"
       altTextUkrainian="Схема мікронідлінгу"
