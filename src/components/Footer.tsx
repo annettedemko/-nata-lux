@@ -23,7 +23,7 @@ export const Footer = () => {
     { to: '/services/powder-brows', label: tr('Powder Brows / Augenbrauen-Pigmentierung', 'Пудровые брови / перманент бровей', 'Пудрові брови / перманент брів') },
     { to: '/services/aquarell-lips', label: t('pmu.lips') },
     { to: '/services/wimpernkranz', label: t('pmu.eyeliner') },
-    { to: '/services/pmu-remover', label: tr('PMU-Entfernung mit Remover', 'Удаление перманента ремувером', 'Видалення перманенту ремувером') },
+    { to: '/services/pmu-remover', label: tr('PMU- & Tattoo-Entfernung mit Remover', 'Удаление перманента и тату ремувером', 'Видалення перманенту та тату ремувером') },
     { to: '/laser', label: t('laser.triwave') },
     { to: '/services/apparative-anti-aging', label: t('antiaging.devices') },
     { to: '/services/apparative-anti-aging/biostrom', label: tr('Biostrom / Microstrom', 'Биотоки / микротоки', 'Біоструми / мікроструми') },

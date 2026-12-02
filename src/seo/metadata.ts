@@ -302,13 +302,13 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
   '/services/pmu-remover': {
     metadata: createPageMeta(
       '/services/pmu-remover',
-      'PMU Remover München – Permanent Make-up Entfernung mit Remover | Nata Lux',
-      'Permanent Make-up Entfernung mit Remover in München (ohne Laser). Schonende Remover-Technik für Augenbrauen, Lippen und Lidstrich.'
+      'PMU- & Tattoo-Entfernung mit Remover München | Nata Lux',
+      'Permanent Make-up und Tattoo-Entfernung mit Remover in München (ohne Laser). Schonende Remover-Technik für Augenbrauen, Lippen, Lidstrich und Tattoos.'
     ),
     titles: {
-      de: 'PMU Remover – Nata Lux München',
-      ru: 'Удаление перманентного макияжа – Nata Lux Мюнхен',
-      ua: 'Видалення перманентного макіяжу – Nata Lux Мюнхен',
+      de: 'PMU- & Tattoo-Entfernung mit Remover – Nata Lux München',
+      ru: 'Удаление перманента и тату ремувером – Nata Lux Мюнхен',
+      ua: 'Видалення перманенту та тату ремувером – Nata Lux Мюнхен',
     },
   },
 
@@ -353,7 +353,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/services/darsonval-haare',
       'Darsonval & Kopfhautpflege bei Haarausfall München | Nata Lux',
-      'Kosmetische Kopfhautpflege bei Haarausfall in München: Darsonval, Microneedling + ENHAIR, individuelles Konzept ab 100 € nach Beratung. Ersetzt keine ärztliche Behandlung.'
+      'Kosmetische Kopfhautpflege bei Haarausfall in München: Darsonval, Microneedling + ENHAIR, individuelles Konzept ab 100 € nur nach Beratung. Ersetzt keine ärztliche Behandlung.'
     ),
     titles: {
       de: 'Darsonval & Kopfhautpflege bei Haarausfall – Nata Lux München',

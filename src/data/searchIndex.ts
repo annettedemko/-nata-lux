@@ -188,11 +188,11 @@ export const searchIndex: SearchItem[] = [
   {
     id: 'pmu-remover',
     path: '/services/pmu-remover',
-    title: { de: 'PMU-Entfernung (PMU Remover)', ru: 'Удаление перманента (ремувер)', ua: 'Видалення перманенту (ремувер)' },
+    title: { de: 'PMU- & Tattoo-Entfernung (Remover)', ru: 'Удаление перманента и тату (ремувер)', ua: 'Видалення перманенту та тату (ремувер)' },
     description: {
-      de: 'Sanfte Pigmententfernung: Salon + Heimpflege',
-      ru: 'Мягкое удаление пигмента: салон + домашний уход',
-      ua: 'М’яке видалення пігменту: салон + домашній догляд',
+      de: 'Sanfte Pigmententfernung ohne Laser: Salon + Heimpflege',
+      ru: 'Мягкое удаление пигмента без лазера: салон + домашний уход',
+      ua: 'М’яке видалення пігменту без лазера: салон + домашній догляд',
     },
     category: CAT.pmu,
     keywords: [
@@ -357,9 +357,9 @@ export const searchIndex: SearchItem[] = [
     path: '/prices#facial-care',
     title: { de: 'Gesichtsmassage', ru: 'Массаж лица', ua: 'Масаж обличчя' },
     description: {
-      de: 'Spa-Facelift-Massage, Lymphdrainage-Gesichtsmassage, Facelift-Massage',
-      ru: 'Spa Facelift массаж, лимфодренажный массаж лица, массаж Facelift',
-      ua: 'Spa Facelift масаж, лімфодренажний масаж обличчя, масаж Facelift',
+      de: 'Klassische Gesichtsmassage, Spa-Facelift-Massage, Lymphdrainage-Gesichtsmassage, Facelift-Massage',
+      ru: 'Классический массаж лица, Spa Facelift массаж, лимфодренажный массаж лица, массаж Facelift',
+      ua: 'Класичний масаж обличчя, Spa Facelift масаж, лімфодренажний масаж обличчя, масаж Facelift',
     },
     category: CAT.face,
     keywords: [
@@ -425,9 +425,9 @@ export const searchIndex: SearchItem[] = [
     path: '/services/darsonval-haare',
     title: { de: 'Kopfhaut & Haare', ru: 'Кожа головы и волосы', ua: 'Шкіра голови та волосся' },
     description: {
-      de: 'Darsonval, Microneedling + ENHAIR BioRepair Pro, Kopfmassage',
-      ru: 'Дарсонваль, микронидлинг + ENHAIR BioRepair Pro, массаж головы',
-      ua: 'Дарсонваль, мікронідлінг + ENHAIR BioRepair Pro, масаж голови',
+      de: 'Kopfhautpflege bei Haarausfall ab 100 €, Darsonval, Microneedling + ENHAIR, Kopfmassage',
+      ru: 'Уход при выпадении волос от 100 €, дарсонваль, микронидлинг + ENHAIR, массаж головы',
+      ua: 'Догляд при випадінні волосся від 100 €, дарсонваль, мікронідлінг + ENHAIR, масаж голови',
     },
     category: CAT.hair,
     keywords: [

@@ -89,12 +89,12 @@ const Prices = () => {
           ]
         },
         {
-          name: language === 'de' ? 'PMU Entfernung (PMU Remover)' : language === 'ru' ? 'Удаление перманентного макияжа' : 'Видалення перманентного макіяжу',
+          name: language === 'de' ? 'PMU- & Tattoo-Entfernung (Remover)' : language === 'ru' ? 'Удаление перманента и тату (ремувер)' : 'Видалення перманенту та тату (ремувер)',
           description: language === 'de'
-            ? 'Biochemische Zusammensetzung, die Pigment sanft und hautschonend lösen kann.'
+            ? 'Biochemische Zusammensetzung, die Pigment sanft und hautschonend lösen kann. Auch für Tattoos – Preis nach Beratung.'
             : language === 'ru'
-            ? 'Биохимический состав, который может мягко и бережно для кожи растворять пигмент.'
-            : 'Біохімічний склад, який може м\'яко та дбайливо для шкіри розчиняти пігмент.',
+            ? 'Биохимический состав, который может мягко и бережно для кожи растворять пигмент. Также для тату – цена после консультации.'
+            : 'Біохімічний склад, який може м\'яко та дбайливо для шкіри розчиняти пігмент. Також для тату – ціна після консультації.',
           items: [
             { name: language === 'de' ? 'Salon + Heimpflege' : language === 'ru' ? 'Процедура в салоне + домашний уход' : 'Процедура в салоні + домашній догляд', price: '95 € + 25 €' },
             { name: language === 'de' ? 'Kurs (10 Behandlungen + Heimpflege)' : language === 'ru' ? 'Курс (10 процедур + домашний уход)' : 'Курс (10 процедур + домашній догляд)', price: '700 €' },
@@ -349,6 +349,7 @@ const Prices = () => {
             { name: tr('Spa-Facelift-Massage · 1 Std.', 'Spa Facelift массаж · 1 ч', 'Spa Facelift масаж · 1 год'), price: '110 €' },
             { name: tr('Lymphdrainage-Gesichtsmassage · 1 Std.', 'Лимфодренажный массаж лица · 1 ч', 'Лімфодренажний масаж обличчя · 1 год'), price: '99 €' },
             { name: tr('Facelift-Massage (Straffung des Gesichtsovals) · 1 Std.', 'Массаж Facelift (подтяжка овала лица) · 1 ч', 'Масаж Facelift (підтяжка овалу обличчя) · 1 год'), price: '99 €' },
+            { name: tr('Klassische Gesichtsmassage', 'Классический массаж лица', 'Класичний масаж обличчя'), price: '79 €' },
           ]
         },
         {
@@ -411,10 +412,10 @@ const Prices = () => {
           ]
         },
         {
-          name: tr('Ganzheitliche Kopfhaut- & Haarpflege', 'Комплексный уход за кожей головы и волосами', 'Комплексний догляд за шкірою голови та волоссям'),
-          description: tr('Individuell abgestimmtes Pflegekonzept für Kopfhaut und Haar, das das Haarwachstum unterstützen kann.', 'Индивидуально подобранная программа ухода за кожей головы и волосами, которая может поддержать рост волос.', 'Індивідуально підібрана програма догляду за шкірою голови та волоссям, яка може підтримати ріст волосся.'),
+          name: tr('Kopfhautpflege bei Haarausfall', 'Уход за кожей головы при выпадении волос', 'Догляд за шкірою голови при випадінні волосся'),
+          description: tr('Individuell abgestimmtes Pflegekonzept für Kopfhaut und Haar, das das Haarwachstum unterstützen kann. Kosmetische Behandlung, ersetzt keine ärztliche Behandlung.', 'Индивидуально подобранная программа ухода за кожей головы и волосами, которая может поддержать рост волос. Косметическая процедура, не заменяет лечение у врача.', 'Індивідуально підібрана програма догляду за шкірою голови та волоссям, яка може підтримати ріст волосся. Косметична процедура, не замінює лікування в лікаря.'),
           items: [
-            { name: tr('Individuelles Konzept', 'Индивидуальная программа', 'Індивідуальна програма'), price: tr('ab 100 €', 'от 100 €', 'від 100 €') },
+            { name: tr('Individuelles Konzept · nur nach Beratung', 'Индивидуальная программа · только после консультации', 'Індивідуальна програма · лише після консультації'), price: tr('ab 100 €', 'от 100 €', 'від 100 €') },
           ]
         },
         {

@@ -59,15 +59,15 @@ const PMURemover = () => {
       aboutTitle={language === 'de' ? "Was ist PMU Remover?" : language === 'ru' ? "Что такое PMU Remover?" : "Що таке PMU Remover?"}
       aboutDescription={language === 'de' ? [
         'PMU Remover ist eine professionelle Methode zur Entfernung von unerwünschtem oder veraltetem Permanent Make-up. Anders als Laserbehandlungen arbeitet der Remover mit speziellen Lösungen, die die Pigmente schonend und schrittweise aus der Haut lösen können.',
-        'Diese Methode eignet sich besonders bei Fremdarbeiten, verblassten Farben oder wenn Sie einfach einen Neuanfang wünschen. Der Remover kann für Augenbrauen, Lippen und Eyeliner eingesetzt werden.',
+        'Diese Methode eignet sich besonders bei Fremdarbeiten, verblassten Farben oder wenn Sie einfach einen Neuanfang wünschen. Der Remover kann für Augenbrauen, Lippen und Eyeliner sowie für Tattoos eingesetzt werden – ohne Laser.',
         'Die Behandlung erfolgt in 2 Schritten: erst im Salon, dann mit Heimpflege. Die Anzahl der Sitzungen ist individuell – je nach Pigmentierung in der Regel 1-3.'
       ] : language === 'ru' ? [
         'PMU Remover — это профессиональный метод удаления нежелательного или устаревшего перманентного макияжа. В отличие от лазерных процедур, ремувер работает со специальными растворами, которые могут мягко и постепенно выводить пигменты из кожи.',
-        'Этот метод особенно подходит при неудачных работах, выцветших цветах или когда вы просто хотите начать заново. Ремувер можно использовать для бровей, губ и стрелок.',
+        'Этот метод особенно подходит при неудачных работах, выцветших цветах или когда вы просто хотите начать заново. Ремувер можно использовать для бровей, губ и стрелок, а также для тату – без лазера.',
         'Процедура проходит в 2 этапа: сначала в салоне, затем домашний уход. Количество сеансов индивидуально — в зависимости от пигментации обычно 1-3.'
       ] : [
         'PMU Remover — це професійний метод видалення небажаного або застарілого перманентного макіяжу. На відміну від лазерних процедур, ремувер працює зі спеціальними розчинами, які можуть м\'яко та поступово виводити пігменти зі шкіри.',
-        'Цей метод особливо підходить при невдалих роботах, вицвілих кольорах або коли ви просто хочете почати заново. Ремувер можна використовувати для брів, губ та стрілок.',
+        'Цей метод особливо підходить при невдалих роботах, вицвілих кольорах або коли ви просто хочете почати заново. Ремувер можна використовувати для брів, губ та стрілок, а також для тату – без лазера.',
         'Процедура проходить у 2 етапи: спочатку в салоні, потім домашній догляд. Кількість сеансів індивідуальна — залежно від пігментації зазвичай 1-3.'
       ]}
       benefits={language === 'de' ? [
