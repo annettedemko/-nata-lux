@@ -8,10 +8,17 @@ import { searchIndex, SearchItem, Lang } from '@/data/searchIndex';
 import { searchSite } from '@/lib/search';
 import { motion, AnimatePresence } from 'framer-motion';
 
-export const SearchBar = () => {
+interface SearchBarProps {
+  /** Focus the input on mount (header search panel) */
+  autoFocus?: boolean;
+  /** Called after a result is chosen, e.g. to close the header panel */
+  onNavigate?: () => void;
+}
+
+export const SearchBar = ({ autoFocus = false, onNavigate }: SearchBarProps = {}) => {
   const [query, setQuery] = useState('');
   const [results, setResults] = useState<SearchItem[]>([]);
-  const [isOpen, setIsOpen] = useState(false);
+  const [isOpen, setIsOpen] = useState(autoFocus);
   const { language, t } = useLanguage();
   const router = useRouter();
   const searchRef = useRef<HTMLDivElement>(null);
@@ -42,6 +49,7 @@ export const SearchBar = () => {
     setQuery('');
     setResults([]);
     setIsOpen(false);
+    onNavigate?.();
   };
 
   const handleClear = () => {
@@ -76,6 +84,8 @@ export const SearchBar = () => {
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             onFocus={() => setIsOpen(true)}
+            autoFocus={autoFocus}
+            aria-label={t('search.placeholder')}
             placeholder={t('search.placeholder')}
             className="w-full pl-14 pr-12 py-4 rounded-3xl bg-white/95 backdrop-blur-xl border-2 transition-all duration-300 font-medium text-base"
             style={{

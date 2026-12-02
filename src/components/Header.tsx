@@ -1,16 +1,18 @@
 'use client'
 
 import { Link } from '@/components/LinkAdapter'
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { usePathname } from 'next/navigation';
-import { Menu, X, Phone } from 'lucide-react';
+import { Menu, X, Phone, Search } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { Button } from '@/components/ui/button';
 import { motion, AnimatePresence } from 'framer-motion';
 import DikidiConsentDialog, { useDikidiConsent } from './DikidiConsentDialog';
+import { SearchBar } from './SearchBar';
 
 export const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isSearchOpen, setIsSearchOpen] = useState(false);
   const { language, setLanguage, t } = useLanguage();
   const pathname = usePathname();
   const { isDialogOpen, openDikidi, closeDialog } = useDikidiConsent();
@@ -25,6 +27,37 @@ export const Header = () => {
   ];
 
   const isActive = (path: string) => pathname === path;
+
+  const searchLabel = isSearchOpen
+    ? (language === 'de' ? 'Suche schließen' : language === 'ru' ? 'Закрыть поиск' : 'Закрити пошук')
+    : (language === 'de' ? 'Suche öffnen' : language === 'ru' ? 'Открыть поиск' : 'Відкрити пошук');
+
+  const toggleSearch = () => {
+    setIsSearchOpen((open) => !open);
+    setIsMenuOpen(false);
+  };
+
+  useEffect(() => {
+    if (!isSearchOpen) return;
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setIsSearchOpen(false); };
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, [isSearchOpen]);
+
+  // Close the search panel when the page changes
+  useEffect(() => { setIsSearchOpen(false); }, [pathname]);
+
+  const searchButton = (
+    <button
+      type="button"
+      onClick={toggleSearch}
+      aria-label={searchLabel}
+      aria-expanded={isSearchOpen}
+      className="p-2.5 rounded-lg text-brand-coffee hover:text-brand-gold hover:bg-brand-sand/20 transition-colors"
+    >
+      {isSearchOpen ? <X className="w-6 h-6 lg:w-5 lg:h-5" /> : <Search className="w-6 h-6 lg:w-5 lg:h-5" />}
+    </button>
+  );
 
   return (
     <motion.header
@@ -68,6 +101,8 @@ export const Header = () => {
 
           {/* Right Section */}
           <div className="hidden lg:flex items-center space-x-4">
+            {searchButton}
+
             {/* Language Switcher */}
             <div className="flex items-center bg-brand-sand/30 rounded-lg p-1">
               <button
@@ -119,15 +154,37 @@ export const Header = () => {
             </motion.div>
           </div>
 
-          {/* Mobile Menu Button */}
-          <button
-            onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="lg:hidden p-2 text-brand-coffee hover:text-brand-gold transition-colors"
-          >
-            {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
-          </button>
+          {/* Mobile: Search + Menu Button */}
+          <div className="lg:hidden flex items-center">
+            {searchButton}
+            <button
+              onClick={() => { setIsMenuOpen(!isMenuOpen); setIsSearchOpen(false); }}
+              aria-label={language === 'de' ? 'Menü' : language === 'ru' ? 'Меню' : 'Меню'}
+              aria-expanded={isMenuOpen}
+              className="p-2.5 text-brand-coffee hover:text-brand-gold transition-colors"
+            >
+              {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            </button>
+          </div>
         </div>
       </div>
+
+      {/* Search Panel */}
+      <AnimatePresence>
+        {isSearchOpen && (
+          <motion.div
+            initial={{ opacity: 0, y: -8 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -8 }}
+            transition={{ duration: 0.2 }}
+            className="border-t border-brand-gold/10 bg-brand-cream/95 backdrop-blur-md"
+          >
+            <div className="container mx-auto px-4 py-4">
+              <SearchBar autoFocus onNavigate={() => setIsSearchOpen(false)} />
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
 
       {/* Mobile Menu */}
       <AnimatePresence>
