@@ -238,7 +238,7 @@ const Shop = () => {
                 <img
                   src={product.image}
                   alt={product.name}
-                  className={`w-full h-full group-hover:scale-105 transition-transform duration-500 ${product.fitContain ? 'object-contain' : 'object-cover'}`}
+                  className={`w-full h-full group-hover:scale-105 transition-transform duration-500 ${(product as { fitContain?: boolean }).fitContain ? 'object-contain' : 'object-cover'}`}
                 />
               </div>
               <div className="p-6">

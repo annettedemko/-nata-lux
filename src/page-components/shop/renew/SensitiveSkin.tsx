@@ -96,7 +96,7 @@ const SensitiveSkin = () => {
                 image={product.image}
                 hoverImage={product.hoverImage}
                 name={product.name}
-                fitContain={product.fitContain}
+                fitContain={(product as { fitContain?: boolean }).fitContain}
                 hoverFitContain={product.hoverFitContain}
                 delay={index * 100}
               >

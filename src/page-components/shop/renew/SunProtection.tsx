@@ -80,7 +80,7 @@ const SunProtection = () => {
               <ProductCard
                 key={product.id}
                 image={product.image}
-                hoverImage={product.hoverImage}
+                hoverImage={(product as { hoverImage?: string }).hoverImage}
                 name={product.name}
                 delay={index * 100}
               >

@@ -155,11 +155,11 @@ const Training = () => {
                 <div className="flex items-center justify-between mb-6 pb-6 border-b border-brand-gold/10">
                   <div>
                     <p className="text-sm text-brand-coffee/60 mb-1">{language === 'de' ? 'Dauer' : language === 'ru' ? 'Длительность' : 'Тривалість'}</p>
-                    <p className="text-brand-espresso font-semibold">{course.duration}</p>
+                    <p className="text-brand-espresso font-semibold">{(course as { duration?: string }).duration}</p>
                   </div>
                   <div className="text-right">
                     <p className="text-sm text-brand-coffee/60 mb-1">{language === 'de' ? 'Preis' : language === 'ru' ? 'Цена' : 'Ціна'}</p>
-                    <p className="text-2xl font-heading font-semibold text-brand-gold">{course.price}</p>
+                    <p className="text-2xl font-heading font-semibold text-brand-gold">{(course as { price?: string }).price}</p>
                   </div>
                 </div>
               )}

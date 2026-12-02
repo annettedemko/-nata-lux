@@ -564,7 +564,7 @@ const Prices = () => {
                             </div>
                           ) : (
                             <div className="space-y-3">
-                              {column.items.map((item, itemIndex) => (
+                              {((column as { items?: { name: string; price: string }[] }).items ?? []).map((item, itemIndex) => (
                                 <div
                                   key={itemIndex}
                                   className="flex items-start justify-between gap-6 py-2"
