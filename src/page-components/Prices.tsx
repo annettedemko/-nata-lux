@@ -91,12 +91,13 @@ const Prices = () => {
         {
           name: language === 'de' ? 'PMU- & Tattoo-Entfernung (Remover)' : language === 'ru' ? 'Удаление перманента и тату (ремувер)' : 'Видалення перманенту та тату (ремувер)',
           description: language === 'de'
-            ? 'Biochemische Zusammensetzung, die Pigment sanft und hautschonend lösen kann. Auch für Tattoos – Preis nach Beratung.'
+            ? 'Biochemische Zusammensetzung, die Pigment sanft und hautschonend lösen kann.'
             : language === 'ru'
-            ? 'Биохимический состав, который может мягко и бережно для кожи растворять пигмент. Также для тату – цена после консультации.'
-            : 'Біохімічний склад, який може м\'яко та дбайливо для шкіри розчиняти пігмент. Також для тату – ціна після консультації.',
+            ? 'Биохимический состав, который может мягко и бережно для кожи растворять пигмент.'
+            : 'Біохімічний склад, який може м\'яко та дбайливо для шкіри розчиняти пігмент.',
           items: [
-            { name: language === 'de' ? 'Salon + Heimpflege' : language === 'ru' ? 'Процедура в салоне + домашний уход' : 'Процедура в салоні + домашній догляд', price: '95 € + 25 €' },
+            { name: tr('PMU-Entfernung: Salon + Heimpflege', 'Удаление перманента: процедура в салоне + домашний уход', 'Видалення перманенту: процедура в салоні + домашній догляд'), price: '95 € + 25 €' },
+            { name: tr('Tattoo-Entfernung: Salon + Heimpflege', 'Удаление тату: процедура в салоне + домашний уход', 'Видалення тату: процедура в салоні + домашній догляд'), price: '105 € + 35 €' },
             { name: language === 'de' ? 'Kurs (10 Behandlungen + Heimpflege)' : language === 'ru' ? 'Курс (10 процедур + домашний уход)' : 'Курс (10 процедур + домашній догляд)', price: '700 €' },
           ]
         },
@@ -349,7 +350,7 @@ const Prices = () => {
             { name: tr('Spa-Facelift-Massage · 1 Std.', 'Spa Facelift массаж · 1 ч', 'Spa Facelift масаж · 1 год'), price: '110 €' },
             { name: tr('Lymphdrainage-Gesichtsmassage · 1 Std.', 'Лимфодренажный массаж лица · 1 ч', 'Лімфодренажний масаж обличчя · 1 год'), price: '99 €' },
             { name: tr('Facelift-Massage (Straffung des Gesichtsovals) · 1 Std.', 'Массаж Facelift (подтяжка овала лица) · 1 ч', 'Масаж Facelift (підтяжка овалу обличчя) · 1 год'), price: '99 €' },
-            { name: tr('Klassische Gesichtsmassage', 'Классический массаж лица', 'Класичний масаж обличчя'), price: '79 €' },
+            { name: tr('Klassische Gesichtsmassage · 45 Min', 'Классический массаж лица · 45 мин', 'Класичний масаж обличчя · 45 хв'), price: '79 €' },
           ]
         },
         {
