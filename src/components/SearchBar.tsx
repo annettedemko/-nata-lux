@@ -76,7 +76,7 @@ export const SearchBar = ({ autoFocus = false, onNavigate }: SearchBarProps = {}
         />
 
         <div className="relative">
-          <Search className="absolute left-5 top-1/2 -translate-y-1/2 w-5 h-5 text-brand-coffee/40 transition-colors"
+          <Search className="absolute z-10 pointer-events-none left-5 top-1/2 -translate-y-1/2 w-5 h-5 text-brand-coffee/40 transition-colors"
             style={{ color: isOpen ? '#9C7438' : '' }}
           />
           <input
@@ -122,7 +122,7 @@ export const SearchBar = ({ autoFocus = false, onNavigate }: SearchBarProps = {}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 10, scale: 0.95 }}
             transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-            className="absolute top-full mt-3 w-full bg-white/98 backdrop-blur-xl rounded-3xl border-2 overflow-hidden z-50 max-h-96 overflow-y-auto"
+            className="absolute top-full mt-3 w-full bg-white backdrop-blur-xl rounded-3xl border-2 overflow-hidden z-50 max-h-96 overflow-y-auto"
             style={{
               borderColor: 'rgba(197,151,80,0.2)',
               boxShadow: '0 12px 48px rgba(197,151,80,0.12), 0 4px 16px rgba(0,0,0,0.08)',
@@ -185,7 +185,7 @@ export const SearchBar = ({ autoFocus = false, onNavigate }: SearchBarProps = {}
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 10, scale: 0.95 }}
             transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-            className="absolute top-full mt-3 w-full bg-white/98 backdrop-blur-xl rounded-3xl border-2 p-8 text-center z-50"
+            className="absolute top-full mt-3 w-full bg-white backdrop-blur-xl rounded-3xl border-2 p-8 text-center z-50"
             style={{
               borderColor: 'rgba(197,151,80,0.2)',
               boxShadow: '0 12px 48px rgba(197,151,80,0.12), 0 4px 16px rgba(0,0,0,0.08)',

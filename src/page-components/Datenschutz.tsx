@@ -344,14 +344,6 @@ const Datenschutz = () => {
                         ? 'Для анализа поведения пользователей и улучшения нашего сайта. На этом сайте активирована анонимизация IP. Не исключается передача данных на серверы Google в США. Google сертифицирован в соответствии с EU-U.S. Data Privacy Framework.'
                         : 'Для аналізу поведінки користувачів та покращення нашого сайту. На цьому сайті активовано анонімізацію IP. Не виключається передача даних на сервери Google в США. Google сертифіковано відповідно до EU-U.S. Data Privacy Framework.'}
                     </li>
-                    <li>
-                      <span className="font-medium">Ahrefs:</span>{' '}
-                      {language === 'de'
-                        ? 'Zur Analyse der Website-Performance und SEO-Optimierung. Es kann hierbei zu einer Übertragung von Daten in Drittstaaten kommen.'
-                        : language === 'ru'
-                        ? 'Для анализа производительности сайта и SEO-оптимизации. При этом может происходить передача данных в третьи страны.'
-                        : 'Для аналізу продуктивності сайту та SEO-оптимізації. При цьому може відбуватися передача даних до третіх країн.'}
-                    </li>
                   </ul>
                 </div>
 

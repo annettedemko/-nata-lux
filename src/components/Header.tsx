@@ -77,7 +77,7 @@ export const Header = () => {
               whileHover={{ rotate: 5, scale: 1.05 }}
               transition={{ type: "spring", stiffness: 300 }}
             />
-            <div className="text-xl sm:text-2xl font-heading font-semibold text-brand-espresso">
+            <div className="text-xl sm:text-2xl font-heading font-semibold text-brand-espresso whitespace-nowrap lg:hidden xl:block">
               NATA LUX
             </div>
           </Link>
@@ -88,7 +88,7 @@ export const Header = () => {
               <Link
                 key={item.name}
                 to={item.href}
-                className={`px-3 py-2 text-sm font-medium rounded-lg transition-colors ${
+                className={`px-2.5 xl:px-3 py-2 text-sm font-medium rounded-lg transition-colors whitespace-nowrap ${
                   isActive(item.href)
                     ? 'text-brand-gold bg-brand-sand/30'
                     : 'text-brand-coffee hover:text-brand-gold hover:bg-brand-sand/20'
@@ -100,7 +100,7 @@ export const Header = () => {
           </nav>
 
           {/* Right Section */}
-          <div className="hidden lg:flex items-center space-x-4">
+          <div className="hidden lg:flex items-center space-x-2 xl:space-x-4">
             {searchButton}
 
             {/* Language Switcher */}
@@ -140,15 +140,16 @@ export const Header = () => {
             {/* Phone */}
             <a
               href="tel:+4917677267269"
-              className="flex items-center space-x-2 text-brand-coffee hover:text-brand-gold transition-colors"
+              className="flex items-center space-x-2 text-brand-coffee hover:text-brand-gold transition-colors p-2"
+              aria-label="+49 176 77267269"
+              title="+49 176 77267269"
             >
               <Phone className="w-4 h-4" />
-              <span className="text-sm font-medium">+49 176 77267269</span>
             </a>
 
             {/* CTA Button */}
             <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
-              <Button onClick={openDikidi} className="bg-brand-gold hover:bg-brand-gold/90 text-white font-medium rounded-2xl shadow-soft cursor-pointer">
+              <Button onClick={openDikidi} className="bg-brand-gold hover:bg-brand-gold/90 text-white font-medium rounded-2xl shadow-soft cursor-pointer whitespace-nowrap">
                 {t('common.book')}
               </Button>
             </motion.div>

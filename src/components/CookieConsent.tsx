@@ -75,7 +75,7 @@ export function CookieConsent() {
     de: {
       title: 'Cookie-Einstellungen',
       description:
-        'Wir verwenden Cookies, um Ihnen das beste Erlebnis auf unserer Website zu bieten. Technisch notwendige Cookies sind für die Funktion der Website erforderlich. Mit Ihrer Zustimmung verwenden wir auch Analyse-Cookies (Google Analytics, Ahrefs) zur Verbesserung unserer Website.',
+        'Wir verwenden Cookies, um Ihnen das beste Erlebnis auf unserer Website zu bieten. Technisch notwendige Cookies sind für die Funktion der Website erforderlich. Mit Ihrer Zustimmung verwenden wir auch Analyse-Cookies (Google Analytics) zur Verbesserung unserer Website.',
       acceptAll: 'Alle akzeptieren',
       rejectAll: 'Alle ablehnen',
       necessary: 'Nur notwendige',
@@ -85,7 +85,7 @@ export function CookieConsent() {
     ru: {
       title: 'Настройки Cookie',
       description:
-        'Мы используем файлы Cookie, чтобы предоставить вам лучший опыт на нашем сайте. Технически необходимые Cookie требуются для работы сайта. С вашего согласия мы также используем аналитические Cookie (Google Analytics, Ahrefs) для улучшения нашего сайта.',
+        'Мы используем файлы Cookie, чтобы предоставить вам лучший опыт на нашем сайте. Технически необходимые Cookie требуются для работы сайта. С вашего согласия мы также используем аналитические Cookie (Google Analytics) для улучшения нашего сайта.',
       acceptAll: 'Принять все',
       rejectAll: 'Отклонить все',
       necessary: 'Только необходимые',
@@ -95,7 +95,7 @@ export function CookieConsent() {
     ua: {
       title: 'Налаштування Cookie',
       description:
-        'Ми використовуємо файли Cookie, щоб надати вам найкращий досвід на нашому сайті. Технічно необхідні Cookie потрібні для роботи сайту. З вашої згоди ми також використовуємо аналітичні Cookie (Google Analytics, Ahrefs) для покращення нашого сайту.',
+        'Ми використовуємо файли Cookie, щоб надати вам найкращий досвід на нашому сайті. Технічно необхідні Cookie потрібні для роботи сайту. З вашої згоди ми також використовуємо аналітичні Cookie (Google Analytics) для покращення нашого сайту.',
       acceptAll: 'Прийняти всі',
       rejectAll: 'Відхилити всі',
       necessary: 'Тільки необхідні',
@@ -154,7 +154,7 @@ export function CookieConsent() {
             <div>
               <button
                 onClick={handleOpenSettings}
-                className="text-sm text-brand-gold hover:text-brand-gold/80 transition-colors underline font-medium"
+                className="text-sm text-brand-espresso hover:text-brand-gold transition-colors underline font-medium py-2"
               >
                 {t.settings}
               </button>

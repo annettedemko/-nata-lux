@@ -72,7 +72,7 @@ export function CookieSettings({ isOpen, onClose }: CookieSettingsProps) {
       analytics: {
         title: 'Statistik / Analytics',
         description:
-          'Diese Cookies helfen uns zu verstehen, wie Besucher mit unserer Website interagieren. Wir verwenden Google Analytics und Ahrefs zur Verbesserung unserer Website.',
+          'Diese Cookies helfen uns zu verstehen, wie Besucher mit unserer Website interagieren. Wir verwenden Google Analytics zur Verbesserung unserer Website.',
       },
       save: 'Speichern',
       acceptAll: 'Alle akzeptieren',
@@ -94,7 +94,7 @@ export function CookieSettings({ isOpen, onClose }: CookieSettingsProps) {
       analytics: {
         title: 'Статистика / Аналитика',
         description:
-          'Эти Cookie помогают нам понять, как посетители взаимодействуют с нашим сайтом. Мы используем Google Analytics и Ahrefs для улучшения нашего сайта.',
+          'Эти Cookie помогают нам понять, как посетители взаимодействуют с нашим сайтом. Мы используем Google Analytics для улучшения нашего сайта.',
       },
       save: 'Сохранить',
       acceptAll: 'Принять все',
@@ -116,7 +116,7 @@ export function CookieSettings({ isOpen, onClose }: CookieSettingsProps) {
       analytics: {
         title: 'Статистика / Аналітика',
         description:
-          'Ці Cookie допомагають нам зрозуміти, як відвідувачі взаємодіють з нашим сайтом. Ми використовуємо Google Analytics та Ahrefs для покращення нашого сайту.',
+          'Ці Cookie допомагають нам зрозуміти, як відвідувачі взаємодіють з нашим сайтом. Ми використовуємо Google Analytics для покращення нашого сайту.',
       },
       save: 'Зберегти',
       acceptAll: 'Прийняти всі',
