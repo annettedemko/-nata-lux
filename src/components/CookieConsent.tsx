@@ -5,6 +5,7 @@ import { X, Cookie } from 'lucide-react'
 import { useLanguage } from '@/contexts/LanguageContext'
 import Link from 'next/link'
 import { CookieSettings } from './CookieSettings'
+import { loadAnalytics } from '@/lib/analytics'
 
 export function CookieConsent() {
   const { language } = useLanguage()
@@ -12,15 +13,8 @@ export function CookieConsent() {
   const [isLoaded, setIsLoaded] = useState(false)
   const [showSettings, setShowSettings] = useState(false)
 
-  const initializeAnalytics = () => {
-    // Grant consent for analytics when user accepts
-    if (typeof window !== 'undefined' && typeof (window as any).gtag === 'function') {
-      (window as any).gtag('consent', 'update', {
-        'analytics_storage': 'granted',
-      });
-      console.log('✅ Google Analytics activated - consent granted (Consent Mode v2)')
-    }
-  }
+  // Google Analytics is loaded only now, after consent (nothing is requested before)
+  const initializeAnalytics = () => loadAnalytics()
 
   useEffect(() => {
     // Check if user has already made a choice
@@ -29,7 +23,7 @@ export function CookieConsent() {
 
     if (!consent) {
       setIsVisible(true)
-    } else if (consent === 'accepted' && analytics === 'true') {
+    } else if (analytics === 'true') {
       // User previously accepted - activate analytics
       initializeAnalytics()
     }

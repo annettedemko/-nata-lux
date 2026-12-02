@@ -1,6 +1,8 @@
 'use client'
 
-import { ReactNode } from 'react'
+import { ReactNode, useEffect, useRef } from 'react'
+import { usePathname } from 'next/navigation'
+import { trackPageView } from '@/lib/analytics'
 import { Toaster } from "@/components/ui/toaster"
 import { Toaster as Sonner } from "@/components/ui/sonner"
 import { TooltipProvider } from "@/components/ui/tooltip"
@@ -23,6 +25,20 @@ function PageTitleUpdater() {
   return null
 }
 
+/** Sends a GA page_view on client-side navigation (no-op without consent) */
+function AnalyticsPageViews() {
+  const pathname = usePathname()
+  const lastPath = useRef<string | null>(null)
+  useEffect(() => {
+    // The first page view is sent by gtag 'config' when analytics loads
+    if (lastPath.current !== null && lastPath.current !== pathname) {
+      trackPageView(pathname)
+    }
+    lastPath.current = pathname
+  }, [pathname])
+  return null
+}
+
 export function ClientLayout({ children }: { children: ReactNode }) {
   return (
     <Providers>
@@ -31,6 +47,7 @@ export function ClientLayout({ children }: { children: ReactNode }) {
         <Sonner />
         <LanguageProvider>
           <PageTitleUpdater />
+          <AnalyticsPageViews />
           <HreflangTags />
           <BreadcrumbInjector />
           <ScrollToTop />

@@ -1,6 +1,5 @@
 import type { Metadata } from 'next'
 import { Playfair_Display, Cormorant_Garamond, Inter } from 'next/font/google'
-import Script from 'next/script'
 import '../src/index.css'
 import { ClientLayout } from './client-layout'
 
@@ -128,31 +127,7 @@ export default function RootLayout({
           }}
         />
 
-        {/* Google Analytics */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-9WW8PXXRQ0"
-          strategy="afterInteractive"
-        />
-        <Script id="google-analytics" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-
-            // Default consent to denied (GDPR/DSGVO compliant - Consent Mode v2)
-            gtag('consent', 'default', {
-              'analytics_storage': 'denied',
-              'functionality_storage': 'granted',
-              'security_storage': 'granted',
-              'wait_for_update': 500
-            });
-
-            gtag('config', 'G-9WW8PXXRQ0', {
-              page_path: window.location.pathname,
-              'anonymize_ip': true
-            });
-          `}
-        </Script>
+        {/* Google Analytics: loaded only after cookie consent, see src/lib/analytics.ts */}
       </head>
       <body className={`${playfair.variable} ${cormorant.variable} ${inter.variable} font-heading`}>
         <ClientLayout>

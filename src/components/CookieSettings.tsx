@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react'
 import { X, Cookie, Shield, BarChart3 } from 'lucide-react'
 import { useLanguage } from '@/contexts/LanguageContext'
+import { loadAnalytics, revokeAnalytics } from '@/lib/analytics'
 
 interface CookieSettingsProps {
   isOpen: boolean
@@ -21,25 +22,8 @@ export function CookieSettings({ isOpen, onClose }: CookieSettingsProps) {
     }
   }, [isOpen])
 
-  const initializeAnalytics = () => {
-    // Grant consent for analytics when user accepts
-    if (typeof window !== 'undefined' && typeof (window as any).gtag === 'function') {
-      (window as any).gtag('consent', 'update', {
-        'analytics_storage': 'granted',
-      });
-      console.log('✅ Google Analytics activated - consent granted (Consent Mode v2)')
-    }
-  }
-
-  const revokeAnalytics = () => {
-    // Revoke consent for analytics
-    if (typeof window !== 'undefined' && typeof (window as any).gtag === 'function') {
-      (window as any).gtag('consent', 'update', {
-        'analytics_storage': 'denied',
-      });
-      console.log('❌ Google Analytics deactivated - consent revoked')
-    }
-  }
+  // Google Analytics is loaded only after consent; withdrawing stops it and deletes its cookies
+  const initializeAnalytics = () => loadAnalytics()
 
   const handleSave = () => {
     localStorage.setItem('cookie-consent', 'custom')
