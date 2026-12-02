@@ -17,6 +17,8 @@ export interface SearchItem {
   description: Text;
   category: Text;
   keywords: string[];
+  /** Queries containing any of these stems never show this item */
+  exclude?: string[];
 }
 
 const CAT = {
@@ -74,16 +76,32 @@ export const searchIndex: SearchItem[] = [
       'wimpernverlängerung', 'wimpern verlängern', 'wimpernverlängerungen', 'wimpernverdichtung', 'künstliche wimpern', 'falsche wimpern',
       'lash extensions', 'eyelash extensions', 'lashes', 'klassik', 'classic', '1:1', '2d', '3d', 'volumen', 'volume', 'mega volumen', 'mega volume',
       'russian volume', 'hollywood', 'l-curl', 'strahlen', 'untere wimpern', 'auffüllen', 'refill', 'korrektur', 'wimpern entfernen',
+      'wimpernentfernung', 'wimpern entfernung',
       'наращивание ресниц', 'нарощенные ресницы', 'ресницы', 'реснички', 'наращивание', 'классика', 'объем', 'объём', 'мегаобъем', '2д', '3д',
       'голливуд', 'лучики', 'коррекция ресниц', 'снятие ресниц', 'наращенные ресницы', 'нарашивание',
       'нарощування вій', 'вії', 'нарощування', 'класика', 'обєм', 'мегаобєм', 'корекція вій', 'зняття вій',
     ],
   },
   {
+    id: 'lash-removal',
+    path: '/prices#lashes-brows',
+    title: { de: 'Wimpernentfernung', ru: 'Снятие ресниц', ua: 'Зняття вій' },
+    description: {
+      de: 'Entfernung von Wimpernverlängerung: eigene Arbeit kostenlos, fremde Arbeit 20 €',
+      ru: 'Снятие наращенных ресниц: своя работа бесплатно, чужая работа 20 €',
+      ua: 'Зняття нарощених вій: своя робота безкоштовно, чужа робота 20 €',
+    },
+    category: CAT.lash,
+    keywords: [
+      'wimpernentfernung', 'wimpern entfernen', 'wimpern entfernung', 'wimpernverlängerung entfernen', 'lash removal', 'extensions entfernen',
+      'снятие ресниц', 'снять ресницы', 'снятие наращивания', 'зняття вій', 'зняти вії', 'зняття нарощування',
+    ],
+  },
+  {
     id: 'lamination',
     path: '/services/wimpern-augenbrauen-laminierung',
     title: {
-      de: 'Wimpern- & Augenbrauen-Laminierung',
+      de: 'Lash Lifting / Wimpernwelle & Augenbrauen-Laminierung',
       ru: 'Ламинирование ресниц и бровей',
       ua: 'Ламінування вій та брів',
     },
@@ -190,9 +208,9 @@ export const searchIndex: SearchItem[] = [
     path: '/services/pmu-remover',
     title: { de: 'PMU- & Tattoo-Entfernung (Remover)', ru: 'Удаление перманента и тату (ремувер)', ua: 'Видалення перманенту та тату (ремувер)' },
     description: {
-      de: 'Sanfte Pigmententfernung ohne Laser: Salon + Heimpflege',
-      ru: 'Мягкое удаление пигмента без лазера: салон + домашний уход',
-      ua: 'М’яке видалення пігменту без лазера: салон + домашній догляд',
+      de: 'Sanfte Pigmententfernung: Salon + Heimpflege',
+      ru: 'Мягкое удаление пигмента: салон + домашний уход',
+      ua: 'М’яке видалення пігменту: салон + домашній догляд',
     },
     category: CAT.pmu,
     keywords: [
@@ -221,6 +239,8 @@ export const searchIndex: SearchItem[] = [
       'подмышки', 'бикини', 'интим', 'ноги', 'усики', 'спина', 'всё тело', 'мужская эпиляция', 'лазерна епіляція', 'епіляція', 'видалення волосся',
       'пахви', 'бікіні', 'ноги', 'чоловіча епіляція',
     ],
+    // Laser tattoo removal is reserved for doctors (NiSV) and is not offered here
+    exclude: ['tatt', 'tato', 'тату', 'татуаж'],
   },
 
   // ───────────── Gesicht & Anti-Aging ─────────────
@@ -289,7 +309,7 @@ export const searchIndex: SearchItem[] = [
   {
     id: 'biostrom',
     path: '/services/apparative-anti-aging/biostrom',
-    title: { de: 'Biostrom (Mikrostrom)', ru: 'Биотоки (микротоки)', ua: 'Біоструми (мікроструми)' },
+    title: { de: 'Biostrom / Microstrom', ru: 'Биотоки / микротоки', ua: 'Біоструми / мікроструми' },
     description: {
       de: 'Mikrostrom-Behandlung für das Gesicht, 1 Std.',
       ru: 'Микротоковая процедура для лица, 1 ч',

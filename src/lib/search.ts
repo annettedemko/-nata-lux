@@ -145,6 +145,7 @@ function runSearch(query: string, items: SearchItem[], requireAll: boolean): Sea
   if (!words.length) return [];
   const scored: { item: SearchItem; score: number }[] = [];
   for (const p of prepare(items)) {
+    if (p.item.exclude?.some((x) => q.includes(normalize(x)))) continue;
     let score = 0;
     let matched = 0;
     for (const w of words) {
