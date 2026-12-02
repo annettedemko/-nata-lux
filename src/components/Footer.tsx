@@ -10,6 +10,36 @@ export const Footer = () => {
   const { t, language } = useLanguage();
   const [showCookieSettings, setShowCookieSettings] = useState(false);
 
+  const tr = (de: string, ru: string, ua: string) =>
+    language === 'de' ? de : language === 'ru' ? ru : ua;
+
+  // Labels include the alternative names clients search for
+  const serviceLinks = [
+    { to: '/services/wimpernverlaengerung', label: t('lashesbrows.extensions') },
+    {
+      to: '/services/wimpern-augenbrauen-laminierung',
+      label: tr('Lash Lifting / Wimpernwelle & Augenbrauen-Laminierung', 'Ламинирование и лифтинг ресниц и бровей', 'Ламінування та ліфтинг вій і брів'),
+    },
+    { to: '/services/powder-brows', label: tr('Powder Brows / Augenbrauen-Pigmentierung', 'Пудровые брови / перманент бровей', 'Пудрові брови / перманент брів') },
+    { to: '/services/aquarell-lips', label: t('pmu.lips') },
+    { to: '/services/wimpernkranz', label: t('pmu.eyeliner') },
+    { to: '/services/pmu-remover', label: tr('PMU-Entfernung mit Remover', 'Удаление перманента ремувером', 'Видалення перманенту ремувером') },
+    { to: '/laser', label: t('laser.triwave') },
+    { to: '/services/apparative-anti-aging', label: t('antiaging.devices') },
+    { to: '/services/apparative-anti-aging/biostrom', label: tr('Biostrom / Microstrom', 'Биотоки / микротоки', 'Біоструми / мікроструми') },
+    { to: '/services/koerperbehandlungen', label: t('antiaging.body') },
+    { to: '/massagen', label: tr('Massagen & Lymphdrainage', 'Массажи и лимфодренаж', 'Масажі та лімфодренаж') },
+    { to: '/services/gesichtsreinigung', label: t('antiaging.facial') },
+    { to: '/prices#facial-care', label: tr('Gesichtsmassage', 'Массаж лица', 'Масаж обличчя') },
+    { to: '/prices#facial-care', label: tr('Peelings (Enzym, Säure, Pro Glow)', 'Пилинги (энзимный, кислотный, Pro Glow)', 'Пілінги (ензимний, кислотний, Pro Glow)') },
+    { to: '/services/phonophorese', label: t('antiaging.phonophoresis') },
+    { to: '/services/microneedling', label: t('antiaging.microneedling') },
+    {
+      to: '/services/darsonval-haare',
+      label: tr('Darsonval & Kopfhautpflege bei Haarausfall', 'Дарсонваль и уход при выпадении волос', 'Дарсонваль і догляд при випадінні волосся'),
+    },
+  ];
+
   return (
     <footer className="bg-brand-latte/90 backdrop-blur-md border-t border-brand-gold/10 relative z-10">
       <div className="container mx-auto px-4 py-12">
@@ -30,110 +60,16 @@ export const Footer = () => {
               {t('nav.services')}
             </h4>
             <ul className="space-y-2 text-sm grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-2 gap-x-4">
-              <li>
-                <Link
-                  to="/services/wimpernverlaengerung"
-                  className="text-brand-coffee/70 hover:text-brand-gold transition-colors"
-                >
-                  {t('lashesbrows.extensions')}
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/services/wimpern-augenbrauen-laminierung"
-                  className="text-brand-coffee/70 hover:text-brand-gold transition-colors"
-                >
-                  {t('lashesbrows.lashlifting')} & {t('lashesbrows.browlifting')}
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/services/powder-brows"
-                  className="text-brand-coffee/70 hover:text-brand-gold transition-colors"
-                >
-                  {t('pmu.brows')}
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/services/aquarell-lips"
-                  className="text-brand-coffee/70 hover:text-brand-gold transition-colors"
-                >
-                  {t('pmu.lips')}
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/services/wimpernkranz"
-                  className="text-brand-coffee/70 hover:text-brand-gold transition-colors"
-                >
-                  {t('pmu.eyeliner')}
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/services/pmu-remover"
-                  className="text-brand-coffee/70 hover:text-brand-gold transition-colors"
-                >
-                  {t('pmu.removal')}
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/laser"
-                  className="text-brand-coffee/70 hover:text-brand-gold transition-colors"
-                >
-                  {t('laser.triwave')}
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/services/apparative-anti-aging"
-                  className="text-brand-coffee/70 hover:text-brand-gold transition-colors"
-                >
-                  {t('antiaging.devices')}
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/services/koerperbehandlungen"
-                  className="text-brand-coffee/70 hover:text-brand-gold transition-colors"
-                >
-                  {t('antiaging.body')}
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/services/gesichtsreinigung"
-                  className="text-brand-coffee/70 hover:text-brand-gold transition-colors"
-                >
-                  {t('antiaging.facial')}
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/services/phonophorese"
-                  className="text-brand-coffee/70 hover:text-brand-gold transition-colors"
-                >
-                  {t('antiaging.phonophoresis')}
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/services/microneedling"
-                  className="text-brand-coffee/70 hover:text-brand-gold transition-colors"
-                >
-                  {t('antiaging.microneedling')}
-                </Link>
-              </li>
-              <li>
-                <Link
-                  to="/services/darsonval-haare"
-                  className="text-brand-coffee/70 hover:text-brand-gold transition-colors"
-                >
-                  {t('antiaging.darsonval')}
-                </Link>
-              </li>
+              {serviceLinks.map(({ to, label }) => (
+                <li key={to + label}>
+                  <Link
+                    to={to}
+                    className="text-brand-coffee/70 hover:text-brand-gold transition-colors"
+                  >
+                    {label}
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
 

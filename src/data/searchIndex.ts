@@ -96,10 +96,11 @@ export const searchIndex: SearchItem[] = [
     keywords: [
       'laminierung', 'wimpernlaminierung', 'augenbrauenlaminierung', 'lash lifting', 'lashlifting', 'wimpernlifting', 'brow lifting', 'browlifting',
       'brow lamination', 'lash lamination', 'wimpernwelle', 'wimpernwelle färben', 'wimpern färben', 'augenbrauen färben', 'lash botox', 'botox wimpern',
-      'keratin', 'wimpern curl', 'lifting',
+      'keratin', 'wimpern curl', 'lifting', 'lash lift', 'wimpern welle', 'dauerwelle wimpern', 'wimperndauerwelle',
       'ламинирование', 'ламинирование ресниц', 'ламинирование бровей', 'ламинация', 'лифтинг ресниц', 'лифтинг бровей', 'волна ресниц',
       'ботокс для ресниц', 'ботокс ресниц', 'ботокс', 'кератин', 'кератиновое', 'окрашивание ресниц', 'окрашивание бровей', 'покраска ресниц',
       'ламінування', 'ламінування вій', 'ламінування брів', 'ліфтинг вій', 'хвиля вій', 'ботокс для вій', 'фарбування вій', 'фарбування брів',
+      'завивка ресниц', 'лэшлифтинг', 'лешліфтинг', 'завивка вій',
     ],
   },
   {
@@ -147,8 +148,9 @@ export const searchIndex: SearchItem[] = [
     category: CAT.pmu,
     keywords: [
       'powder brows', 'powderbrows', 'puderbrauen', 'pudertechnik', 'augenbrauen permanent', 'augenbrauen tattoo', 'ombre brows', 'microblading', 'shading',
+      'augenbrauen pigmentierung', 'augenbrauenpigmentierung', 'pigmentierung', 'brauenpigmentierung', 'permanent make-up augenbrauen',
       'пудровые брови', 'пудра', 'пудровое напыление', 'напыление бровей', 'татуаж бровей', 'перманент бровей', 'омбре', 'шейдинг', 'микроблейдинг',
-      'пудрові брови', 'напилення брів', 'татуаж брів', 'перманент брів',
+      'пудрові брови', 'напилення брів', 'татуаж брів', 'перманент брів', 'пігментація брів', 'пигментация бровей',
     ],
   },
   {
@@ -195,8 +197,9 @@ export const searchIndex: SearchItem[] = [
     category: CAT.pmu,
     keywords: [
       'pmu remover', 'remover', 'pmu entfernen', 'permanent make-up entfernen', 'tattoo entfernen', 'pigment entfernen', 'pmu entfernung', 'removal',
+      'tattooentfernung', 'tattoo entfernung', 'tattooentfernung mit remover', 'permanent make-up entfernung', 'permanent make-up entfernung mit remover', 'pmu entfernung mit remover',
       'ремувер', 'удаление перманента', 'удаление татуажа', 'выведение татуажа', 'выведение пигмента', 'удалить перманент', 'удаление пм',
-      'видалення перманенту', 'видалення татуажу', 'виведення пігменту',
+      'видалення перманенту', 'видалення татуажу', 'виведення пігменту', 'удаление тату', 'выведение тату', 'видалення тату', 'виведення тату',
     ],
   },
 
@@ -294,7 +297,7 @@ export const searchIndex: SearchItem[] = [
     },
     category: CAT.face,
     keywords: [
-      'biostrom', 'mikrostrom', 'microcurrent', 'mikrostromtherapie', 'strom', 'reizstrom',
+      'biostrom', 'mikrostrom', 'microstrom', 'micro strom', 'microcurrent', 'mikrostromtherapie', 'microstromtherapie', 'biostrom microstrom', 'strom', 'reizstrom',
       'биотоки', 'микротоки', 'микротоковая терапия', 'токи', 'миостимуляция', 'биоток',
       'біоструми', 'мікроструми', 'мікрострумова терапія', 'біотоки', 'мікротоки',
     ],
@@ -360,7 +363,7 @@ export const searchIndex: SearchItem[] = [
     },
     category: CAT.face,
     keywords: [
-      'gesichtsmassage', 'facelift', 'facelift massage', 'spa', 'lymphdrainage gesicht', 'gesichtsoval', 'kobido', 'face massage',
+      'gesichtsmassage', 'gesichts massage', 'facelift', 'facelift massage', 'spa', 'lymphdrainage gesicht', 'lymphdrainage gesichtsmassage', 'gesichtsoval', 'kobido', 'face massage', 'massage gesicht',
       'массаж лица', 'фейслифтинг', 'фейс лифтинг', 'лимфодренаж лица', 'лимфодренажный массаж', 'овал лица', 'кобидо', 'скульптурный массаж',
       'масаж обличчя', 'лімфодренаж обличчя', 'лімфодренажний масаж', 'овал обличчя',
     ],
@@ -377,7 +380,8 @@ export const searchIndex: SearchItem[] = [
     category: CAT.face,
     keywords: [
       'peeling', 'peelings', 'chemisches peeling', 'säurepeeling', 'fruchtsäure', 'enzympeeling', 'aha', 'pha', 'bha', 'multi-acid', 'glow',
-      'enzyme pure skin', 'fresh glow', 'pro glow', 'exfoliation', 'pigmentflecken',
+      'enzyme pure skin', 'fresh glow', 'pro glow', 'pro-glow', 'proglow', 'exfoliation', 'pigmentflecken',
+      'enzymatisches peeling', 'enzymatische peeling', 'enzympeeling', 'säure peeling', 'saeurepeeling', 'peeling verschiedene arten', 'gesichtspeeling',
       'пилинг', 'пилинги', 'химический пилинг', 'кислотный пилинг', 'энзимный пилинг', 'ферментный пилинг', 'кислоты', 'отшелушивание', 'пигментация',
       'пілінг', 'пілінги', 'хімічний пілінг', 'кислотний пілінг', 'ензимний пілінг', 'відлущування', 'пігментація',
     ],
@@ -428,9 +432,9 @@ export const searchIndex: SearchItem[] = [
     category: CAT.hair,
     keywords: [
       'darsonval', 'darsonvalisation', 'haare', 'haarwachstum', 'haarausfall', 'dünnes haar', 'kopfhaut', 'kopfhautpflege', 'kopfmassage',
-      'haarpflege', 'enhair', 'biorepair', 'haarwurzeln',
+      'haarpflege', 'enhair', 'biorepair', 'haarwurzeln', 'haarausfall therapie', 'haarausfalltherapie', 'haarausfall behandlung', 'haarausfallbehandlung', 'kopfhautbehandlung',
       'дарсонваль', 'дарсанваль', 'волосы', 'выпадение волос', 'рост волос', 'облысение', 'кожа головы', 'массаж головы', 'луковицы', 'трихология',
-      'волосся', 'випадіння волосся', 'ріст волосся', 'шкіра голови', 'масаж голови',
+      'волосся', 'випадіння волосся', 'ріст волосся', 'шкіра голови', 'масаж голови', 'лечение выпадения волос', 'процедура от выпадения волос', 'догляд при випадінні волосся',
     ],
   },
 
@@ -446,7 +450,7 @@ export const searchIndex: SearchItem[] = [
     },
     category: CAT.body,
     keywords: [
-      'massage', 'massagen', 'apparative massage', 'körpermassage', 'lymphdrainage', 'lymphe', 'anti-cellulite', 'cellulite', 'orangenhaut',
+      'massage', 'massagen', 'apparative massage', 'körpermassage', 'lymphdrainage', 'lymphdrainage massage', 'lymphdrainagemassage', 'lymphe', 'anti-cellulite', 'cellulite', 'orangenhaut',
       'bodyforming', 'figurformung', 'abnehmen', 'vakuummassage', 'lpg', 'endermologie', 'hautstraffung', 'infrarot',
       'массаж', 'массажи', 'аппаратный массаж', 'массаж тела', 'лимфодренаж', 'лимфодренажный', 'антицеллюлитный', 'целлюлит', 'апельсиновая корка',
       'бодиформинг', 'похудение', 'вакуумный массаж', 'лпж', 'lpg массаж', 'подтяжка кожи', 'объемы', 'объёмы',

@@ -83,7 +83,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/prices',
       'Preise – Nata Lux Beauty Studio München',
-      'Transparente Preisliste für alle Beauty-Behandlungen: Wimpern, Permanent Make-up, Laser, Anti-Aging, Gesichtspflege und mehr. Kein Ausweis von MwSt. gem. §19 UStG.'
+      'Transparente Preisliste: Lash Lifting / Wimpernwelle, Permanent Make-up, Laser, Biostrom, Gesichtsmassage, Peelings (Enzym, Säure, Pro Glow), Kopfhautpflege und mehr. Kein Ausweis von MwSt. gem. §19 UStG.'
     ),
     titles: {
       de: 'Preise – Nata Lux Beauty Studio München',
@@ -118,13 +118,13 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
   '/massagen': {
     metadata: createPageMeta(
       '/massagen',
-      'Apparative Massagen München – Lymphdrainage, Anti-Cellulite, Bodyforming | Nata Lux',
+      'Apparative Massagen & Lymphdrainage-Massage München – Anti-Cellulite, Bodyforming | Nata Lux',
       'Professionelle apparative Massagen in München: Lymphdrainage, Anti-Cellulite Massage, Bodyforming, Vakuum Massage, RF Massage, Hautstraffung. Ab 79€. Jetzt Termin buchen!'
     ),
     titles: {
-      de: 'Apparative Massagen München – Nata Lux',
-      ru: 'Аппаратные массажи Мюнхен – Nata Lux',
-      ua: 'Апаратні масажі Мюнхен – Nata Lux',
+      de: 'Massagen & Lymphdrainage München – Nata Lux',
+      ru: 'Аппаратные массажи и лимфодренаж Мюнхен – Nata Lux',
+      ua: 'Апаратні масажі та лімфодренаж Мюнхен – Nata Lux',
     },
   },
   '/laser': {
@@ -254,25 +254,25 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
   '/services/wimpern-augenbrauen-laminierung': {
     metadata: createPageMeta(
       '/services/wimpern-augenbrauen-laminierung',
-      'Wimpern- & Augenbrauen-Laminierung München | Nata Lux',
-      'Wimpern- und Augenbrauen-Laminierung in München. Natürlicher Lifting-Effekt, mehr Volumen und perfekte Form. Hält in der Regel 6-8 Wochen.'
+      'Lash Lifting & Wimpernwelle München – Wimpern- & Augenbrauen-Laminierung | Nata Lux',
+      'Lash Lifting / Wimpernwelle und Augenbrauen-Laminierung in München, mit Färbung 65 €. Natürlicher Lifting-Effekt und schöne Form. Hält in der Regel 6-8 Wochen.'
     ),
     titles: {
-      de: 'Wimpern- & Augenbrauen-Laminierung – Nata Lux München',
-      ru: 'Ламинирование ресниц и бровей – Nata Lux Мюнхен',
-      ua: 'Ламінування вій та брів – Nata Lux Мюнхен',
+      de: 'Lash Lifting / Wimpernwelle & Laminierung – Nata Lux München',
+      ru: 'Ламинирование и лифтинг ресниц и бровей – Nata Lux Мюнхен',
+      ua: 'Ламінування та ліфтинг вій і брів – Nata Lux Мюнхен',
     },
   },
   '/services/powder-brows': {
     metadata: createPageMeta(
       '/services/powder-brows',
-      'Powder Brows München – Permanent Make-up Augenbrauen | Nata Lux',
-      'Powder Brows in München: Natürlicher Puder-Effekt für perfekte Augenbrauen. Professionelles Permanent Make-up mit modernster Technik.'
+      'Powder Brows München – Augenbrauen-Pigmentierung & Permanent Make-up | Nata Lux',
+      'Powder Brows / Augenbrauen-Pigmentierung in München: natürlicher Puder-Effekt für schön geformte Augenbrauen. Permanent Make-up mit moderner Technik.'
     ),
     titles: {
-      de: 'Powder Brows – Nata Lux München',
-      ru: 'Пудровые брови – Nata Lux Мюнхен',
-      ua: 'Пудрові брови – Nata Lux Мюнхен',
+      de: 'Powder Brows / Augenbrauen-Pigmentierung – Nata Lux München',
+      ru: 'Пудровые брови / перманент бровей – Nata Lux Мюнхен',
+      ua: 'Пудрові брови / перманент брів – Nata Lux Мюнхен',
     },
   },
   '/services/aquarell-lips': {
@@ -302,8 +302,8 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
   '/services/pmu-remover': {
     metadata: createPageMeta(
       '/services/pmu-remover',
-      'PMU Remover München – Permanent Make-up Entfernung | Nata Lux',
-      'Professionelle Entfernung von Permanent Make-up in München. Schonende Remover-Technik für Augenbrauen, Lippen und Lidstrich.'
+      'PMU Remover München – Permanent Make-up Entfernung mit Remover | Nata Lux',
+      'Permanent Make-up Entfernung mit Remover in München (ohne Laser). Schonende Remover-Technik für Augenbrauen, Lippen und Lidstrich.'
     ),
     titles: {
       de: 'PMU Remover – Nata Lux München',
@@ -352,13 +352,13 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
   '/services/darsonval-haare': {
     metadata: createPageMeta(
       '/services/darsonval-haare',
-      'Darsonval für Kopfhaut & Haare München – Kopfhautpflege | Nata Lux',
-      'Darsonval-Behandlung für die Haare in München: Stimulation der Kopfhaut, kann das Haarwachstum unterstützen und die Durchblutung der Kopfhaut anregen.'
+      'Darsonval & Kopfhautpflege bei Haarausfall München | Nata Lux',
+      'Kosmetische Kopfhautpflege bei Haarausfall in München: Darsonval, Microneedling + ENHAIR, individuelles Konzept ab 100 € nach Beratung. Ersetzt keine ärztliche Behandlung.'
     ),
     titles: {
-      de: 'Darsonval Haare – Nata Lux München',
-      ru: 'Дарсонваль для волос – Nata Lux Мюнхен',
-      ua: 'Дарсонваль для волосся – Nata Lux Мюнхен',
+      de: 'Darsonval & Kopfhautpflege bei Haarausfall – Nata Lux München',
+      ru: 'Дарсонваль и уход при выпадении волос – Nata Lux Мюнхен',
+      ua: 'Дарсонваль і догляд при випадінні волосся – Nata Lux Мюнхен',
     },
   },
 
@@ -402,13 +402,13 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
   '/services/apparative-anti-aging/biostrom': {
     metadata: createPageMeta(
       '/services/apparative-anti-aging/biostrom',
-      'Biostrom München – Mikrostrom-Gesichtsbehandlung | Nata Lux',
-      'Biostrom-Behandlung in München: Mikrostrom-Anwendung für ein strafferes Gesichtsbild, kann Muskeltonus und Hauterneuerung unterstützen. Non-invasives Anti-Aging.'
+      'Biostrom / Microstrom München – Mikrostrom-Gesichtsbehandlung | Nata Lux',
+      'Biostrom- / Microstrom-Behandlung in München: Mikrostrom-Anwendung für ein strafferes Gesichtsbild, kann Muskeltonus und Hauterneuerung unterstützen. Non-invasives Anti-Aging.'
     ),
     titles: {
-      de: 'Biostrom – Nata Lux München',
-      ru: 'Биоток – Nata Lux Мюнхен',
-      ua: 'Біострум – Nata Lux Мюнхен',
+      de: 'Biostrom / Microstrom – Nata Lux München',
+      ru: 'Биотоки / микротоки – Nata Lux Мюнхен',
+      ua: 'Біоструми / мікроструми – Nata Lux Мюнхен',
     },
   },
   '/services/apparative-anti-aging/ultraschall': {
