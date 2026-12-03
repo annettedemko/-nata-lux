@@ -32,6 +32,7 @@ import {
 import { motion, AnimatePresence } from 'framer-motion';
 import { useState } from 'react';
 import { GoogleMapsEmbed } from '@/components/GoogleMapsEmbed';
+import { GOOGLE_RATING, googleRatingLabel, googleRatingAsOf } from '@/data/googleRating';
 
 const GOOGLE_REVIEWS_URL = 'https://maps.app.goo.gl/epXhkG6bmGwP8VPo7';
 
@@ -634,7 +635,7 @@ const Index = () => {
                 </svg>
                 <div className="flex flex-col items-start">
                   <div className="flex items-center gap-1">
-                    <span className="text-2xl font-bold text-brand-espresso">4,9</span>
+                    <span className="text-2xl font-bold text-brand-espresso">{GOOGLE_RATING.rating}</span>
                     <div className="flex">
                       {[...Array(5)].map((_, i) => (
                         <svg key={i} className="w-4 h-4 fill-yellow-400" viewBox="0 0 24 24">
@@ -643,7 +644,7 @@ const Index = () => {
                       ))}
                     </div>
                   </div>
-                  <span className="text-xs text-brand-coffee/60 font-medium">{language === 'de' ? '59 Google-Bewertungen' : language === 'ru' ? '59 отзывов в Google' : '59 відгуків у Google'}</span>
+                  <span className="text-xs text-brand-coffee/60 font-medium">{googleRatingLabel(language)}</span>
                 </div>
               </div>
             </motion.div>
@@ -714,10 +715,10 @@ const Index = () => {
             {/* Review source note (§ 5b Abs. 3 UWG) */}
             <p className="text-center text-xs md:text-sm text-brand-coffee/60 mt-6 max-w-2xl mx-auto px-4">
               {language === 'de'
-                ? 'Auswahl aus unseren Google-Bewertungen (Stand: Oktober 2026). Die Bewertungen stammen von Google-Nutzern; wir prüfen nicht, ob die Verfasser unsere Leistungen tatsächlich in Anspruch genommen haben.'
+                ? `Auswahl aus unseren Google-Bewertungen (${googleRatingAsOf('de')}). Die Bewertungen stammen von Google-Nutzern; wir prüfen nicht, ob die Verfasser unsere Leistungen tatsächlich in Anspruch genommen haben.`
                 : language === 'ru'
-                ? 'Подборка отзывов из Google (на октябрь 2026 г.), переведены с оригинала. Отзывы оставлены пользователями Google; мы не проверяем, действительно ли авторы пользовались нашими услугами.'
-                : 'Добірка відгуків із Google (станом на жовтень 2026 р.), перекладені з оригіналу. Відгуки залишили користувачі Google; ми не перевіряємо, чи справді автори користувалися нашими послугами.'}
+                ? `Подборка отзывов из Google (${googleRatingAsOf('ru')}), переведены с оригинала. Отзывы оставлены пользователями Google; мы не проверяем, действительно ли авторы пользовались нашими услугами.`
+                : `Добірка відгуків із Google (${googleRatingAsOf('ua')}), перекладені з оригіналу. Відгуки залишили користувачі Google; ми не перевіряємо, чи справді автори користувалися нашими послугами.`}
             </p>
 
             {/* Google Reviews Link */}

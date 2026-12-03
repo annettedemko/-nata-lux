@@ -9,6 +9,7 @@ import { MapPin, Phone, Mail, Clock, Car, Train, Instagram, Star, Navigation, Ex
 import { useState } from 'react';
 import Image from 'next/image';
 import { GoogleMapsEmbed } from '@/components/GoogleMapsEmbed';
+import { GOOGLE_RATING, googleRatingLabel, googleRatingAsOf } from '@/data/googleRating';
 
 const Contact = () => {
   const { t, language } = useLanguage();
@@ -271,8 +272,8 @@ const Contact = () => {
                     </a>
                     <p className="text-brand-coffee/70 text-sm ml-7 mt-1">Elsässer Straße 33, 81667 München-Haidhausen</p>
                     <div className="flex items-center gap-2 ml-7 mt-2">
-                      <span className="text-brand-espresso font-semibold text-sm">4.9</span>
-                      <div className="flex items-center gap-0.5">
+                      <span className="text-brand-espresso font-semibold text-sm">{GOOGLE_RATING.rating}</span>
+                      <div className="flex items-center gap-0.5" aria-hidden="true">
                         {[1, 2, 3, 4, 5].map((i) => (
                           <Star key={i} className="w-4 h-4 fill-amber-400 text-amber-400" />
                         ))}
@@ -281,11 +282,12 @@ const Contact = () => {
                         href="https://maps.app.goo.gl/7Pwt3QCEfy5zUHsS7"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="text-brand-coffee/50 text-xs hover:text-brand-gold transition-colors underline"
+                        className="text-brand-coffee/60 text-xs hover:text-brand-gold transition-colors underline"
                       >
-                        Google Reviews
+                        {googleRatingLabel(language)}
                       </a>
                     </div>
+                    <p className="text-brand-coffee/50 text-xs ml-7 mt-1">{googleRatingAsOf(language)}</p>
                   </div>
                   <a
                     href="https://www.google.com/maps/dir/?api=1&destination=NataLux+Permanent+Make+Up+Studio+Elsässer+Straße+33+81667+München"
