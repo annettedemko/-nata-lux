@@ -13,8 +13,10 @@ const Lichttherapie = () => {
     <ProcedureSchema
       germanImages={['/biostrom-zertifikat-muenchen.webp', '/lichttherapie-zertifikat-muenchen.jpg']}
       russianImages={['/biostrom-lichttherapie.webp', '/lichttherapie-led-muenchen.jpeg']}
+      ukrainianImages={['/biostrom-lichttherapie-ua.webp', '/lichttherapie-led-muenchen-ua.webp']}
       altTextGerman="LED-Lichtanwendung Schema"
       altTextRussian="Схема LED-процедуры"
+      altTextUkrainian="Схема LED-процедури"
       scale={0.5}
     />
   );

@@ -583,7 +583,7 @@ const Laser = () => {
           <ProcedureSchema
             germanImages={['/laser-zertifikat-muenchen.webp']}
             russianImages={['/laser-behandlungsraum-muenchen.webp']}
-            ukrainianImages={['/laser-behandlungsraum-muenchen.webp']}
+            ukrainianImages={['/laser-behandlungsraum-muenchen-ua.webp']}
             altTextGerman="Laser-Haarentfernung Behandlungsablauf"
             altTextRussian="Схема лазерной эпиляции"
             altTextUkrainian="Схема лазерної епіляції"

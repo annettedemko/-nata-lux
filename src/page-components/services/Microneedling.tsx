@@ -16,7 +16,7 @@ const Microneedling = () => {
     <ProcedureSchema
       germanImages={['/microneedling-zertifikat-muenchen.webp']}
       russianImages={['/microneedling-detail.webp']}
-      ukrainianImages={['/microneedling-detail.webp']}
+      ukrainianImages={['/microneedling-detail-ua.webp']}
       altTextGerman="Microneedling Schema"
       altTextRussian="Схема микронидлинга"
       altTextUkrainian="Схема мікронідлінгу"

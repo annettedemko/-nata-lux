@@ -15,8 +15,10 @@ const Kavitation = () => {
     <ProcedureSchema
       germanImages={['/kavitation-behandlung.webp']}
       russianImages={['/kavitation-zertifikat-muenchen.webp']}
+      ukrainianImages={['/kavitation-zertifikat-muenchen-ua.webp']}
       altTextGerman="Kavitation Schema"
       altTextRussian="Схема кавитации"
+      altTextUkrainian="Схема кавітації"
       scale={0.5}
     />
   );

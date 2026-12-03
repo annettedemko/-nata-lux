@@ -13,8 +13,10 @@ const Biostrom = () => {
     <ProcedureSchema
       germanImages={['/biostrom-zertifikat-muenchen.webp']}
       russianImages={['/biostrom-lichttherapie.webp']}
+      ukrainianImages={['/biostrom-lichttherapie-ua.webp']}
       altTextGerman="Mikrostrom-Behandlung Schema"
       altTextRussian="Схема микротоковой процедуры"
+      altTextUkrainian="Схема мікрострумової процедури"
       scale={0.67}
     />
   );

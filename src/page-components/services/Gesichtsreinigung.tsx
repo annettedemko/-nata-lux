@@ -6,6 +6,7 @@ import { CheckCircle2, Clock, Droplet, Sparkles, X, ChevronLeft, ChevronRight } 
 import { motion } from 'framer-motion';
 import Image from 'next/image';
 import { useState } from 'react';
+import { ResultsNote } from '@/components/PremiumGallery';
 
 const Gesichtsreinigung = () => {
   const { language } = useLanguage();
@@ -439,7 +440,7 @@ const Gesichtsreinigung = () => {
           >
             <div className="bg-white/90 backdrop-blur-xl rounded-3xl p-10 md:p-12">
               <h2 className="text-3xl font-heading font-bold text-brand-espresso mb-8 text-center">
-                {language === 'de' ? 'Unsere Arbeiten – Ergebnisse sind individuell verschieden' : language === 'ru' ? 'Наши работы — результаты индивидуальны' : 'Наші роботи — результати індивідуальні'}
+                {language === 'de' ? 'Unsere Arbeiten' : language === 'ru' ? 'Наши работы' : 'Наші роботи'}
               </h2>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 {galleryImages.map((src, index) => (
@@ -459,6 +460,7 @@ const Gesichtsreinigung = () => {
                   </div>
                 ))}
               </div>
+              <ResultsNote className="mt-6" />
             </div>
           </motion.section>
 

@@ -14,8 +14,10 @@ const Phonophorese = () => {
     <ProcedureSchema
       germanImages={['/phonophorese-behandlung.webp']}
       russianImages={['/phonophorese-zertifikat-muenchen.webp']}
+      ukrainianImages={['/phonophorese-zertifikat-muenchen-ua.webp']}
       altTextGerman="Ultraschall-Phonophorese Schema"
       altTextRussian="Схема ультразвукового фонофореза"
+      altTextUkrainian="Схема ультразвукового фонофорезу"
       scale={0.5}
     />
   );

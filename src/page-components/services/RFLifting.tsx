@@ -123,7 +123,7 @@ const RFLifting = () => {
       {/* Gallery */}
       <PremiumGallery
         images={['/rf-lifting-behandlung-muenchen.jpeg', '/rf-lifting-ergebnis.webp', '/rf-lifting-vorher-nachher.webp']}
-        title={language === 'de' ? 'Vorher-Nachher – Ergebnisse sind individuell verschieden' : language === 'ru' ? 'До и после — результаты индивидуальны' : 'До та після — результати індивідуальні'}
+        title={language === 'de' ? 'Vorher-Nachher Ergebnisse' : language === 'ru' ? 'Результаты до и после' : 'Результати до та після'}
       />
 
       {/* Related Services */}

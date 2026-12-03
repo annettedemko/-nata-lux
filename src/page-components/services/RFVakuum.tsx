@@ -15,8 +15,10 @@ const RFVakuum = () => {
     <ProcedureSchema
       germanImages={['/rf-vakuum-zertifikat-muenchen.webp']}
       russianImages={['/rf-vakuum-ergebnis.webp']}
+      ukrainianImages={['/rf-vakuum-ergebnis-ua.webp']}
       altTextGerman="RF-Vakuum Schema"
       altTextRussian="Схема RF-вакуум"
+      altTextUkrainian="Схема RF-вакууму"
       scale={0.5}
     />
   );

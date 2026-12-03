@@ -13,8 +13,10 @@ const DarsonvalHaare = () => {
     <ProcedureSchema
       germanImages={['/darsonval-haarbehandlung.webp']}
       russianImages={['/190 1.jpg']}
+      ukrainianImages={['/darsonval-haarbehandlung-ua.webp']}
       altTextGerman="Darsonval Schema"
       altTextRussian="Схема дарсонваль"
+      altTextUkrainian="Схема дарсонвалю"
       scale={0.5}
     />
   );
