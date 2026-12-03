@@ -42,15 +42,25 @@ Centralized metadata registry for all pages. Each entry has:
 
 **Adding metadata to a new page:**
 ```ts
-// In app/new-page/page.tsx:
+// In app/new-page/page.tsx (German, root URL):
 import { PAGE_SEO } from '@/seo/metadata'
 export const metadata = PAGE_SEO['/new-page']?.metadata
 ```
+Then add the RU/UA version: `app/[lang]/new-page/page.tsx` (copy any existing file in `app/[lang]/`,
+it re-exports the German page and calls `pageMetadata('/new-page', lang)`), plus RU/UA descriptions
+in `src/seo/descriptions.ts` and the URL in `app/sitemap.ts`.
 
-### Client-side Titles (`src/hooks/usePageTitle.ts`)
-- Automatically updates `document.title` for RU/UA users
-- Integrated via `<PageTitleUpdater />` in `client-layout.tsx`
-- German titles come from static metadata (no override needed)
+### Language URLs (`src/i18n/routing.ts`)
+- German at the root (`/prices/`), Russian under `/ru/` (`/ru/prices/`), Ukrainian under `/ua/` (`/ua/prices/`)
+- The URL decides the language (`LanguageContext` reads `usePathname()`), so every language is
+  prerendered as its own HTML with its own title, description, canonical and hreflang
+- `<Link>` from `@/components/LinkAdapter` keeps internal links in the current language automatically;
+  never use `next/link` or `<a href="/...">` for internal links
+- For `router.push` use `localizePath(path, language)`; for pathname comparisons use `stripLang(pathname)`
+- Language switcher navigates to the same page in the other language and stores the choice in
+  `localStorage.language`; a visitor with saved RU/UA who opens a German URL is sent to their language
+- hreflang: `de`, `ru`, `uk` (Ukrainian ISO code) and `x-default` = German; in metadata and in the sitemap
+- `<html lang>` is set from the URL by an inline script in `app/layout.tsx` before first paint
 
 ### JSON-LD Schemas
 | Component | File | Usage |

@@ -1,6 +1,7 @@
 'use client'
 
 import { useLanguage } from '@/contexts/LanguageContext';
+import { Link } from '@/components/LinkAdapter';
 import { FileText, Calendar, CreditCard, AlertTriangle, Scale, Clock } from 'lucide-react';
 
 const AGB = () => {
@@ -398,9 +399,9 @@ const AGB = () => {
                     : language === 'ru'
                     ? 'Сбор и обработка персональных данных осуществляются в соответствии с нашей политикой конфиденциальности и положениями GDPR. Дополнительную информацию вы найдете в нашей '
                     : 'Збір та обробка персональних даних здійснюються відповідно до нашої політики конфіденційності та положень GDPR. Додаткову інформацію ви знайдете в нашій '}
-                  <a href="/datenschutz" className="text-brand-gold hover:underline font-medium">
+                  <Link to="/datenschutz" className="text-brand-gold hover:underline font-medium">
                     {language === 'de' ? 'Datenschutzerklärung' : language === 'ru' ? 'политике конфиденциальности' : 'політиці конфіденційності'}
-                  </a>
+                  </Link>
                   .
                 </p>
               </section>

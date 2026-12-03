@@ -6,6 +6,7 @@ import { useRouter } from 'next/navigation';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { searchIndex, SearchItem, Lang } from '@/data/searchIndex';
 import { searchSite } from '@/lib/search';
+import { localizePath } from '@/i18n/routing';
 import { motion, AnimatePresence } from 'framer-motion';
 
 interface SearchBarProps {
@@ -45,7 +46,7 @@ export const SearchBar = ({ autoFocus = false, onNavigate }: SearchBarProps = {}
   }, []);
 
   const handleResultClick = (path: string) => {
-    router.push(path);
+    router.push(localizePath(path, searchLang));
     setQuery('');
     setResults([]);
     setIsOpen(false);

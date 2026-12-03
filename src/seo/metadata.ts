@@ -1,4 +1,6 @@
 import type { Metadata } from 'next'
+import { LOCALIZED_DESCRIPTIONS } from './descriptions'
+import { absoluteUrl, languageAlternates, ogLocale, type Language } from '@/i18n/routing'
 
 const BASE_URL = 'https://munich-beauty.de'
 const SITE_NAME = 'Nata Lux Beauty Studio'
@@ -13,22 +15,19 @@ interface PageSeoData {
   }
 }
 
-function createPageMeta(
-  path: string,
-  title: string,
-  description: string
-): Metadata {
-  const url = `${BASE_URL}${path === '/' ? '/' : `${path}/`}`
+function buildMeta(route: string, lang: Language, title: string, description: string): Metadata {
+  const url = absoluteUrl(route, lang)
   return {
     title,
     description,
-    alternates: { canonical: path === '/' ? '/' : `${path}/` },
+    alternates: { canonical: url, languages: languageAlternates(route) },
     openGraph: {
       title,
       description,
       url,
       siteName: SITE_NAME,
-      locale: 'de_DE',
+      locale: ogLocale(lang),
+      alternateLocale: (['de', 'ru', 'ua'] as Language[]).filter((l) => l !== lang).map(ogLocale),
       type: 'website',
       images: [{ url: OG_IMAGE, width: 1200, height: 630, alt: title }],
     },
@@ -39,6 +38,20 @@ function createPageMeta(
       images: [OG_IMAGE],
     },
   }
+}
+
+/** German metadata (root URLs) */
+function createPageMeta(path: string, title: string, description: string): Metadata {
+  return buildMeta(path, 'de', title, description)
+}
+
+/** Metadata for a route (registry key like "/prices") in any language */
+export function pageMetadata(route: string, lang: Language): Metadata | undefined {
+  const seo = PAGE_SEO[route]
+  if (!seo) return undefined
+  if (lang === 'de') return seo.metadata
+  const description = LOCALIZED_DESCRIPTIONS[route]?.[lang] ?? String(seo.metadata.description ?? '')
+  return buildMeta(route, lang, seo.titles[lang], description)
 }
 
 export const PAGE_SEO: Record<string, PageSeoData> = {

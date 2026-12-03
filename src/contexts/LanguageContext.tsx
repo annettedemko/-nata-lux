@@ -1,8 +1,8 @@
 'use client'
 
-import { createContext, useContext, useState, ReactNode, useEffect } from 'react';
-
-type Language = 'de' | 'ru' | 'ua';
+import { createContext, useContext, ReactNode, useEffect, useCallback } from 'react';
+import { usePathname, useRouter } from 'next/navigation';
+import { getLangFromPath, htmlLang, localizePath, stripLang, type Language } from '@/i18n/routing';
 
 interface LanguageContextType {
   language: Language;
@@ -558,30 +558,39 @@ const translations = {
   },
 };
 
+const PREF_KEY = 'language';
+
 export const LanguageProvider = ({ children }: { children: ReactNode }) => {
-  const [language, setLanguageState] = useState<Language>('de');
+  const pathname = usePathname();
+  const router = useRouter();
+  // The URL decides the language: /ru/... = Russian, /ua/... = Ukrainian, else German.
+  // This also holds during static prerendering, so every language gets its own HTML.
+  const language = getLangFromPath(pathname);
 
-  // Load language from localStorage on mount
+  // Keep <html lang> in sync (WCAG 3.1.1); the inline script in app/layout.tsx sets it before paint
   useEffect(() => {
-    const savedLang = localStorage.getItem('language') as Language | null;
-    if (savedLang && (savedLang === 'de' || savedLang === 'ru' || savedLang === 'ua')) {
-      setLanguageState(savedLang);
-    }
-  }, []);
-
-  // Update <html lang> attribute when language changes (WCAG 3.1.1)
-  useEffect(() => {
-    const htmlLang = language === 'ua' ? 'uk' : language; // ISO 639-1: Ukrainian = "uk"
-    document.documentElement.lang = htmlLang;
+    document.documentElement.lang = htmlLang(language);
   }, [language]);
 
-  // Update language and save to localStorage
-  const setLanguage = (lang: Language) => {
-    setLanguageState(lang);
-    localStorage.setItem('language', lang);
-    // Force re-render by triggering a storage event
-    window.dispatchEvent(new Event('storage'));
-  };
+  // Returning visitors who chose RU/UA before: open their language when they land on a German URL
+  useEffect(() => {
+    if (language !== 'de') return;
+    let saved: string | null = null;
+    try { saved = localStorage.getItem(PREF_KEY); } catch { /* storage blocked */ }
+    if (saved === 'ru' || saved === 'ua') {
+      router.replace(localizePath(window.location.pathname, saved) + window.location.search + window.location.hash);
+    }
+    // only on first load
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
+  // Switch language = go to the same page under the other language URL
+  const setLanguage = useCallback((lang: Language) => {
+    try { localStorage.setItem(PREF_KEY, lang); } catch { /* storage blocked */ }
+    if (lang === language) return;
+    const target = localizePath(stripLang(window.location.pathname), lang);
+    router.push(target + window.location.search + window.location.hash);
+  }, [language, router]);
 
   const t = (key: string): string => {
     return translations[language][key as keyof typeof translations.de] || key;

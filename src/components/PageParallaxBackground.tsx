@@ -1,21 +1,16 @@
 'use client'
 
 import { usePathname } from 'next/navigation'
-import { useEffect } from 'react'
+import { stripLang } from '@/i18n/routing'
 
 export const PageParallaxBackground = ({ children }: { children: React.ReactNode }) => {
   const pathname = usePathname()
-  const isHomePage = pathname === '/' || pathname === ''
-  const isServicesPage = pathname === '/services' || pathname === '/services/'
+  const basePath = stripLang(pathname)
+  const isHomePage = basePath === '/' || basePath === ''
+  const isServicesPage = basePath === '/services' || basePath === '/services/'
 
   // Выбираем картинку фона в зависимости от страницы
   const backgroundImage = isServicesPage ? 'url(/beauty-services-hintergrund.webp)' : 'url(/beauty-studio-hintergrund.webp)'
-
-  useEffect(() => {
-    console.log('PageParallaxBackground - pathname:', pathname)
-    console.log('PageParallaxBackground - isServicesPage:', isServicesPage)
-    console.log('PageParallaxBackground - backgroundImage:', backgroundImage)
-  }, [pathname, isServicesPage, backgroundImage])
 
   return (
     <div className="relative min-h-screen">

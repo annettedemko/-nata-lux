@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react'
 import { X, Cookie } from 'lucide-react'
 import { useLanguage } from '@/contexts/LanguageContext'
-import Link from 'next/link'
+import { Link } from '@/components/LinkAdapter'
 import { CookieSettings } from './CookieSettings'
 import { loadAnalytics } from '@/lib/analytics'
 

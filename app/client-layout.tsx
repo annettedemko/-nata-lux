@@ -16,14 +16,7 @@ import { GoldenCursor } from "@/components/GoldenCursor"
 import { ScrollToTop } from "@/components/ScrollToTop"
 import { CookieConsent } from "@/components/CookieConsent"
 import { Providers } from './providers'
-import { usePageTitle } from '@/hooks/usePageTitle'
 import { BreadcrumbInjector } from '@/components/BreadcrumbInjector'
-import { HreflangTags } from '@/components/HreflangTags'
-
-function PageTitleUpdater() {
-  usePageTitle()
-  return null
-}
 
 /** Sends a GA page_view on client-side navigation (no-op without consent) */
 function AnalyticsPageViews() {
@@ -46,9 +39,7 @@ export function ClientLayout({ children }: { children: ReactNode }) {
         <Toaster />
         <Sonner />
         <LanguageProvider>
-          <PageTitleUpdater />
           <AnalyticsPageViews />
-          <HreflangTags />
           <BreadcrumbInjector />
           <ScrollToTop />
           <PageParallaxBackground>

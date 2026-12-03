@@ -9,6 +9,7 @@ import { Button } from '@/components/ui/button';
 import { motion, AnimatePresence } from 'framer-motion';
 import DikidiConsentDialog, { useDikidiConsent } from './DikidiConsentDialog';
 import { SearchBar } from './SearchBar';
+import { stripLang } from '@/i18n/routing';
 
 export const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -26,7 +27,7 @@ export const Header = () => {
     { name: t('nav.contact'), href: '/contact' },
   ];
 
-  const isActive = (path: string) => pathname === path;
+  const isActive = (path: string) => stripLang(pathname).replace(/\/$/, '') === path;
 
   const searchLabel = isSearchOpen
     ? (language === 'de' ? 'Suche schließen' : language === 'ru' ? 'Закрыть поиск' : 'Закрити пошук')

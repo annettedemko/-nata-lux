@@ -2,8 +2,10 @@
 
 import { usePathname } from 'next/navigation'
 import { BreadcrumbSchema } from './BreadcrumbSchema'
+import { PAGE_SEO } from '@/seo/metadata'
+import { absoluteUrl, getLangFromPath, stripLang } from '@/i18n/routing'
 
-const BASE_URL = 'https://munich-beauty.de'
+const HOME_NAMES = { de: 'Startseite', ru: 'Главная', ua: 'Головна' } as const
 
 const SEGMENT_NAMES: Record<string, string> = {
   about: 'Über uns',
@@ -64,17 +66,21 @@ const SEGMENT_NAMES: Record<string, string> = {
 
 export function BreadcrumbInjector() {
   const pathname = usePathname()
+  const lang = getLangFromPath(pathname)
+  const basePath = stripLang(pathname).replace(/\/$/, '') || '/'
 
-  if (pathname === '/') return null
+  if (basePath === '/') return null
 
-  const segments = pathname.split('/').filter(Boolean)
-  const items = [{ name: 'Startseite', url: `${BASE_URL}/` }]
+  const segments = basePath.split('/').filter(Boolean)
+  const items: { name: string; url: string }[] = [{ name: HOME_NAMES[lang], url: absoluteUrl('/', lang) }]
 
   let currentPath = ''
   for (const segment of segments) {
     currentPath += `/${segment}`
-    const name = SEGMENT_NAMES[segment] || segment
-    items.push({ name, url: `${BASE_URL}${currentPath}/` })
+    // RU/UA: short page name from the localized title ("Цены – Nata Lux Мюнхен" -> "Цены")
+    const localized = lang !== 'de' ? PAGE_SEO[currentPath]?.titles[lang]?.split(' – ')[0] : undefined
+    const name = localized || SEGMENT_NAMES[segment] || segment
+    items.push({ name, url: absoluteUrl(currentPath, lang) })
   }
 
   return <BreadcrumbSchema items={items} />

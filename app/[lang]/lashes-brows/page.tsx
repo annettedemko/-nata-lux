@@ -1,0 +1,10 @@
+import type { Metadata } from 'next'
+import { isLanguage } from '@/i18n/routing'
+import { pageMetadata } from '@/seo/metadata'
+
+export { default } from '../../lashes-brows/page'
+
+export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
+  const { lang } = await params
+  return (isLanguage(lang) && pageMetadata('/lashes-brows', lang)) || {}
+}

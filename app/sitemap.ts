@@ -1,8 +1,8 @@
 import type { MetadataRoute } from 'next'
+import { absoluteUrl, languageAlternates, LANGUAGES } from '@/i18n/routing'
 
 export const dynamic = 'force-static'
 
-const BASE_URL = 'https://munich-beauty.de'
 
 export default function sitemap(): MetadataRoute.Sitemap {
 
@@ -98,10 +98,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...legalPages,
   ]
 
-  return allPages.map((page) => ({
-    url: `${BASE_URL}${page.url}`,
-    lastModified: '2026-03-15',
-    changeFrequency: page.changeFrequency,
-    priority: page.priority,
-  }))
+  // Every page in German (/), Russian (/ru) and Ukrainian (/ua), each with
+  // hreflang links to the other two; URLs end with "/" (trailingSlash)
+  return allPages.flatMap((page) =>
+    LANGUAGES.map((lang) => ({
+      url: absoluteUrl(page.url, lang),
+      lastModified: '2026-12-02',
+      changeFrequency: page.changeFrequency,
+      priority: page.priority,
+      alternates: { languages: languageAlternates(page.url) },
+    })),
+  )
 }

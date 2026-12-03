@@ -72,8 +72,14 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="de">
+    <html lang="de" suppressHydrationWarning>
       <head>
+        {/* Language comes from the URL (/ru, /ua); set <html lang> before first paint (WCAG 3.1.1) */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: "(function(){var p=location.pathname;document.documentElement.lang=/^\\/ru(\\/|$)/.test(p)?'ru':/^\\/ua(\\/|$)/.test(p)?'uk':'de'})()",
+          }}
+        />
         {/* hreflang tags injected dynamically by HreflangTags client component */}
 
         {/* LocalBusiness / BeautySalon JSON-LD Schema */}

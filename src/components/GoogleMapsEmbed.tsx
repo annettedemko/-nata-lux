@@ -3,7 +3,7 @@
 import { useState, useEffect } from 'react'
 import { MapPin } from 'lucide-react'
 import { useLanguage } from '@/contexts/LanguageContext'
-import Link from 'next/link'
+import { Link } from '@/components/LinkAdapter'
 
 interface GoogleMapsEmbedProps {
   src: string
