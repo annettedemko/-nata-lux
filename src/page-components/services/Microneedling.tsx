@@ -33,65 +33,65 @@ const Microneedling = () => {
       icon={Scissors}
       title="Microneedling"
       subtitle={language === 'de'
-        ? "Kollagen-Induktion für ein frischeres Hautbild, eine ebenmäßigere Hautstruktur und gepflegte Kopfhaut"
-        : language === 'ru' ? "Коллаген-индукция для более свежего вида кожи, выравнивания рельефа и ухода за кожей головы"
-        : "Колаген-індукція для свіжішого вигляду шкіри, вирівнювання рельєфу та догляду за шкірою голови"}
+        ? "Kosmetische Hautbehandlung für ein frischeres Hautbild, eine ebenmäßiger wirkende Hautstruktur und eine gepflegte Kopfhaut"
+        : language === 'ru' ? "Косметическая процедура для более свежего вида кожи, визуально более ровного рельефа и ухода за кожей головы"
+        : "Косметична процедура для свіжішого вигляду шкіри, візуально рівнішого рельєфу та догляду за шкірою голови"}
       aboutTitle={language === 'de' ? "Was ist Microneedling?" : language === 'ru' ? "Что такое микронидлинг?" : "Що таке мікронідлінг?"}
       aboutDescription={language === 'de' ? [
-        'Microneedling (auch Kollagen-Induktionstherapie genannt) ist eine moderne kosmetische Behandlung für ein frischeres, ebenmäßigeres Hautbild. Mit einem speziellen Gerät werden feine Mikrokanäle in der Haut erzeugt, die die hauteigene Kollagen- und Elastinbildung anregen können.',
-        'Dieser gezielte Reiz aktiviert die natürlichen Erneuerungsprozesse der Haut und verbessert die Aufnahme von Pflegewirkstoffen wie Hyaluronsäure, Vitaminen und Exosomen – die Haut kann dadurch straffer, glatter und frischer wirken.',
-        'Microneedling eignet sich sehr gut, um das Erscheinungsbild von feinen Linien, Fältchen, Aknenarben, Pigmentflecken, vergrößerten Poren und Dehnungsstreifen zu mildern. An der Kopfhaut wird es als pflegende Behandlung eingesetzt, die das Haarwachstum unterstützen kann.',
+        'Microneedling ist eine moderne kosmetische Behandlung für ein frischeres, ebenmäßiger wirkendes Hautbild. Mit einem speziellen Gerät werden feine Mikrokanäle in der oberen Hautschicht erzeugt, über die anschließend aufgetragene Pflegewirkstoffe besser aufgenommen werden können.',
+        'In Kombination mit Pflegewirkstoffen wie Hyaluronsäure, Vitaminen und Exosomen kann die Haut dadurch straffer, glatter und frischer wirken.',
+        'Microneedling kann eingesetzt werden, um feine Linien und Fältchen weniger sichtbar zu machen und das Erscheinungsbild von Unebenheiten der Hautstruktur, Pigmentflecken, vergrößerten Poren und Dehnungsstreifen optisch zu mildern. An der Kopfhaut wird es als pflegende Kopfhautbehandlung eingesetzt. Bei Hauterkrankungen oder krankhaftem Haarausfall wenden Sie sich bitte an eine Hautärztin oder einen Hautarzt.',
         'Die Behandlung ist für Gesicht, Hals, Dekolleté, Kopfhaut und andere Körperzonen geeignet und kann je nach Hautzustand und Behandlungsziel individuell angepasst werden.'
       ] : language === 'ru' ? [
-        'Микронидлинг (также называемый коллаген-индукционной терапией) — современная косметическая процедура для более свежего и ровного вида кожи. С помощью специального аппарата в коже создаются тонкие микроканалы, которые могут стимулировать естественную выработку коллагена и эластина.',
-        'Этот направленный стимул активирует естественные процессы обновления кожи и улучшает проникновение ухаживающих активных веществ — гиалуроновой кислоты, витаминов и экзосом. Кожа может выглядеть более упругой, гладкой и свежей.',
-        'Микронидлинг хорошо подходит для того, чтобы смягчить внешний вид мелких морщин, следов постакне, пигментных пятен, расширенных пор и растяжек. На коже головы процедура применяется как ухаживающая и может поддержать рост волос.',
+        'Микронидлинг — современная косметическая процедура для более свежего и ровного вида кожи. С помощью специального аппарата в верхнем слое кожи создаются тонкие микроканалы, через которые нанесённые затем ухаживающие активные вещества могут лучше проникать.',
+        'В сочетании с ухаживающими активными веществами — гиалуроновой кислотой, витаминами и экзосомами — кожа может выглядеть более упругой, гладкой и свежей.',
+        'Микронидлинг может применяться для того, чтобы мелкие морщины стали менее заметными, а неровности рельефа, пигментные пятна, расширенные поры и растяжки — визуально мягче. На коже головы процедура применяется как ухаживающая. При кожных заболеваниях или патологическом выпадении волос, пожалуйста, обратитесь к врачу-дерматологу.',
         'Процедура подходит для лица, шеи, декольте, кожи головы и других зон тела и может быть индивидуально адаптирована в зависимости от состояния кожи и целей процедуры.'
       ] : [
-        'Мікронідлінг (також відомий як колаген-індукційна терапія) — сучасна косметична процедура для свіжішого та рівнішого вигляду шкіри. За допомогою спеціального апарату у шкірі створюються тонкі мікроканали, які можуть стимулювати природне вироблення колагену та еластину.',
-        'Цей спрямований стимул активує природні процеси оновлення шкіри та покращує проникнення доглядових активних речовин — гіалуронової кислоти, вітамінів та екзосом. Шкіра може виглядати пружнішою, гладшою та свіжішою.',
-        'Мікронідлінг добре підходить для того, щоб пом’якшити вигляд дрібних зморшок, слідів постакне, пігментних плям, розширених пор та розтяжок. На шкірі голови процедура застосовується як доглядова і може підтримати ріст волосся.',
+        'Мікронідлінг — сучасна косметична процедура для свіжішого та рівнішого вигляду шкіри. За допомогою спеціального апарату у верхньому шарі шкіри створюються тонкі мікроканали, через які нанесені потім доглядові активні речовини можуть краще проникати.',
+        'У поєднанні з доглядовими активними речовинами — гіалуроновою кислотою, вітамінами та екзосомами — шкіра може виглядати пружнішою, гладшою та свіжішою.',
+        'Мікронідлінг може застосовуватися для того, щоб дрібні зморшки стали менш помітними, а нерівності рельєфу, пігментні плями, розширені пори та розтяжки — візуально м’якшими. На шкірі голови процедура застосовується як доглядова. При шкірних захворюваннях або патологічному випадінні волосся, будь ласка, зверніться до лікаря-дерматолога.',
         'Процедура підходить для обличчя, шиї, декольте, шкіри голови та інших зон тіла і може бути індивідуально адаптована залежно від стану шкіри та цілей процедури.'
       ]}
       benefits={language === 'de' ? [
-        'Kann die hauteigene Kollagen- und Elastinbildung anregen',
-        'Kann feine Linien und Fältchen mildern',
-        'Kann das Erscheinungsbild von Aknenarben mildern',
+        'Für ein frischeres, ebenmäßiger wirkendes Hautbild',
+        'Kann feine Linien und Fältchen weniger sichtbar machen',
+        'Kann Unebenheiten der Hautstruktur optisch mildern',
         'Poren können feiner wirken',
         'Für einen ebenmäßigeren Hautton',
         'Für ein strafferes, festeres Hautgefühl',
-        'Kann das Haarwachstum unterstützen',
-        'Verbessert die Aufnahme von Pflegewirkstoffen',
+        'Pflegt die Kopfhaut',
+        'Kann die Aufnahme von Pflegewirkstoffen verbessern',
         'Kann Dehnungsstreifen optisch mildern',
         'Für viele Hauttypen geeignet',
         'Geringe Ausfallzeit',
-        'Natürliche Ergebnisse ohne Füllstoffe'
+        'Natürlich wirkendes Ergebnis ohne Füllstoffe'
       ] : language === 'ru' ? [
-        'Может стимулировать естественную выработку коллагена и эластина',
-        'Может смягчить мелкие морщины',
-        'Может сделать следы постакне менее заметными',
+        'Для более свежего и ровного вида кожи',
+        'Мелкие морщины могут стать менее заметными',
+        'Может визуально сгладить неровности рельефа кожи',
         'Поры могут выглядеть менее заметными',
         'Для более ровного тона кожи',
         'Для ощущения более упругой и подтянутой кожи',
-        'Может поддержать рост волос',
-        'Улучшает проникновение ухаживающих веществ',
+        'Уход за кожей головы',
+        'Может улучшить проникновение ухаживающих веществ',
         'Может визуально смягчить растяжки',
         'Подходит для многих типов кожи',
         'Минимальный период восстановления',
-        'Естественные результаты без филлеров'
+        'Естественный результат без филлеров'
       ] : [
-        'Може стимулювати природне вироблення колагену та еластину',
-        'Може пом’якшити дрібні зморшки',
-        'Може зробити сліди постакне менш помітними',
+        'Для свіжішого та рівнішого вигляду шкіри',
+        'Дрібні зморшки можуть стати менш помітними',
+        'Може візуально згладити нерівності рельєфу шкіри',
         'Пори можуть виглядати менш помітними',
         'Для рівнішого тону шкіри',
         'Для відчуття пружнішої та підтягнутої шкіри',
-        'Може підтримати ріст волосся',
-        'Покращує проникнення доглядових речовин',
+        'Догляд за шкірою голови',
+        'Може покращити проникнення доглядових речовин',
         'Може візуально пом’якшити розтяжки',
         'Підходить для багатьох типів шкіри',
         'Мінімальний період відновлення',
-        'Природні результати без філерів'
+        'Природний результат без філерів'
       ]}
       steps={language === 'de' ? [
         {
@@ -103,7 +103,7 @@ const Microneedling = () => {
           description: 'Präzise Behandlung mit dem Microneedling-Gerät. Tiefe und Intensität werden individuell angepasst.'
         },
         {
-          title: 'Wirkstoff-Infusion',
+          title: 'Auftragen der Pflegewirkstoffe',
           description: 'Auftragen von Seren mit Exosomen, Hyaluronsäure, Vitaminen oder Kollagen – abgestimmt auf Ihr Behandlungsziel.'
         },
         {
@@ -120,7 +120,7 @@ const Microneedling = () => {
           description: 'Точная обработка аппаратом для микронидлинга. Глубина и интенсивность подбираются индивидуально.'
         },
         {
-          title: 'Инфузия активных веществ',
+          title: 'Нанесение активных веществ',
           description: 'Нанесение сывороток с экзосомами, гиалуроновой кислотой, витаминами или коллагеном — с учётом ваших целей.'
         },
         {
@@ -137,7 +137,7 @@ const Microneedling = () => {
           description: 'Точна обробка апаратом для мікронідлінгу. Глибина та інтенсивність підбираються індивідуально.'
         },
         {
-          title: 'Інфузія активних речовин',
+          title: 'Нанесення активних речовин',
           description: 'Нанесення сироваток з екзосомами, гіалуроновою кислотою, вітамінами або колагеном — з урахуванням ваших цілей.'
         },
         {
@@ -150,7 +150,7 @@ const Microneedling = () => {
       priceSection="microneedling"
       contraindications={language === 'de' ? [
         'Aktive Akne oder Hautinfektionen',
-        'Herpes (mind. 2 Wochen vorher behandeln)',
+        'Akuter Herpes (Behandlung frühestens 2 Wochen nach Abheilung)',
         'Schwangerschaft und Stillzeit',
         'Einnahme von Blutverdünnern oder Isotretinoin',
         'Diabetes (nur mit ärztlicher Erlaubnis)',
@@ -160,7 +160,7 @@ const Microneedling = () => {
         'Autoimmunerkrankungen'
       ] : language === 'ru' ? [
         'Активные акне или кожные инфекции',
-        'Герпес (лечить минимум за 2 недели)',
+        'Активный герпес (процедура не ранее чем через 2 недели после заживления)',
         'Беременность и период кормления',
         'Приём препаратов, разжижающих кровь, или изотретиноина',
         'Диабет (только с разрешения врача)',
@@ -170,7 +170,7 @@ const Microneedling = () => {
         'Аутоиммунные заболевания'
       ] : [
         'Активне акне або шкірні інфекції',
-        'Герпес (лікувати мінімум за 2 тижні)',
+        'Активний герпес (процедура не раніше ніж через 2 тижні після загоєння)',
         'Вагітність та період годування',
         'Прийом препаратів, що розріджують кров, або ізотретиноїну',
         'Діабет (тільки з дозволу лікаря)',
@@ -198,7 +198,7 @@ const Microneedling = () => {
         },
         {
           q: 'Was sind Exosome und warum werden sie verwendet?',
-          a: 'Exosome sind winzige Botenstoff-Bläschen, die in der Kosmetik als Pflegewirkstoff eingesetzt werden. Sie sollen die natürliche Erneuerung der Haut unterstützen und ergänzen die Microneedling-Behandlung ideal.'
+          a: 'Exosome sind winzige Botenstoff-Bläschen, die in der Kosmetik als Pflegewirkstoff eingesetzt werden. Sie pflegen die Haut und ergänzen die Microneedling-Behandlung.'
         }
       ] : language === 'ru' ? [
         {
@@ -219,7 +219,7 @@ const Microneedling = () => {
         },
         {
           q: 'Что такое экзосомы и зачем они используются?',
-          a: 'Экзосомы — крошечные везикулы-мессенджеры, которые используются в косметологии как ухаживающий компонент. Они призваны поддерживать естественное обновление кожи и отлично дополняют микронидлинг.'
+          a: 'Экзосомы — крошечные везикулы-мессенджеры, которые используются в косметологии как ухаживающий компонент. Они ухаживают за кожей и дополняют процедуру микронидлинга.'
         }
       ] : [
         {
@@ -240,7 +240,7 @@ const Microneedling = () => {
         },
         {
           q: 'Що таке екзосоми і навіщо вони використовуються?',
-          a: 'Екзосоми — крихітні везикули-месенджери, які використовуються в косметології як доглядовий компонент. Вони покликані підтримувати природне оновлення шкіри та чудово доповнюють мікронідлінг.'
+          a: 'Екзосоми — крихітні везикули-месенджери, які використовуються в косметології як доглядовий компонент. Вони доглядають за шкірою та доповнюють процедуру мікронідлінгу.'
         }
       ]}
       ctaTitle={language === 'de' ? "Bereit für ein strahlendes, frisches Hautbild?" : language === 'ru' ? "Готовы к сияющей, свежей коже?" : "Готові до сяючої, свіжої шкіри?"}

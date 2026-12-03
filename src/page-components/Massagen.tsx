@@ -16,12 +16,12 @@ const Massagen = () => {
   const massageTypes = [
     {
       icon: Waves,
-      title: language === 'de' ? 'Lymphdrainage Behandlung' : language === 'ru' ? 'Лимфодренажный аппаратный массаж' : 'Лімфодренажний апаратний масаж',
+      title: language === 'de' ? 'Lymphdrainage-Massage (kosmetisch)' : language === 'ru' ? 'Лимфодренажный аппаратный массаж (косметический)' : 'Лімфодренажний апаратний масаж (косметичний)',
       description: language === 'de'
-        ? 'Apparative Lymphdrainage München für ein leichteres Körpergefühl bei Schwellungen und Wassereinlagerungen. Regt den Lymphfluss an und kann zum Wohlbefinden beitragen. Lymphdrainage bei geschwollenem Gewebe — wohltuend und in der Regel schmerzfrei.'
+        ? 'Kosmetische apparative Lymphdrainage-Massage in München für ein angenehm leichtes Körpergefühl. Eine wohltuende Wellness-Massage, die zum Wohlbefinden beitragen kann — in der Regel gut verträglich. Kein Ersatz für eine ärztlich verordnete manuelle Lymphdrainage.'
         : language === 'ru'
-        ? 'Аппаратный лимфодренаж для ощущения лёгкости при отёчности и задержке воды. Стимулирует лимфоток и может способствовать хорошему самочувствию. Приятно и безболезненно.'
-        : 'Апаратний лімфодренаж для відчуття легкості при набряклості та затримці води. Стимулює лімфотік і може сприяти гарному самопочуттю. Приємно та безболісно.',
+        ? 'Косметический аппаратный лимфодренажный массаж для приятного ощущения лёгкости в теле. Расслабляющий wellness-массаж, который может способствовать хорошему самочувствию, — как правило, хорошо переносится. Не заменяет медицинский мануальный лимфодренаж, назначенный врачом.'
+        : 'Косметичний апаратний лімфодренажний масаж для приємного відчуття легкості в тілі. Розслаблюючий wellness-масаж, який може сприяти гарному самопочуттю, — як правило, добре переноситься. Не замінює медичний мануальний лімфодренаж, призначений лікарем.',
       href: '/services/koerperbehandlungen/rf-vakuum',
       linkText: language === 'de' ? 'Mehr über RF-Vakuum' : language === 'ru' ? 'Подробнее о RF-вакууме' : 'Детальніше про RF-вакуум',
     },
@@ -29,10 +29,10 @@ const Massagen = () => {
       icon: Activity,
       title: language === 'de' ? 'Anti-Cellulite Massage' : language === 'ru' ? 'Антицеллюлитный аппаратный массаж' : 'Антицелюлітний апаратний масаж',
       description: language === 'de'
-        ? 'Cellulite Behandlung München mit RF-Technologie und Vakuum. Gezielte Cellulite Massage, die das Erscheinungsbild von Orangenhaut mildern kann. Für ein glatteres Hautbild — erste sichtbare Veränderungen können sich bereits nach wenigen Sitzungen zeigen.'
+        ? 'Anti-Cellulite-Massage München mit RF-Technologie und Vakuum. Gezielte kosmetische Massage, die das Erscheinungsbild von Orangenhaut mildern kann. Für ein glatter wirkendes Hautbild — erste sichtbare Veränderungen können sich nach einigen Sitzungen zeigen.'
         : language === 'ru'
-        ? 'Целенаправленная антицеллюлитная процедура с RF-технологией и вакуумом. Может сделать «апельсиновую корку» менее заметной. Первые видимые изменения возможны уже после нескольких сеансов.'
-        : 'Цілеспрямована антицелюлітна процедура з RF-технологією та вакуумом. Може зробити «апельсинову кірку» менш помітною. Перші видимі зміни можливі вже після кількох сеансів.',
+        ? 'Целенаправленный косметический антицеллюлитный массаж с RF-технологией и вакуумом. Может сделать «апельсиновую корку» менее заметной. Первые видимые изменения возможны после нескольких сеансов.'
+        : 'Цілеспрямований косметичний антицелюлітний масаж з RF-технологією та вакуумом. Може зробити «апельсинову шкірку» менш помітною. Перші видимі зміни можливі після кількох сеансів.',
       href: '/services/koerperbehandlungen/rf-vakuum',
       linkText: language === 'de' ? 'Mehr über RF-Vakuum' : language === 'ru' ? 'Подробнее о RF-вакууме' : 'Детальніше про RF-вакуум',
     },
@@ -51,10 +51,10 @@ const Massagen = () => {
       icon: Sparkles,
       title: language === 'de' ? 'Straffende Massage' : language === 'ru' ? 'Аппаратный подтягивающий массаж' : 'Апаратний підтягуючий масаж',
       description: language === 'de'
-        ? 'Hautstraffung Behandlung München mit Radiofrequenz. Anti-Aging Massage für den ganzen Körper — Behandlung, die die Kollagenbildung anregen kann, für ein strafferes, frischeres Hautbild. Straffende Massage München mit sichtbarer Wirkung auf das Hautbild.'
+        ? 'Hautstraffende Massage München mit Radiofrequenz. Pflegende Anti-Aging Massage für den ganzen Körper — für ein straffer und frischer wirkendes Hautbild. Straffende Massage München, die das Hautbild sichtbar verfeinern kann.'
         : language === 'ru'
-        ? 'Подтяжка кожи тела с помощью радиочастот. Anti-Aging массаж для всего тела — может стимулировать выработку коллагена для более упругой и свежей на вид кожи. Первые видимые изменения возможны уже после нескольких сеансов.'
-        : 'Підтяжка шкіри тіла за допомогою радіочастот. Anti-Aging масаж для всього тіла — може стимулювати вироблення колагену для більш пружної та свіжої на вигляд шкіри. Перші видимі зміни можливі вже після кількох сеансів.',
+        ? 'Подтягивающий массаж тела с помощью радиочастот. Ухаживающий Anti-Aging массаж для всего тела — для более упругого и свежего вида кожи. Первые видимые изменения возможны после нескольких сеансов.'
+        : 'Підтягуючий масаж тіла за допомогою радіочастот. Доглядовий Anti-Aging масаж для всього тіла — для більш пружного та свіжого вигляду шкіри. Перші видимі зміни можливі після кількох сеансів.',
       href: '/services/koerperbehandlungen/rf-vakuum',
       linkText: language === 'de' ? 'Mehr über RF-Vakuum' : language === 'ru' ? 'Подробнее о RF-вакууме' : 'Детальніше про RF-вакуум',
     },
@@ -72,30 +72,30 @@ const Massagen = () => {
   ];
 
   const benefits = language === 'de' ? [
-    'Lymphdrainage und leichteres Körpergefühl',
+    'Wohltuende Lymphdrainage-Massage für ein leichteres Körpergefühl',
     'Kann das Erscheinungsbild von Cellulite mildern',
     'Unterstützung der Figurformung',
-    'Hautstraffung und Kollagenstimulation',
+    'Für ein strafferes, fester wirkendes Hautbild',
     'Bodyforming und Konturierung',
-    'Verbesserung der Durchblutung',
+    'Belebt und erfrischt die Haut',
     'Entspannung und Wohlbefinden',
     'Erste sichtbare Veränderungen nach wenigen Sitzungen möglich',
   ] : language === 'ru' ? [
-    'Лимфодренаж и ощущение лёгкости',
+    'Расслабляющий лимфодренажный массаж для ощущения лёгкости',
     'Может сделать целлюлит менее заметным',
     'Поддержка моделирования фигуры',
-    'Подтяжка кожи и стимуляция коллагена',
+    'Более подтянутый и упругий вид кожи',
     'Бодиформинг и контурирование',
-    'Улучшение кровообращения',
+    'Освежает и тонизирует кожу',
     'Расслабление и хорошее самочувствие',
     'Первые видимые изменения возможны уже после нескольких сеансов',
   ] : [
-    'Лімфодренаж та відчуття легкості',
+    'Розслаблюючий лімфодренажний масаж для відчуття легкості',
     'Може зробити целюліт менш помітним',
     'Підтримка моделювання фігури',
-    'Підтяжка шкіри та стимуляція колагену',
+    'Більш підтягнутий і пружний вигляд шкіри',
     'Бодіформінг та контурування',
-    'Покращення кровообігу',
+    'Освіжає та тонізує шкіру',
     'Розслаблення та гарне самопочуття',
     'Перші видимі зміни можливі вже після кількох сеансів',
   ];
@@ -133,14 +133,14 @@ const Massagen = () => {
               {language === 'de' ? 'Apparative Massagen München' : language === 'ru' ? 'Аппаратные массажи в Мюнхене' : 'Апаратні масажі в Мюнхені'}
             </h1>
             <p className="text-xl text-brand-gold font-heading mb-4">
-              {language === 'de' ? 'Lymphdrainage · Anti-Cellulite · Bodyforming · Hautstraffung · Figurformung' : language === 'ru' ? 'Лимфодренаж · Антицеллюлитный · Бодиформинг · Подтяжка кожи · Моделирование фигуры' : 'Лімфодренаж · Антицелюлітний · Бодіформінг · Підтяжка шкіри · Моделювання фігури'}
+              {language === 'de' ? 'Lymphdrainage-Massage · Anti-Cellulite · Bodyforming · Straffende Massage · Figurformung' : language === 'ru' ? 'Лимфодренажный массаж · Антицеллюлитный · Бодиформинг · Подтягивающий массаж · Моделирование фигуры' : 'Лімфодренажний масаж · Антицелюлітний · Бодіформінг · Підтягуючий масаж · Моделювання фігури'}
             </p>
             <p className="text-lg text-brand-coffee/80 max-w-3xl mx-auto leading-relaxed">
               {language === 'de'
-                ? 'Professionelle apparative Massagen mit RF-Technologie, Vakuum und Infrarot. Wohltuende Behandlungen für Lymphdrainage, ein glatteres Hautbild bei Cellulite, Figurformung und ein frischeres Hautbild.'
+                ? 'Professionelle apparative Massagen mit RF-Technologie, Vakuum und Infrarot. Wohltuende kosmetische Behandlungen: Lymphdrainage-Massage, ein glatter wirkendes Hautbild bei Orangenhaut, Figurformung und ein frischeres Hautbild.'
                 : language === 'ru'
-                ? 'Профессиональные аппаратные массажи с RF-технологией, вакуумом и инфракрасным светом. Процедуры для лимфодренажа, более гладкой кожи при целлюлите, моделирования фигуры и более свежего вида кожи.'
-                : 'Професійні апаратні масажі з RF-технологією, вакуумом та інфрачервоним світлом. Процедури для лімфодренажу, більш гладкої шкіри при целюліті, моделювання фігури та свіжішого вигляду шкіри.'}
+                ? 'Профессиональные аппаратные массажи с RF-технологией, вакуумом и инфракрасным светом. Приятные косметические процедуры: лимфодренажный массаж, более гладкий вид кожи при «апельсиновой корке», моделирование фигуры и более свежий вид кожи.'
+                : 'Професійні апаратні масажі з RF-технологією, вакуумом та інфрачервоним світлом. Приємні косметичні процедури: лімфодренажний масаж, більш гладкий вигляд шкіри при «апельсиновій шкірці», моделювання фігури та свіжіший вигляд шкіри.'}
             </p>
           </motion.div>
 
@@ -261,17 +261,17 @@ const Massagen = () => {
             </h2>
             <p className="text-brand-coffee/80 leading-relaxed mb-4">
               {language === 'de'
-                ? 'Unsere apparativen Massagen kombinieren drei Technologien: Radiofrequenz (RF), Vakuum-Massage und Infrarotlicht. Diese Kombination ermöglicht eine tiefe Einwirkung auf das Gewebe — zur Anregung des Lymphflusses, Unterstützung der Figurformung und für ein strafferes Hautbild.'
+                ? 'Unsere apparativen Massagen kombinieren drei Technologien: Radiofrequenz (RF), Vakuum-Massage und Infrarotlicht. Diese Kombination sorgt für eine intensive, wohltuende Massagewirkung — für ein leichteres Körpergefühl, zur Unterstützung der Figurformung und für ein straffer wirkendes Hautbild.'
                 : language === 'ru'
-                ? 'Наши аппаратные массажи сочетают три технологии: радиочастоты (RF), вакуумный массаж и инфракрасный свет. Эта комбинация обеспечивает глубокое воздействие на ткани — для стимуляции лимфотока, поддержки моделирования фигуры и более подтянутого вида кожи.'
-                : 'Наші апаратні масажі поєднують три технології: радіочастоти (RF), вакуумний масаж та інфрачервоне світло. Ця комбінація забезпечує глибокий вплив на тканини — для стимуляції лімфотоку, підтримки моделювання фігури та більш підтягнутого вигляду шкіри.'}
+                ? 'Наши аппаратные массажи сочетают три технологии: радиочастоты (RF), вакуумный массаж и инфракрасный свет. Эта комбинация даёт интенсивный и приятный массажный эффект — для ощущения лёгкости в теле, поддержки моделирования фигуры и более подтянутого вида кожи.'
+                : 'Наші апаратні масажі поєднують три технології: радіочастоти (RF), вакуумний масаж та інфрачервоне світло. Ця комбінація дає інтенсивний і приємний масажний ефект — для відчуття легкості в тілі, підтримки моделювання фігури та більш підтягнутого вигляду шкіри.'}
             </p>
             <p className="text-brand-coffee/80 leading-relaxed">
               {language === 'de'
-                ? 'Die Behandlung dauert 30 Minuten und ist in der Regel schmerzfrei. Ein Kurs von 10 Behandlungen wird für bestmögliche Ergebnisse empfohlen.'
+                ? 'Die Behandlung dauert 30 Minuten und ist in der Regel gut verträglich. Für ein bestmögliches Ergebnis empfehlen wir einen Kurs von 10 Behandlungen; das Ergebnis ist individuell unterschiedlich.'
                 : language === 'ru'
-                ? 'Процедура длится 30 минут и, как правило, безболезненна. Для наилучших результатов рекомендуется курс из 10 процедур.'
-                : 'Процедура триває 30 хвилин і, як правило, безболісна. Для найкращих результатів рекомендується курс із 10 процедур.'}
+                ? 'Процедура длится 30 минут и, как правило, хорошо переносится. Для наилучшего результата рекомендуем курс из 10 процедур; результат индивидуален.'
+                : 'Процедура триває 30 хвилин і, як правило, добре переноситься. Для найкращого результату рекомендуємо курс із 10 процедур; результат індивідуальний.'}
             </p>
           </motion.section>
 
@@ -293,10 +293,10 @@ const Massagen = () => {
                   image: '/apparative-massage-geraet.webp',
                   title: language === 'de' ? 'RF-Vakuum Massage' : language === 'ru' ? 'RF-Вакуумный массаж' : 'RF-Вакуумний масаж',
                   desc: language === 'de'
-                    ? 'Radiofrequenz + Vakuum für Lymphdrainage, ein glatteres Hautbild bei Cellulite und Hautstraffung am Körper'
+                    ? 'Radiofrequenz + Vakuum als Lymphdrainage-Massage, für ein glatter wirkendes Hautbild bei Orangenhaut und ein strafferes Hautbild am Körper'
                     : language === 'ru'
-                    ? 'Радиочастоты + вакуум для лимфодренажа, более гладкой кожи при целлюлите и подтяжки кожи тела'
-                    : 'Радіочастоти + вакуум для лімфодренажу, більш гладкої шкіри при целюліті та підтяжки шкіри тіла',
+                    ? 'Радиочастоты + вакуум: лимфодренажный массаж, более гладкий вид кожи при «апельсиновой корке» и более подтянутый вид кожи тела'
+                    : 'Радіочастоти + вакуум: лімфодренажний масаж, більш гладкий вигляд шкіри при «апельсиновій шкірці» та більш підтягнутий вигляд шкіри тіла',
                 },
                 {
                   href: '/services/koerperbehandlungen/kavitation',
@@ -369,19 +369,19 @@ const Massagen = () => {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 text-brand-coffee/70 text-sm leading-relaxed">
                 <div>
                   <h3 className="font-semibold text-brand-espresso text-base mb-2">Lymphdrainage München</h3>
-                  <p>Lymphdrainage Behandlung München — apparative Lymphdrainage für ein leichteres Körpergefühl bei Schwellungen und Wassereinlagerungen. Professionelle Lymphdrainage München in unserem Studio in Haidhausen.</p>
+                  <p>Lymphdrainage-Massage München — kosmetische apparative Lymphdrainage-Massage für ein angenehm leichtes Körpergefühl und mehr Wohlbefinden. Wohltuende Wellness-Lymphdrainage in unserem Kosmetikstudio in Haidhausen (keine ärztlich verordnete manuelle Lymphdrainage).</p>
                 </div>
                 <div>
                   <h3 className="font-semibold text-brand-espresso text-base mb-2">Anti-Cellulite München</h3>
-                  <p>Anti Cellulite Massage München — Cellulite Behandlung mit RF und Vakuum. Cellulite Massage München für ein sichtbar glatteres Hautbild. Das Erscheinungsbild von Cellulite mildern — Behandlung in München.</p>
+                  <p>Anti Cellulite Massage München — kosmetische Massage mit RF und Vakuum. Cellulite Massage München für ein glatter wirkendes Hautbild. Das Erscheinungsbild von Cellulite (Orangenhaut) mildern — kosmetische Behandlung in München.</p>
                 </div>
                 <div>
                   <h3 className="font-semibold text-brand-espresso text-base mb-2">Bodyforming & Figurformung</h3>
-                  <p>Bodyforming Massage München und Bodyforming Behandlung München. Massage zur Unterstützung der Figurformung München, Body-Contouring Behandlung München. Figurformung Behandlung München mit modernster Technologie.</p>
+                  <p>Bodyforming Massage München und Bodyforming Behandlung München. Massage zur Unterstützung der Figurformung München, Body-Contouring Behandlung München. Figurformung Behandlung München mit moderner Technologie.</p>
                 </div>
                 <div>
                   <h3 className="font-semibold text-brand-espresso text-base mb-2">Straffende & Anti-Aging Massage</h3>
-                  <p>Straffende Massage München — Hautstraffung Behandlung München mit Radiofrequenz. Anti Aging Massage München, kollagen stimulierende Behandlung München. RF Radiofrequenz Massage und Vakuum Massage München.</p>
+                  <p>Straffende Massage München — hautstraffende Massage mit Radiofrequenz für ein straffer wirkendes Hautbild. Anti Aging Massage München, pflegende Körperbehandlung München. RF Radiofrequenz Massage und Vakuum Massage München.</p>
                 </div>
               </div>
             </motion.section>

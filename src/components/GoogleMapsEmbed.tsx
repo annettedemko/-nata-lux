@@ -9,9 +9,11 @@ interface GoogleMapsEmbedProps {
   src: string
   className?: string
   height?: string
+  /** Optional "Route in Google Maps" link in the address card (a plain link, no data sent before click) */
+  routeUrl?: string
 }
 
-export function GoogleMapsEmbed({ src, className = '', height = '320' }: GoogleMapsEmbedProps) {
+export function GoogleMapsEmbed({ src, className = '', height = '320', routeUrl }: GoogleMapsEmbedProps) {
   const { language } = useLanguage()
   const [showMap, setShowMap] = useState(false)
   const [isLoaded, setIsLoaded] = useState(false)
@@ -30,16 +32,19 @@ export function GoogleMapsEmbed({ src, className = '', height = '320' }: GoogleM
       button: 'Interaktive Karte laden',
       privacy: 'Beim Laden werden Daten an Google übertragen.',
       privacyLink: 'Datenschutzerklärung',
+      route: 'Route in Google Maps öffnen',
     },
     ru: {
       button: 'Загрузить карту',
       privacy: 'При загрузке данные передаются Google.',
       privacyLink: 'Политика конфиденциальности',
+      route: 'Открыть маршрут в Google Maps',
     },
     ua: {
       button: 'Завантажити карту',
       privacy: 'При завантаженні дані передаються Google.',
       privacyLink: 'Політика конфіденційності',
+      route: 'Відкрити маршрут у Google Maps',
     },
   }
 
@@ -136,6 +141,21 @@ export function GoogleMapsEmbed({ src, className = '', height = '320' }: GoogleM
             </svg>
             {t.button}
           </button>
+
+          {routeUrl && (
+            <a
+              href={routeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={(e) => e.stopPropagation()}
+              className="mt-2 flex items-center justify-center gap-1.5 text-brand-gold text-sm font-semibold hover:gap-2.5 transition-all"
+            >
+              {t.route}
+              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
+              </svg>
+            </a>
+          )}
         </div>
 
         <p className="text-white/60 text-xs max-w-xs text-center">

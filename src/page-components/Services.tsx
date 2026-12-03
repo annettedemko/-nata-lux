@@ -136,9 +136,9 @@ const Services = () => {
     {
       title: language === 'de' ? 'Apparative Massagen' : language === 'ru' ? 'Аппаратные массажи' : 'Апаратні масажі',
       description: language === 'de'
-        ? 'Lymphdrainage, Anti-Cellulite, Bodyforming, Hautstraffung — RF-Vakuum mit Infrarot'
-        : language === 'ru' ? 'Лимфодренаж, антицеллюлитный, бодиформинг, подтяжка кожи — RF-вакуум с инфракрасным светом'
-        : 'Лімфодренаж, антицелюлітний, бодіформінг, підтяжка шкіри — RF-вакуум з інфрачервоним світлом',
+        ? 'Lymphdrainage-Massage, Anti-Cellulite-Massage, Bodyforming für ein glatter wirkendes Hautbild — RF-Vakuum mit Infrarot'
+        : language === 'ru' ? 'Лимфодренажный и антицеллюлитный массаж, бодиформинг для более гладкого вида кожи — RF-вакуум с инфракрасным светом'
+        : 'Лімфодренажний та антицелюлітний масаж, бодіформінг для гладкішого вигляду шкіри — RF-вакуум з інфрачервоним світлом',
       icon: Heart,
       href: '/massagen',
       image: '/rf-vakuum-koerperbehandlung-muenchen.webp',

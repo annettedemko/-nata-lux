@@ -159,19 +159,19 @@ const AntiAging = () => {
               <ul className="space-y-3 text-brand-coffee/80">
                 <li className="flex items-start gap-3">
                   <div className="w-1.5 h-1.5 rounded-full bg-brand-gold mt-2 flex-shrink-0" />
-                  <span>{language === 'de' ? 'RF-Lifting — straffender Effekt ohne OP' : language === 'ru' ? 'RF-лифтинг — эффект подтяжки без операции' : 'RF-ліфтинг — ефект підтяжки без операції'}</span>
+                  <span>{language === 'de' ? 'RF-Lifting — für ein straffer wirkendes Hautbild ohne OP' : language === 'ru' ? 'RF-лифтинг — для более подтянутого вида кожи без операции' : 'RF-ліфтинг — для підтягнутішого вигляду шкіри без операції'}</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <div className="w-1.5 h-1.5 rounded-full bg-brand-gold mt-2 flex-shrink-0" />
-                  <span>{language === 'de' ? 'Lichttherapie — frischeres Hautbild und Tonus' : language === 'ru' ? 'Световая терапия — более свежий вид кожи и тонус' : 'Світлова терапія — свіжіший вигляд шкіри та тонус'}</span>
+                  <span>{language === 'de' ? 'Lichttherapie — LED-Lichtanwendung für ein frischer wirkendes Hautbild' : language === 'ru' ? 'Световая терапия — LED-процедура для более свежего вида кожи' : 'Світлова терапія — LED-процедура для свіжішого вигляду шкіри'}</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <div className="w-1.5 h-1.5 rounded-full bg-brand-gold mt-2 flex-shrink-0" />
-                  <span>{language === 'de' ? 'Biostrom — lymphdrainierender Effekt und Tonisierung' : language === 'ru' ? 'Биотоки — лимфодренажный эффект и тонизирование' : 'Біострум — лімфодренажний ефект та тонізування'}</span>
+                  <span>{language === 'de' ? 'Biostrom — für ein frischer und weniger geschwollen wirkendes Gesicht' : language === 'ru' ? 'Биотоки — для более свежего и менее отёчного вида лица' : 'Біострум — для свіжішого та менш набряклого вигляду обличчя'}</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <div className="w-1.5 h-1.5 rounded-full bg-brand-gold mt-2 flex-shrink-0" />
-                  <span>{language === 'de' ? 'Ultraschall + Phonophorese — Tiefenpflege' : language === 'ru' ? 'Ультразвук + фонофорез — глубокое питание' : 'Ультразвук + фонофорез — глибоке живлення'}</span>
+                  <span>{language === 'de' ? 'Ultraschall + Phonophorese — intensive Pflege' : language === 'ru' ? 'Ультразвук + фонофорез — интенсивный уход' : 'Ультразвук + фонофорез — інтенсивний догляд'}</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <div className="w-1.5 h-1.5 rounded-full bg-brand-gold mt-2 flex-shrink-0" />
@@ -179,7 +179,7 @@ const AntiAging = () => {
                 </li>
                 <li className="flex items-start gap-3">
                   <div className="w-1.5 h-1.5 rounded-full bg-brand-gold mt-2 flex-shrink-0" />
-                  <span>{language === 'de' ? 'Microneedling — unterstützt die Hauterneuerung' : language === 'ru' ? 'Микронидлинг — поддержка обновления кожи' : 'Мікронідлінг — підтримка оновлення шкіри'}</span>
+                  <span>{language === 'de' ? 'Microneedling — für ein ebenmäßiger wirkendes Hautbild' : language === 'ru' ? 'Микронидлинг — для более ровного вида кожи' : 'Мікронідлінг — для рівнішого вигляду шкіри'}</span>
                 </li>
               </ul>
             </motion.div>
@@ -198,11 +198,11 @@ const AntiAging = () => {
               <ul className="space-y-3 text-brand-coffee/80">
                 <li className="flex items-start gap-3">
                   <div className="w-1.5 h-1.5 rounded-full bg-brand-gold mt-2 flex-shrink-0" />
-                  <span>{language === 'de' ? 'RF-Vakuum-Lifting — für ein glatteres Hautbild bei Cellulite' : language === 'ru' ? 'RF-вакуумный лифтинг — для более гладкой кожи при целлюлите' : 'RF-вакуумний ліфтинг — для більш гладкої шкіри при целюліті'}</span>
+                  <span>{language === 'de' ? 'RF-Vakuum-Lifting — für eine glatter wirkende Haut, z. B. bei Orangenhaut' : language === 'ru' ? 'RF-вакуумный лифтинг — для более гладкого вида кожи, например при «апельсиновой корке»' : 'RF-вакуумний ліфтинг — для гладшого вигляду шкіри, наприклад при «апельсиновій кірці»'}</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <div className="w-1.5 h-1.5 rounded-full bg-brand-gold mt-2 flex-shrink-0" />
-                  <span>{language === 'de' ? 'Kavitation — kann die Körperkonturierung unterstützen' : language === 'ru' ? 'Кавитация — может способствовать коррекции контуров тела' : 'Кавітація — може сприяти корекції контурів тіла'}</span>
+                  <span>{language === 'de' ? 'Kavitation — kosmetische Ultraschall-Anwendung für den Körper' : language === 'ru' ? 'Кавитация — косметическая ультразвуковая процедура для тела' : 'Кавітація — косметична ультразвукова процедура для тіла'}</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <div className="w-1.5 h-1.5 rounded-full bg-brand-gold mt-2 flex-shrink-0" />
@@ -246,9 +246,9 @@ const AntiAging = () => {
               </p>
               <p>
                 {language === 'de'
-                  ? 'Die meisten Behandlungen sind schmerzarm und erfordern in der Regel keine oder nur eine kurze Erholungszeit. Meist können Sie direkt in Ihren Alltag zurückkehren.'
-                  : language === 'ru' ? 'Большинство процедур малоболезненны и, как правило, не требуют восстановительного периода или он очень короткий. Обычно вы можете сразу вернуться к привычной жизни.'
-                  : 'Більшість процедур малоболісні та, як правило, не потребують відновлювального періоду або він дуже короткий. Зазвичай ви можете одразу повернутися до звичного життя.'}
+                  ? 'Die meisten Behandlungen sind in der Regel gut verträglich und erfordern in der Regel keine oder nur eine kurze Erholungszeit. Meist können Sie direkt in Ihren Alltag zurückkehren.'
+                  : language === 'ru' ? 'Большинство процедур, как правило, хорошо переносятся и обычно не требуют восстановительного периода или он очень короткий. Обычно вы можете сразу вернуться к привычной жизни.'
+                  : 'Більшість процедур, як правило, добре переносяться та зазвичай не потребують відновлювального періоду або він дуже короткий. Зазвичай ви можете одразу повернутися до звичного життя.'}
               </p>
               <p className="font-semibold text-brand-espresso">
                 {language === 'de'

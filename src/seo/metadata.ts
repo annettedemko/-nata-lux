@@ -132,7 +132,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/massagen',
       'Apparative Massagen & Lymphdrainage-Massage München – Anti-Cellulite, Bodyforming | Nata Lux',
-      'Professionelle apparative Massagen in München: Lymphdrainage, Anti-Cellulite Massage, Bodyforming, Vakuum Massage, RF Massage, Hautstraffung. Ab 79€. Jetzt Termin buchen!'
+      'Apparative Massagen in München: Lymphdrainage-Massage, Anti-Cellulite-Massage, Bodyforming, Vakuum- und RF-Massage für ein glatter wirkendes Hautbild. Ab 79 €.'
     ),
     titles: {
       de: 'Massagen & Lymphdrainage München – Nata Lux',
@@ -144,7 +144,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/laser',
       'Laserbehandlungen München – Dioden- & Alexandrit-Laser | Nata Lux',
-      'Professionelle Laser-Haarentfernung in München mit Dioden-Laser (808nm) und Alexandrit-Laser. Schmerzarm, effektiv, für alle Hauttypen. NiSV-zertifiziert.'
+      'Laser-Haarentfernung in München mit Dreiwellenlaser (Alexandrit, Diode 808 nm, Nd:YAG) für langanhaltende Haarreduktion. Für viele Hauttypen, mit NiSV-Fachkunde.'
     ),
     titles: {
       de: 'Laserbehandlungen – Nata Lux München',
@@ -168,7 +168,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/permanent-makeup',
       'Permanent Make-up München – Powder Brows, Aquarell Lips | Nata Lux',
-      'Professionelles Permanent Make-up in München: Powder Brows, Aquarell Lips, Wimpernkranz. Natürliche Ergebnisse mit modernsten Techniken.'
+      'Professionelles Permanent Make-up in München: Powder Brows, Aquarell Lips, Wimpernkranz. Natürlich wirkende Ergebnisse mit modernen Techniken.'
     ),
     titles: {
       de: 'Permanent Make-up – Nata Lux München',
@@ -180,7 +180,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/anti-aging',
       'Anti-Aging Behandlungen München – RF-Lifting, Ultraschall | Nata Lux',
-      'Apparative Anti-Aging-Behandlungen in München: RF-Lifting, Ultraschall, Lichttherapie, Biostrom. Für ein frischeres, strafferes Hautbild ohne OP.'
+      'Apparative Anti-Aging-Behandlungen in München: RF-Lifting, Ultraschall, Lichttherapie, Biostrom. Für ein frischer und straffer wirkendes Hautbild.'
     ),
     titles: {
       de: 'Anti-Aging – Nata Lux München',
@@ -192,7 +192,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/lashes-brows',
       'Lash & Brow München – Wimpernverlängerung, Laminierung | Nata Lux',
-      'Wimpernverlängerung, Wimpern- und Augenbrauen-Laminierung in München. Natürliche Fülle und perfekte Form. Jetzt Termin buchen!'
+      'Wimpernverlängerung, Wimpern- und Augenbrauen-Laminierung in München. Natürlich wirkende Fülle und schöne Form. Jetzt Termin buchen!'
     ),
     titles: {
       de: 'Lash & Brow – Nata Lux München',
@@ -292,7 +292,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/services/aquarell-lips',
       'Aquarell Lips München – Permanent Make-up Lippen | Nata Lux',
-      'Aquarell Lips in München: Zarte, natürliche Lippenpigmentierung. Permanent Make-up für volle, definierte Lippen mit Aquarell-Technik.'
+      'Aquarell Lips in München: Zarte, natürliche Lippenpigmentierung. Permanent Make-up für optisch vollere, definierte Lippen mit Aquarell-Technik.'
     ),
     titles: {
       de: 'Aquarell Lips – Nata Lux München',
@@ -316,7 +316,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/services/pmu-remover',
       'PMU- & Tattoo-Entfernung mit Remover München | Nata Lux',
-      'Permanent Make-up und Tattoo-Entfernung mit Remover in München (ohne Laser). Schonende Remover-Technik für Augenbrauen, Lippen, Lidstrich und Tattoos.'
+      'Aufhellung und Entfernung von Permanent Make-up und Tattoos mit Remover in München (ohne Laser). Schonende Technik für Augenbrauen, Lippen, Lidstrich und Tattoos.'
     ),
     titles: {
       de: 'PMU- & Tattoo-Entfernung mit Remover – Nata Lux München',
@@ -342,7 +342,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/services/microneedling',
       'Microneedling München – Hautverfeinerung & Anti-Aging | Nata Lux',
-      'Microneedling in München: Anregung der Kollagenbildung, ebenmäßigeres Hautbild, frischere Ausstrahlung. Professionelle Behandlung mit sterilen Mikronadeln.'
+      'Microneedling in München: kosmetische Behandlung mit sterilen Mikronadeln für ein ebenmäßiger und frischer wirkendes Hautbild. Individuelle Beratung inklusive.'
     ),
     titles: {
       de: 'Microneedling – Nata Lux München',
@@ -353,8 +353,8 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
   '/services/phonophorese': {
     metadata: createPageMeta(
       '/services/phonophorese',
-      'Phonophorese München – Ultraschall-Wirkstoffeinschleusung | Nata Lux',
-      'Phonophorese in München: Tiefenwirksame Einschleusung von Wirkstoffen mittels Ultraschall. Verbesserte Aufnahme von Seren und Pflegeprodukten.'
+      'Phonophorese München – Ultraschall-Pflegebehandlung | Nata Lux',
+      'Phonophorese in München: Ultraschall-Pflegebehandlung mit Seren und Wirkstoffen wie Hyaluronsäure oder Vitaminen für ein gepflegtes, frisch wirkendes Hautbild.'
     ),
     titles: {
       de: 'Phonophorese – Nata Lux München',
@@ -366,7 +366,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/services/darsonval-haare',
       'Darsonval & Kopfhautpflege bei Haarausfall München | Nata Lux',
-      'Kosmetische Kopfhautpflege bei Haarausfall in München: Darsonval, Microneedling + ENHAIR, individuelles Konzept ab 100 € nur nach Beratung. Ersetzt keine ärztliche Behandlung.'
+      'Kosmetische Kopfhautpflege bei Haarausfall in München: Darsonval, Microneedling + ENHAIR, individuelles Konzept ab 100 € nur nach Beratung. Ersetzt keine ärztliche Abklärung.'
     ),
     titles: {
       de: 'Darsonval & Kopfhautpflege bei Haarausfall – Nata Lux München',
@@ -391,8 +391,8 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
   '/services/apparative-anti-aging/rf-lifting': {
     metadata: createPageMeta(
       '/services/apparative-anti-aging/rf-lifting',
-      'RF-Lifting München – Radiofrequenz-Hautstraffung | Nata Lux',
-      'RF-Lifting in München: Radiofrequenz-Behandlung für ein strafferes Hautbild. Anregung der Kollagenbildung, kann feine Linien mildern, sichtbarer Frische-Effekt.'
+      'RF-Lifting München – Radiofrequenz-Gesichtsbehandlung | Nata Lux',
+      'RF-Lifting in München: Radiofrequenz-Behandlung für ein straffer und frischer wirkendes Hautbild. Feine Linien können weniger sichtbar wirken.'
     ),
     titles: {
       de: 'RF-Lifting – Nata Lux München',
@@ -404,7 +404,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/services/apparative-anti-aging/lichttherapie',
       'Lichttherapie München – LED-Hautbehandlung | Nata Lux',
-      'LED-Lichttherapie in München: Sanfte Lichtanwendung für ein frischeres Hautbild, zur Pflege unreiner Haut und zur Beruhigung gereizter Haut. Angenehm und gut verträglich.'
+      'LED-Lichttherapie in München: Sanfte Lichtanwendung für ein frischeres Hautbild, zur Pflege von unreiner und empfindlicher Haut. Angenehm und in der Regel gut verträglich.'
     ),
     titles: {
       de: 'Lichttherapie – Nata Lux München',
@@ -416,7 +416,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/services/apparative-anti-aging/biostrom',
       'Biostrom / Microstrom München – Mikrostrom-Gesichtsbehandlung | Nata Lux',
-      'Biostrom- / Microstrom-Behandlung in München: Mikrostrom-Anwendung für ein strafferes Gesichtsbild, kann Muskeltonus und Hauterneuerung unterstützen. Non-invasives Anti-Aging.'
+      'Biostrom- / Microstrom-Behandlung in München: Mikrostrom-Anwendung für ein straffer und frischer wirkendes Gesichtsbild. Nicht-invasive Anti-Aging-Pflege.'
     ),
     titles: {
       de: 'Biostrom / Microstrom – Nata Lux München',
@@ -428,7 +428,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/services/apparative-anti-aging/ultraschall',
       'Ultraschall-Gesichtsbehandlung München | Nata Lux',
-      'Ultraschall-Behandlung in München: Tiefenreinigung, Wirkstoffeinschleusung und ein frischeres Hautbild. Sanft und für alle Hauttypen geeignet.'
+      'Ultraschall-Behandlung in München: Tiefenreinigung, Pflege mit Wirkstoffen und ein frischer wirkendes Hautbild. Sanft und für die meisten Hauttypen geeignet.'
     ),
     titles: {
       de: 'Ultraschall – Nata Lux München',
@@ -442,7 +442,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/services/koerperbehandlungen',
       'Körperbehandlungen München – RF-Vakuum, Kavitation | Nata Lux',
-      'Professionelle Körperbehandlungen in München: RF-Vakuum-Massage, Kavitation. Figurformung und Cellulite-Behandlung.'
+      'Professionelle Körperbehandlungen in München: RF-Vakuum-Massage, Kavitation. Für ein glatter wirkendes Hautbild und eine definierter wirkende Silhouette.'
     ),
     titles: {
       de: 'Körperbehandlungen – Nata Lux München',
@@ -454,7 +454,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/services/koerperbehandlungen/rf-vakuum',
       'RF-Vakuum München – Anti-Cellulite & Bodyforming | Nata Lux',
-      'RF-Vakuum-Behandlung in München: Kombination aus Radiofrequenz und Vakuum-Massage. Für ein glatteres Hautbild bei Cellulite und zur Unterstützung der Körperformung.'
+      'RF-Vakuum-Behandlung in München: Kombination aus Radiofrequenz und Vakuum-Massage. Für ein glatter wirkendes Hautbild bei Cellulite und eine definierter wirkende Silhouette.'
     ),
     titles: {
       de: 'RF-Vakuum – Nata Lux München',
@@ -466,7 +466,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/services/koerperbehandlungen/kavitation',
       'Kavitation München – Ultraschall-Bodyforming | Nata Lux',
-      'Kavitation in München: Ultraschallbasierte Behandlung zur Unterstützung der Körperformung. Non-invasiv und in der Regel schmerzfrei.'
+      'Kavitation in München: ultraschallbasierte Körperbehandlung als Teil Ihrer Bodyforming-Pflege. Nicht-invasiv und in der Regel gut verträglich.'
     ),
     titles: {
       de: 'Kavitation – Nata Lux München',
@@ -492,7 +492,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/shop/renew/golden-age',
       'RENEW Golden Age – Anti-Aging Luxuspflege | Nata Lux München',
-      'RENEW Golden Age Serie: Premium Anti-Aging-Pflege mit Gold und hochwirksamen Inhaltsstoffen. Für reife, anspruchsvolle Haut.'
+      'RENEW Golden Age Serie: Premium Anti-Aging-Pflege mit Gold und ausgewählten Inhaltsstoffen. Für reife, anspruchsvolle Haut.'
     ),
     titles: {
       de: 'RENEW Golden Age – Nata Lux München',
@@ -504,7 +504,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/shop/renew/anti-age',
       'RENEW Anti Age – Anti-Aging-Pflege | Nata Lux München',
-      'RENEW Anti Age Serie: Wirkungsvolle Anti-Aging-Produkte mit Peptiden und Hyaluronsäure. Für glattere, straffere Haut.'
+      'RENEW Anti Age Serie: Anti-Aging-Pflegeprodukte mit Peptiden und Hyaluronsäure. Für ein glatter und straffer wirkendes Hautbild.'
     ),
     titles: {
       de: 'RENEW Anti Age – Nata Lux München',
@@ -516,7 +516,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/shop/renew/anti-aging',
       'RENEW Anti-Aging – Anti-Aging-Pflege | Nata Lux München',
-      'RENEW Anti-Aging Kollektion: Professionelle Anti-Aging-Pflege mit modernen Wirkstoffen. Kann Fältchen mildern und die Haut straffer wirken lassen.'
+      'RENEW Anti-Aging Kollektion: Professionelle Anti-Aging-Pflege mit modernen Wirkstoffen. Kann Fältchen weniger sichtbar machen und die Haut straffer wirken lassen.'
     ),
     titles: {
       de: 'RENEW Anti-Aging – Nata Lux München',
@@ -528,7 +528,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/shop/renew/retinol',
       'RENEW Retinol – Vitamin-A-Pflege | Nata Lux München',
-      'RENEW Retinol Serie: Professionelle Retinol-Kosmetik für ein erneuert wirkendes Hautbild, gemilderte Fältchen und einen ebenmäßigen Teint.'
+      'RENEW Retinol Serie: Professionelle Retinol-Kosmetik für ein frischer wirkendes Hautbild, weniger sichtbare Fältchen und einen ebenmäßiger wirkenden Teint.'
     ),
     titles: {
       de: 'RENEW Retinol – Nata Lux München',
@@ -539,8 +539,8 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
   '/shop/renew/biorepair-pro': {
     metadata: createPageMeta(
       '/shop/renew/biorepair-pro',
-      'RENEW Biorepair Pro – Regenerierende Pflege | Nata Lux München',
-      'RENEW Biorepair Pro: Intensiv regenerierende Kosmetikprodukte mit Stammzell-Technologie. Für geschädigte und empfindliche Haut.'
+      'RENEW Biorepair Pro – Intensivpflege | Nata Lux München',
+      'RENEW Biorepair Pro: Intensive Pflegeprodukte mit Stammzell-Technologie. Für beanspruchte und empfindliche Haut.'
     ),
     titles: {
       de: 'RENEW Biorepair Pro – Nata Lux München',
@@ -552,7 +552,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/shop/renew/dermo-control',
       'RENEW Dermo Control – Fettige & unreine Haut | Nata Lux München',
-      'RENEW Dermo Control Serie: Professionelle Pflege für fettige und zu Unreinheiten neigende Haut. Hilft, überschüssigen Talg zu regulieren, und lässt Poren feiner wirken.'
+      'RENEW Dermo Control Serie: Professionelle Pflege für fettige und zu Unreinheiten neigende Haut. Für ein matter wirkendes Hautbild und feiner wirkende Poren.'
     ),
     titles: {
       de: 'RENEW Dermo Control – Nata Lux München',
@@ -648,7 +648,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/shop/renew/aqualia',
       'RENEW Aqualia – Tiefenfeuchtigkeitspflege | Nata Lux München',
-      'RENEW Aqualia: Tiefenwirksame Feuchtigkeitspflege für dehydrierte Haut. Langanhaltende Hydratation und Schutz.'
+      'RENEW Aqualia: Intensive Feuchtigkeitspflege für dehydrierte Haut. Langanhaltende Hydratation und Schutz.'
     ),
     titles: {
       de: 'RENEW Aqualia – Nata Lux München',
@@ -660,7 +660,7 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
     metadata: createPageMeta(
       '/shop/renew/vitamin-c',
       'RENEW Vitamin C – Antioxidative Pflege | Nata Lux München',
-      'RENEW Vitamin C Serie: Antioxidative Hautpflege für strahlenden Teint. Aufhellend, schützend und revitalisierend.'
+      'RENEW Vitamin C Serie: Antioxidative Hautpflege für einen strahlender und ebenmäßiger wirkenden Teint.'
     ),
     titles: {
       de: 'RENEW Vitamin C – Nata Lux München',
@@ -697,8 +697,8 @@ export const PAGE_SEO: Record<string, PageSeoData> = {
   '/shop/renew-bio-repair-pro': {
     metadata: createPageMeta(
       '/shop/renew-bio-repair-pro',
-      'RENEW Bio Repair Pro – Regeneration | Nata Lux München',
-      'RENEW Bio Repair Pro: Intensiv regenerierende Kosmetikprodukte für geschädigte und empfindliche Haut.'
+      'RENEW Bio Repair Pro – Intensivpflege | Nata Lux München',
+      'RENEW Bio Repair Pro: Intensive Pflegeprodukte für beanspruchte und empfindliche Haut.'
     ),
     titles: {
       de: 'RENEW Bio Repair Pro – Nata Lux München',

@@ -411,9 +411,9 @@ export const searchIndex: SearchItem[] = [
     path: '/services/phonophorese',
     title: { de: 'Phonophorese', ru: 'Фонофорез', ua: 'Фонофорез' },
     description: {
-      de: 'Ultraschall-Einschleusung von Kollagen, Vitaminen, Ölen, Exosomen',
-      ru: 'Ультразвуковое введение коллагена, витаминов, масел, экзосом',
-      ua: 'Ультразвукове введення колагену, вітамінів, олій, екзосом',
+      de: 'Ultraschall-Pflege mit Seren: Kollagen, Vitamine, Öle, Exosomen',
+      ru: 'Ультразвуковой уход с сыворотками: коллаген, витамины, масла, экзосомы',
+      ua: 'Ультразвуковий догляд із сироватками: колаген, вітаміни, олії, екзосоми',
     },
     category: CAT.face,
     keywords: [
@@ -464,9 +464,9 @@ export const searchIndex: SearchItem[] = [
     path: '/massagen',
     title: { de: 'Apparative Massagen', ru: 'Аппаратные массажи', ua: 'Апаратні масажі' },
     description: {
-      de: 'Lymphdrainage, Anti-Cellulite, Bodyforming, Hautstraffung (RF + Vakuum + Infrarot)',
-      ru: 'Лимфодренаж, антицеллюлитный, бодиформинг, подтяжка кожи (RF + вакуум + ИК)',
-      ua: 'Лімфодренаж, антицелюлітний, бодіформінг, підтяжка шкіри (RF + вакуум + ІЧ)',
+      de: 'Lymphdrainage-Massage, Anti-Cellulite-Massage, Bodyforming (RF + Vakuum + Infrarot)',
+      ru: 'Лимфодренажный и антицеллюлитный массаж, бодиформинг (RF + вакуум + ИК)',
+      ua: 'Лімфодренажний та антицелюлітний масаж, бодіформінг (RF + вакуум + ІЧ)',
     },
     category: CAT.body,
     keywords: [
@@ -572,7 +572,7 @@ export const searchIndex: SearchItem[] = [
     de: 'Basispflege für jeden Tag', ru: 'Базовый ежедневный уход', ua: 'Базовий щоденний догляд',
   }, ['basic care', 'basispflege', 'reinigung', 'базовый уход', 'очищение', 'базовий догляд']),
   renewLine('biorepair-pro', 'BioRepair Pro', {
-    de: 'Regenerierende Pflege', ru: 'Восстанавливающий уход', ua: 'Відновлювальний догляд',
+    de: 'Intensivpflege für beanspruchte Haut', ru: 'Интенсивный уход для ослабленной кожи', ua: 'Інтенсивний догляд для ослабленої шкіри',
   }, ['biorepair', 'bio repair', 'regeneration', 'биорепейр', 'восстановление', 'відновлення']),
   renewLine('dermo-control', 'Dermo Control', {
     de: 'Pflege für unreine Haut', ru: 'Уход для проблемной кожи', ua: 'Догляд для проблемної шкіри',

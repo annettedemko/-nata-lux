@@ -72,7 +72,7 @@ const PowderBrows = () => {
       ]}
       benefits={language === 'de' ? [
         'Natürlicher, weicher Puder-Effekt',
-        'Langlebig: 1-3 Jahre haltbar',
+        'Langlebig: hält in der Regel 1-3 Jahre',
         'Für nahezu alle Hauttypen geeignet (auch ölige Haut)',
         'Wasserfest und wischfest',
         'Kein tägliches Nachschminken nötig',
@@ -80,7 +80,7 @@ const PowderBrows = () => {
         'In der Regel schonender als Microblading'
       ] : language === 'ru' ? [
         'Естественный, мягкий пудровый эффект',
-        'Долговечность: 1-3 года',
+        'Долговечность: держится, как правило, 1-3 года',
         'Подходит практически для всех типов кожи (включая жирную)',
         'Водостойкость и устойчивость к смазыванию',
         'Не нужно ежедневно подкрашивать',
@@ -88,7 +88,7 @@ const PowderBrows = () => {
         'Как правило, более щадящий метод, чем микроблейдинг'
       ] : [
         'Природний, м\'який пудровий ефект',
-        'Довговічність: 1-3 роки',
+        'Довговічність: тримається, як правило, 1-3 роки',
         'Підходить практично для всіх типів шкіри (включаючи жирну)',
         'Водостійкість та стійкість до розмазування',
         'Не потрібно щодня підфарбовувати',
@@ -110,7 +110,7 @@ const PowderBrows = () => {
         },
         {
           title: 'Nachbehandlung',
-          description: 'Nach 4-6 Wochen erfolgt die Nachbehandlung für ein perfektes, langanhaltendes Ergebnis.'
+          description: 'Nach 4-6 Wochen erfolgt die Nachbehandlung, um das Ergebnis zu verfeinern und die Haltbarkeit zu verbessern.'
         }
       ] : language === 'ru' ? [
         {
@@ -127,7 +127,7 @@ const PowderBrows = () => {
         },
         {
           title: 'Коррекция',
-          description: 'Через 4-6 недель проводится коррекция для идеального, долговременного результата.'
+          description: 'Через 4-6 недель проводится коррекция, чтобы доработать результат и улучшить стойкость.'
         }
       ] : [
         {
@@ -144,7 +144,7 @@ const PowderBrows = () => {
         },
         {
           title: 'Корекція',
-          description: 'Через 4-6 тижнів проводиться корекція для ідеального, довготривалого результату.'
+          description: 'Через 4-6 тижнів проводиться корекція, щоб доопрацювати результат і покращити стійкість.'
         }
       ]}
       additionalSections={
@@ -191,7 +191,7 @@ const PowderBrows = () => {
         },
         {
           q: 'Warum brauche ich eine Nachbehandlung?',
-          a: 'Die Nachbehandlung nach 4-6 Wochen perfektioniert das Ergebnis und sorgt für optimale Haltbarkeit.'
+          a: 'Die Nachbehandlung nach 4-6 Wochen verfeinert das Ergebnis und kann die Haltbarkeit verbessern, da die Haut einen Teil des Pigments beim Abheilen abstößt.'
         }
       ] : language === 'ru' ? [
         {
@@ -208,7 +208,7 @@ const PowderBrows = () => {
         },
         {
           q: 'Зачем нужна коррекция?',
-          a: 'Коррекция через 4-6 недель совершенствует результат и обеспечивает оптимальную стойкость.'
+          a: 'Коррекция через 4-6 недель дорабатывает результат и может улучшить стойкость, так как при заживлении кожа отторгает часть пигмента.'
         }
       ] : [
         {
@@ -225,7 +225,7 @@ const PowderBrows = () => {
         },
         {
           q: 'Навіщо потрібна корекція?',
-          a: 'Корекція через 4-6 тижнів вдосконалює результат та забезпечує оптимальну стійкість.'
+          a: 'Корекція через 4-6 тижнів доопрацьовує результат і може покращити стійкість, оскільки під час загоєння шкіра відторгає частину пігменту.'
         }
       ]}
       ctaTitle={language === 'de' ? "Bereit für perfekte Augenbrauen?" : language === 'ru' ? "Готовы к идеальным бровям?" : "Готові до ідеальних брів?"}

@@ -439,7 +439,7 @@ const Wimpernverlaengerung = () => {
                       Mein Ansatz basiert nicht auf Massenproduktion, sondern auf <strong>individueller Beratung, präziser Analyse und schonender Technik</strong>. Ich nehme mir Zeit, Ihre Wünsche zu verstehen, Ihre natürlichen Wimpern zu beurteilen und gemeinsam mit Ihnen das beste Ergebnis zu planen.
                     </p>
                     <p>
-                      Ich verwende ausschließlich <strong>hochwertige, hypoallergene Materialien</strong>, die sanft zu Ihren natürlichen Wimpern sind und zu langanhaltenden, natürlichen Ergebnissen beitragen.
+                      Ich verwende ausschließlich <strong>hochwertige Materialien, vom Hersteller als hypoallergen ausgewiesen</strong>, die sanft zu Ihren natürlichen Wimpern sind und zu langanhaltenden, natürlichen Ergebnissen beitragen.
                     </p>
                     <p className="font-semibold text-brand-espresso text-xl italic">
                       Mein Ziel ist nicht nur schöne Wimpern – sondern Ihr Wohlbefinden, Ihre Gesundheit und ein Ergebnis, das Sie jeden Tag lieben werden.
@@ -454,7 +454,7 @@ const Wimpernverlaengerung = () => {
                       Мой подход основан не на массовом производстве, а на <strong>индивидуальной консультации, точном анализе и бережной технике</strong>. Я уделяю время, чтобы понять ваши желания, оценить ваши натуральные ресницы и вместе с вами спланировать лучший результат.
                     </p>
                     <p>
-                      Я использую исключительно <strong>высококачественные, гипоаллергенные материалы</strong>, которые бережно относятся к вашим натуральным ресницам и способствуют долговечному, естественному результату.
+                      Я использую исключительно <strong>высококачественные материалы, заявленные производителем как гипоаллергенные</strong>, которые бережно относятся к вашим натуральным ресницам и способствуют долговечному, естественному результату.
                     </p>
                     <p className="font-semibold text-brand-espresso text-xl italic">
                       Моя цель — не просто красивые ресницы, а ваше благополучие, здоровье и результат, который вы будете любить каждый день.
@@ -469,7 +469,7 @@ const Wimpernverlaengerung = () => {
                       Мій підхід базується не на масовому виробництві, а на <strong>індивідуальній консультації, точному аналізі та дбайливій техніці</strong>. Я приділяю час, щоб зрозуміти ваші бажання, оцінити ваші натуральні вії та разом з вами спланувати найкращий результат.
                     </p>
                     <p>
-                      Я використовую виключно <strong>високоякісні, гіпоалергенні матеріали</strong>, які дбайливо ставляться до ваших натуральних вій та сприяють довготривалому, природному результату.
+                      Я використовую виключно <strong>високоякісні матеріали, заявлені виробником як гіпоалергенні</strong>, які дбайливо ставляться до ваших натуральних вій та сприяють довготривалому, природному результату.
                     </p>
                     <p className="font-semibold text-brand-espresso text-xl italic">
                       Моя мета — не просто гарні вії, а ваш добробут, здоров&#39;я та результат, який ви будете любити кожен день.
@@ -536,9 +536,9 @@ const Wimpernverlaengerung = () => {
                     titleDE: 'Schlafen',
                     titleRU: 'Сон',
                     titleUA: 'Сон',
-                    textDE: 'Am besten auf dem Rücken schlafen – das schont die Wimpern und verhindert vorzeitigen Ausfall.',
-                    textRU: 'Спите на спине — это защищает ресницы и предотвращает преждевременное выпадение.',
-                    textUA: 'Спіть на спині — це захищає вії та запобігає передчасному випадінню.'
+                    textDE: 'Am besten auf dem Rücken schlafen – das schont die Wimpern und kann einem vorzeitigen Verlust der Extensions vorbeugen.',
+                    textRU: 'Спите на спине — это бережёт ресницы и может помочь избежать преждевременной потери наращенных ресниц.',
+                    textUA: 'Спіть на спині — це береже вії та може допомогти уникнути передчасної втрати нарощених вій.'
                   },
                   {
                     titleDE: 'Bürsten',
@@ -735,9 +735,9 @@ const Wimpernverlaengerung = () => {
                     titleDE: '💎 Premium-Materialien',
                     titleRU: '💎 Премиум-материалы',
                     titleUA: '💎 Преміум-матеріали',
-                    textDE: 'Ich verwende ausschließlich hochwertige, hypoallergene Produkte renommierter Hersteller.',
-                    textRU: 'Я использую только высококачественные, гипоаллергенные продукты известных производителей.',
-                    textUA: 'Я використовую тільки високоякісні, гіпоалергенні продукти відомих виробників.'
+                    textDE: 'Ich verwende ausschließlich hochwertige Produkte renommierter Hersteller, die als hypoallergen ausgewiesen sind.',
+                    textRU: 'Я использую только высококачественные продукты известных производителей, заявленные как гипоаллергенные.',
+                    textUA: 'Я використовую тільки високоякісні продукти відомих виробників, заявлені як гіпоалергенні.'
                   },
                   {
                     titleDE: '🌿 Schonende Methoden',

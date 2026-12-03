@@ -56,10 +56,10 @@ const Gesichtsreinigung = () => {
             <div className="w-32 h-0.5 bg-brand-gold mx-auto mb-8"></div>
             <p className="text-base md:text-xl text-brand-espresso/70 leading-relaxed max-w-3xl mx-auto">
               {language === 'de'
-                ? '90 Min kombiniert: Ultrasound + Manuelle Reinigung für strahlend reine Haut'
+                ? '90 Min kombiniert: Ultraschall + manuelle Reinigung für eine strahlend und rein wirkende Haut'
                 : language === 'ru'
-                  ? '90 мин комбинированная: ультразвуковая + механическая для сияющей чистой кожи'
-                  : '90 хв комбінована: ультразвукова + механічна для сяючої чистої шкіри'}
+                  ? '90 мин комбинированная: ультразвуковая + механическая для сияющего и чистого вида кожи'
+                  : '90 хв комбінована: ультразвукова + механічна для сяючого та чистого вигляду шкіри'}
             </p>
           </motion.div>
 
@@ -83,37 +83,37 @@ const Gesichtsreinigung = () => {
                 {language === 'de' ? (
                   <>
                     <p>
-                      Unsere <strong>professionelle Gesichtsreinigung</strong> ist eine umfassende 90-minütige Behandlung, die Ihre Haut tiefenwirksam reinigt, pflegt und revitalisiert. Wir kombinieren <strong>Ultraschall- und manuelle Reinigung</strong> für optimale Ergebnisse.
+                      Unsere <strong>professionelle Gesichtsreinigung</strong> ist eine umfassende 90-minütige Behandlung, die Ihre Haut gründlich reinigt, pflegt und erfrischt. Wir kombinieren <strong>Ultraschall- und manuelle Reinigung</strong> für eine besonders gründliche Reinigung.
                     </p>
                     <p>
-                      Diese Behandlung ist ideal für die meisten Hauttypen und hilft, Mitesser zu entfernen, Poren zu verfeinern und Ihrer Haut einen strahlenden, frischen Teint zu verleihen.
+                      Diese Behandlung ist ideal für die meisten Hauttypen und hilft, Mitesser zu entfernen, die Poren optisch zu verfeinern und Ihrer Haut einen strahlenden, frisch wirkenden Teint zu verleihen.
                     </p>
                     <p>
-                      Als regelmäßige Pflegeroutine alle 4-6 Wochen empfohlen – für ein dauerhaft reines, gepflegtes Hautbild.
+                      Als regelmäßige Pflegeroutine alle 4-6 Wochen empfohlen – für ein kontinuierlich gepflegtes, rein wirkendes Hautbild.
                     </p>
                   </>
                 ) : language === 'ru' ? (
                   <>
                     <p>
-                      Наша <strong>профессиональная чистка лица</strong> — это комплексная 90-минутная процедура, которая глубоко очищает, ухаживает и обновляет вашу кожу. Мы комбинируем <strong>ультразвуковую и механическую чистку</strong> для оптимальных результатов.
+                      Наша <strong>профессиональная чистка лица</strong> — это комплексная 90-минутная процедура, которая тщательно очищает, ухаживает и освежает вашу кожу. Мы комбинируем <strong>ультразвуковую и механическую чистку</strong> для особенно тщательного очищения.
                     </p>
                     <p>
                       Эта процедура идеальна для большинства типов кожи и помогает удалить черные точки, визуально сузить поры и придать коже сияющий, свежий вид.
                     </p>
                     <p>
-                      Рекомендуется как регулярный уход каждые 4-6 недель — для неизменно чистой и ухоженной кожи.
+                      Рекомендуется как регулярный уход каждые 4-6 недель — для неизменно ухоженного и чистого вида кожи.
                     </p>
                   </>
                 ) : (
                   <>
                     <p>
-                      Наша <strong>професійна чистка обличчя</strong> — це комплексна 90-хвилинна процедура, яка глибоко очищує, доглядає та оновлює вашу шкіру. Ми поєднуємо <strong>ультразвукову та механічну чистку</strong> для оптимальних результатів.
+                      Наша <strong>професійна чистка обличчя</strong> — це комплексна 90-хвилинна процедура, яка ретельно очищує, доглядає та освіжає вашу шкіру. Ми поєднуємо <strong>ультразвукову та механічну чистку</strong> для особливо ретельного очищення.
                     </p>
                     <p>
                       Ця процедура ідеальна для більшості типів шкіри та допомагає видалити чорні цятки, візуально звузити пори та надати шкірі сяючий, свіжий вигляд.
                     </p>
                     <p>
-                      Рекомендується як регулярний догляд кожні 4-6 тижнів — для незмінно чистої та доглянутої шкіри.
+                      Рекомендується як регулярний догляд кожні 4-6 тижнів — для незмінно доглянутого та чистого вигляду шкіри.
                     </p>
                   </>
                 )}
@@ -163,9 +163,9 @@ const Gesichtsreinigung = () => {
                     titleDE: '4. Ultraschall + Manuelle Reinigung',
                     titleRU: '4. Аппаратная + Механическая чистка',
                     titleUA: '4. Апаратна + Механічна чистка',
-                    descDE: 'Tiefenreinigung und Ausreinigung.',
-                    descRU: 'Глубокое очищение.',
-                    descUA: 'Глибоке очищення.'
+                    descDE: 'Gründliche Reinigung und Ausreinigung.',
+                    descRU: 'Тщательное очищение.',
+                    descUA: 'Ретельне очищення.'
                   },
                   {
                     titleDE: '5. Porenverfeinernde Masken',
@@ -236,13 +236,13 @@ const Gesichtsreinigung = () => {
               </h2>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {[
-                  { de: 'Tiefenwirksame Reinigung der Poren', ru: 'Глубокое очищение пор', ua: 'Глибоке очищення пор' },
+                  { de: 'Gründliche Reinigung der Poren', ru: 'Тщательное очищение пор', ua: 'Ретельне очищення пор' },
                   { de: 'Entfernung von Mitessern und Unreinheiten', ru: 'Удаление черных точек и загрязнений', ua: 'Видалення чорних цяток та забруднень' },
                   { de: 'Optisch verfeinerte Poren', ru: 'Визуально суженные поры', ua: 'Візуально звужені пори' },
                   { de: 'Strahlender, frischer Teint', ru: 'Сияющий, свежий цвет лица', ua: 'Сяючий, свіжий колір обличчя' },
-                  { de: 'Verbesserung der Hautstruktur', ru: 'Улучшение структуры кожи', ua: 'Покращення структури шкіри' },
-                  { de: 'Bessere Aufnahme von Pflegeprodukten', ru: 'Лучшее усвоение уходовых средств', ua: 'Краще засвоєння доглядових засобів' },
-                  { de: 'Kann neuen Unreinheiten vorbeugen', ru: 'Помогает предотвратить появление новых несовершенств', ua: 'Допомагає запобігти появі нових недосконалостей' },
+                  { de: 'Glatter wirkende Hautstruktur', ru: 'Более гладкий на вид рельеф кожи', ua: 'Гладкіший на вигляд рельєф шкіри' },
+                  { de: 'Ideale Vorbereitung für die anschließende Pflege', ru: 'Идеальная подготовка кожи к последующему уходу', ua: 'Ідеальна підготовка шкіри до подальшого догляду' },
+                  { de: 'Regelmäßig angewendet für ein klarer wirkendes Hautbild', ru: 'При регулярном уходе — более чистый вид кожи', ua: 'При регулярному догляді — чистіший вигляд шкіри' },
                   { de: 'Entspannung und Wohlbefinden', ru: 'Расслабление и хорошее самочувствие', ua: 'Розслаблення та гарне самопочуття' },
                 ].map((item, index) => (
                   <div key={index} className="flex items-start gap-3">
@@ -276,7 +276,7 @@ const Gesichtsreinigung = () => {
                       <div>
                         <p className="font-semibold mb-2">Wie oft sollte ich eine Gesichtsreinigung machen?</p>
                         <p className="text-brand-espresso/70">
-                          Wir empfehlen alle 4-6 Wochen für optimale Ergebnisse, abhängig von Ihrem Hauttyp und Hautzustand.
+                          Wir empfehlen alle 4-6 Wochen für ein gepflegtes Hautbild, abhängig von Ihrem Hauttyp und Hautzustand.
                         </p>
                       </div>
                     </div>
@@ -285,7 +285,7 @@ const Gesichtsreinigung = () => {
                       <div>
                         <p className="font-semibold mb-2">Was sollte ich nach der Behandlung beachten?</p>
                         <p className="text-brand-espresso/70">
-                          Verzichten Sie 24 Stunden auf Make-up, Sonnenbaden und Sauna. Ihre Haut braucht Zeit zur Regeneration. Mineralisches Make-up ist nach 12 Stunden möglich.
+                          Verzichten Sie 24 Stunden auf Make-up, Sonnenbaden und Sauna. So hat Ihre Haut Zeit, sich zu beruhigen. Mineralisches Make-up ist nach 12 Stunden möglich.
                         </p>
                       </div>
                     </div>
@@ -297,7 +297,7 @@ const Gesichtsreinigung = () => {
                       <div>
                         <p className="font-semibold mb-2">Как часто нужно делать чистку лица?</p>
                         <p className="text-brand-espresso/70">
-                          Мы рекомендуем каждые 4-6 недель для оптимальных результатов, в зависимости от типа кожи и ее состояния.
+                          Мы рекомендуем каждые 4-6 недель для ухоженного вида кожи, в зависимости от типа кожи и ее состояния.
                         </p>
                       </div>
                     </div>
@@ -306,7 +306,7 @@ const Gesichtsreinigung = () => {
                       <div>
                         <p className="font-semibold mb-2">Что следует учесть после процедуры?</p>
                         <p className="text-brand-espresso/70">
-                          Воздержитесь от макияжа, загара и сауны в течение 24 часов. Вашей коже нужно время для восстановления. Минеральный макияж возможен через 12 часов.
+                          Воздержитесь от макияжа, загара и сауны в течение 24 часов. Так кожа успеет успокоиться. Минеральный макияж возможен через 12 часов.
                         </p>
                       </div>
                     </div>
@@ -318,7 +318,7 @@ const Gesichtsreinigung = () => {
                       <div>
                         <p className="font-semibold mb-2">Як часто потрібно робити чистку обличчя?</p>
                         <p className="text-brand-espresso/70">
-                          Ми рекомендуємо кожні 4-6 тижнів для оптимальних результатів, залежно від типу шкіри та її стану.
+                          Ми рекомендуємо кожні 4-6 тижнів для доглянутого вигляду шкіри, залежно від типу шкіри та її стану.
                         </p>
                       </div>
                     </div>
@@ -327,7 +327,7 @@ const Gesichtsreinigung = () => {
                       <div>
                         <p className="font-semibold mb-2">Що слід врахувати після процедури?</p>
                         <p className="text-brand-espresso/70">
-                          Утримайтеся від макіяжу, засмаги та сауни протягом 24 годин. Вашій шкірі потрібен час для відновлення. Мінеральний макіяж можливий через 12 годин.
+                          Утримайтеся від макіяжу, засмаги та сауни протягом 24 годин. Так шкіра встигне заспокоїтися. Мінеральний макіяж можливий через 12 годин.
                         </p>
                       </div>
                     </div>
@@ -364,9 +364,9 @@ const Gesichtsreinigung = () => {
                     ua: 'Активні шкірні інфекції або герпес'
                   },
                   {
-                    de: 'Starke Akne (bitte zuerst Dermatologen konsultieren)',
-                    ru: 'Сильное акне (сначала проконсультируйтесь с дерматологом)',
-                    ua: 'Сильне акне (спочатку проконсультуйтеся з дерматологом)'
+                    de: 'Stark entzündete Hautunreinheiten (bitte zuerst dermatologisch abklären lassen)',
+                    ru: 'Сильные воспалённые высыпания (сначала проконсультируйтесь с дерматологом)',
+                    ua: 'Сильні запалені висипання (спочатку проконсультуйтеся з дерматологом)'
                   },
                   {
                     de: 'Frische Tätowierungen oder PMU im Gesicht',
@@ -411,17 +411,17 @@ const Gesichtsreinigung = () => {
             <div className="bg-gradient-to-br from-brand-espresso/5 via-brand-gold/10 to-brand-espresso/5 backdrop-blur-xl rounded-3xl p-10 md:p-12 border-2 border-brand-gold/30 text-center">
               <h2 className="text-2xl md:text-4xl font-heading font-bold text-brand-espresso mb-6">
                 {language === 'de'
-                  ? 'Bereit für strahlend reine Haut?'
+                  ? 'Bereit für ein strahlend rein wirkendes Hautbild?'
                   : language === 'ru'
-                    ? 'Готовы к сияющей чистой коже?'
-                    : 'Готові до сяючої чистої шкіри?'}
+                    ? 'Готовы к сияющему и чистому виду кожи?'
+                    : 'Готові до сяючого та чистого вигляду шкіри?'}
               </h2>
               <p className="text-lg text-brand-espresso/70 mb-8 max-w-2xl mx-auto">
                 {language === 'de'
-                  ? 'Buchen Sie jetzt Ihre Gesichtsreinigung und gönnen Sie Ihrer Haut eine professionelle Tiefenpflege.'
+                  ? 'Buchen Sie jetzt Ihre Gesichtsreinigung und gönnen Sie Ihrer Haut eine professionelle, gründliche Pflege.'
                   : language === 'ru'
-                    ? 'Запишитесь на чистку лица и подарите своей коже профессиональный глубокий уход.'
-                    : 'Запишіться на чистку обличчя та подаруйте своїй шкірі професійний глибокий догляд.'}
+                    ? 'Запишитесь на чистку лица и подарите своей коже профессиональный тщательный уход.'
+                    : 'Запишіться на чистку обличчя та подаруйте своїй шкірі професійний ретельний догляд.'}
               </p>
               <Button className="bg-brand-gold hover:bg-brand-gold/90 text-white font-medium rounded-xl px-8 py-6 text-lg">
                 {language === 'de' ? 'Jetzt Termin vereinbaren' : language === 'ru' ? 'Записаться на процедуру' : 'Записатися на процедуру'}
@@ -439,7 +439,7 @@ const Gesichtsreinigung = () => {
           >
             <div className="bg-white/90 backdrop-blur-xl rounded-3xl p-10 md:p-12">
               <h2 className="text-3xl font-heading font-bold text-brand-espresso mb-8 text-center">
-                {language === 'de' ? 'Unsere Arbeiten' : language === 'ru' ? 'Наши работы' : 'Наші роботи'}
+                {language === 'de' ? 'Unsere Arbeiten – Ergebnisse sind individuell verschieden' : language === 'ru' ? 'Наши работы — результаты индивидуальны' : 'Наші роботи — результати індивідуальні'}
               </h2>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
                 {galleryImages.map((src, index) => (

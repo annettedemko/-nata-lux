@@ -82,7 +82,7 @@ const AquarellLips = () => {
         'Natürlicher, zarter Farbton',
         'Optisch vollere, definierte Lippen',
         'Optischer Ausgleich leichter Asymmetrien',
-        'Langlebig: 1-3 Jahre haltbar',
+        'Langlebig: hält in der Regel 1-3 Jahre',
         'Lippenstift oft nicht mehr nötig',
         'Wasserfest und wischfest',
         'Perfekt für jeden Alltag',
@@ -91,7 +91,7 @@ const AquarellLips = () => {
         'Естественный, нежный оттенок',
         'Визуально более полные, очерченные губы',
         'Визуальная коррекция небольшой асимметрии',
-        'Долговечность: 1-3 года',
+        'Долговечность: держится, как правило, 1-3 года',
         'Помада часто не нужна',
         'Водостойкость и устойчивость к смазыванию',
         'Идеально для повседневной жизни',
@@ -100,7 +100,7 @@ const AquarellLips = () => {
         'Природний, ніжний відтінок',
         'Візуально більш повні, окреслені губи',
         'Візуальна корекція невеликої асиметрії',
-        'Довговічність: 1-3 роки',
+        'Довговічність: тримається, як правило, 1-3 роки',
         'Помада часто не потрібна',
         'Водостійкість та стійкість до розмазування',
         'Ідеально для повсякденного життя',
@@ -194,7 +194,7 @@ const AquarellLips = () => {
         },
         {
           q: 'Ist die Behandlung schmerzhaft?',
-          a: 'Mit betäubender Creme ist die Behandlung gut erträglich. Die Lippen können etwas empfindlicher sein als andere Bereiche.'
+          a: 'Mit betäubender Creme ist die Behandlung in der Regel gut erträglich. Die Lippen können etwas empfindlicher sein als andere Bereiche.'
         },
         {
           q: 'Was ist der Unterschied zwischen Aquarell und Velvet?',
@@ -211,7 +211,7 @@ const AquarellLips = () => {
         },
         {
           q: 'Болезненна ли процедура?',
-          a: 'С анестезирующим кремом процедура хорошо переносится. Губы могут быть немного более чувствительными, чем другие зоны.'
+          a: 'С анестезирующим кремом процедура, как правило, хорошо переносится. Губы могут быть немного более чувствительными, чем другие зоны.'
         },
         {
           q: 'В чём разница между Aquarell и Velvet?',
@@ -228,7 +228,7 @@ const AquarellLips = () => {
         },
         {
           q: 'Чи болісна процедура?',
-          a: 'Зі знеболюючим кремом процедура добре переноситься. Губи можуть бути трохи чутливішими, ніж інші зони.'
+          a: 'Зі знеболюючим кремом процедура, як правило, добре переноситься. Губи можуть бути трохи чутливішими, ніж інші зони.'
         },
         {
           q: 'Яка різниця між Aquarell та Velvet?',

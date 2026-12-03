@@ -11,9 +11,9 @@ const ApparativeAntiAging = () => {
     {
       title: 'RF-Lifting',
       description: language === 'de'
-        ? 'Radiofrequenz für Straffung und Kollagenbildung'
-        : language === 'ru' ? 'Радиочастоты для подтяжки и выработки коллагена'
-        : 'Радіочастоти для підтяжки та вироблення колагену',
+        ? 'Radiofrequenz für ein straffer wirkendes Hautbild'
+        : language === 'ru' ? 'Радиочастоты для более подтянутого вида кожи'
+        : 'Радіочастоти для підтягнутішого вигляду шкіри',
       icon: Zap,
       href: '/services/apparative-anti-aging/rf-lifting',
       image: '/rf-lifting-behandlung-muenchen.jpeg',
@@ -21,9 +21,9 @@ const ApparativeAntiAging = () => {
     {
       title: language === 'de' ? 'Lichttherapie' : language === 'ru' ? 'Световая терапия' : 'Світлова терапія',
       description: language === 'de'
-        ? 'LED-Licht für Anti-Aging-Pflege und ein frisches Hautbild'
-        : language === 'ru' ? 'LED-свет для anti-age ухода и свежего вида кожи'
-        : 'LED-світло для anti-age догляду та свіжого вигляду шкіри',
+        ? 'LED-Lichtanwendung für Anti-Aging-Pflege und ein frisch wirkendes Hautbild'
+        : language === 'ru' ? 'LED-процедура для anti-age ухода и свежего вида кожи'
+        : 'LED-процедура для anti-age догляду та свіжого вигляду шкіри',
       icon: Sun,
       href: '/services/apparative-anti-aging/lichttherapie',
       image: '/biostrom-behandlung-muenchen.jpeg',
@@ -31,9 +31,9 @@ const ApparativeAntiAging = () => {
     {
       title: language === 'de' ? 'Biostrom' : language === 'ru' ? 'Биотоки' : 'Біоструми',
       description: language === 'de'
-        ? 'Mikrostrom für Muskelstimulation und Lifting'
-        : language === 'ru' ? 'Микротоки для стимуляции мышц и лифтинга'
-        : 'Мікроструми для стимуляції м\'язів та ліфтингу',
+        ? 'Sanfte Mikrostrom-Anwendung für ein frischer und straffer wirkendes Hautbild'
+        : language === 'ru' ? 'Мягкая микротоковая процедура для более свежего и подтянутого вида кожи'
+        : 'М\'яка мікрострумова процедура для свіжішого та підтягнутішого вигляду шкіри',
       icon: Activity,
       href: '/services/apparative-anti-aging/biostrom',
       image: '/apparative-anti-aging-geraet-muenchen.webp',
@@ -41,9 +41,9 @@ const ApparativeAntiAging = () => {
     {
       title: language === 'de' ? 'Ultraschall' : language === 'ru' ? 'Ультразвук' : 'Ультразвук',
       description: language === 'de'
-        ? 'Tiefenwirksame Hautpflege und Straffung'
-        : language === 'ru' ? 'Глубокий уход за кожей и подтяжка'
-        : 'Глибокий догляд за шкірою та підтяжка',
+        ? 'Intensive Hautpflege für ein straffer wirkendes Hautbild'
+        : language === 'ru' ? 'Интенсивный уход для более подтянутого вида кожи'
+        : 'Інтенсивний догляд для підтягнутішого вигляду шкіри',
       icon: Star,
       href: '/services/apparative-anti-aging/ultraschall',
       image: '/kavitation-behandlung-muenchen.jpeg',
@@ -81,9 +81,9 @@ const ApparativeAntiAging = () => {
           </p>
           <p className="text-lg text-brand-coffee/80 max-w-2xl mx-auto leading-relaxed">
             {language === 'de'
-              ? 'Moderne Geräte-Behandlungen für ein natürlich frisches, jugendliches Hautbild ohne Injektionen. Wählen Sie die passende Behandlung für Ihre individuellen Bedürfnisse.'
-              : language === 'ru' ? 'Современные аппаратные процедуры для естественно свежего, молодого вида кожи без инъекций. Выберите подходящую процедуру для ваших индивидуальных потребностей.'
-              : 'Сучасні апаратні процедури для природно свіжого, молодого вигляду шкіри без ін’єкцій. Оберіть відповідну процедуру для ваших індивідуальних потреб.'}
+              ? 'Moderne Geräte-Behandlungen für ein natürlich frisch und gepflegt wirkendes Hautbild ohne Injektionen. Wählen Sie die passende Behandlung für Ihre individuellen Bedürfnisse.'
+              : language === 'ru' ? 'Современные аппаратные процедуры для естественно свежего и ухоженного вида кожи без инъекций. Выберите подходящую процедуру для ваших индивидуальных потребностей.'
+              : 'Сучасні апаратні процедури для природно свіжого та доглянутого вигляду шкіри без ін’єкцій. Оберіть відповідну процедуру для ваших індивідуальних потреб.'}
           </p>
         </div>
 
@@ -103,15 +103,15 @@ const ApparativeAntiAging = () => {
           </h2>
           <p className="text-brand-coffee/80 leading-relaxed mb-4">
             {language === 'de'
-              ? 'Apparative Anti-Aging-Behandlungen nutzen moderne Technologien, um die Haut auf natürliche Weise frischer, straffer und jugendlicher wirken zu lassen – ganz ohne Nadeln oder Skalpell.'
-              : language === 'ru' ? 'Аппаратные anti-age процедуры используют современные технологии, чтобы кожа естественным образом выглядела свежее, подтянутее и моложе — без игл и скальпеля.'
-              : 'Апаратні anti-age процедури використовують сучасні технології, щоб шкіра природним чином виглядала свіжішою, підтягнутішою та молодшою — без голок та скальпеля.'}
+              ? 'Apparative Anti-Aging-Behandlungen nutzen moderne Technologien, die die Haut natürlich frischer, straffer und gepflegter wirken lassen können – ganz ohne Nadeln oder Skalpell.'
+              : language === 'ru' ? 'Аппаратные anti-age процедуры используют современные технологии, благодаря которым кожа может естественно выглядеть свежее, подтянутее и ухоженнее — без игл и скальпеля.'
+              : 'Апаратні anti-age процедури використовують сучасні технології, завдяки яким шкіра може природно виглядати свіжішою, підтягнутішою та доглянутішою — без голок та скальпеля.'}
           </p>
           <p className="text-brand-coffee/80 leading-relaxed">
             {language === 'de'
-              ? 'Jede Technologie hat ihre spezifischen Vorteile. Wählen Sie die Behandlung, die am besten zu Ihren Bedürfnissen passt, oder kombinieren Sie mehrere Methoden für optimale Ergebnisse.'
-              : language === 'ru' ? 'Каждая технология имеет свои преимущества. Выберите процедуру, которая лучше всего подходит вашим потребностям, или комбинируйте несколько методов для оптимальных результатов.'
-              : 'Кожна технологія має свої переваги. Оберіть процедуру, яка найкраще підходить вашим потребам, або поєднуйте кілька методів для оптимальних результатів.'}
+              ? 'Jede Technologie hat ihre spezifischen Vorteile. Wählen Sie die Behandlung, die am besten zu Ihren Bedürfnissen passt, oder kombinieren Sie mehrere Methoden – wir beraten Sie gerne.'
+              : language === 'ru' ? 'Каждая технология имеет свои преимущества. Выберите процедуру, которая лучше всего подходит вашим потребностям, или комбинируйте несколько методов — мы с радостью вас проконсультируем.'
+              : 'Кожна технологія має свої переваги. Оберіть процедуру, яка найкраще підходить вашим потребам, або поєднуйте кілька методів — ми з радістю вас проконсультуємо.'}
           </p>
         </section>
 
@@ -122,9 +122,9 @@ const ApparativeAntiAging = () => {
           </h2>
           <p className="text-white/90 mb-6">
             {language === 'de'
-              ? 'Buchen Sie eine kostenlose Beratung und wir finden gemeinsam die optimale Behandlung für Ihre Haut.'
-              : language === 'ru' ? 'Запишитесь на бесплатную консультацию, и мы вместе подберём оптимальную процедуру для вашей кожи.'
-              : 'Запишіться на безкоштовну консультацію, і ми разом підберемо оптимальну процедуру для вашої шкіри.'}
+              ? 'Buchen Sie eine kostenlose Beratung und wir finden gemeinsam die passende Behandlung für Ihre Haut.'
+              : language === 'ru' ? 'Запишитесь на бесплатную консультацию, и мы вместе подберём подходящую процедуру для вашей кожи.'
+              : 'Запишіться на безкоштовну консультацію, і ми разом підберемо відповідну процедуру для вашої шкіри.'}
           </p>
           <Button
             size="lg"

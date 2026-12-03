@@ -62,9 +62,9 @@ const Koerperbehandlungen = () => {
           </p>
           <p className="text-lg text-brand-coffee/80 max-w-2xl mx-auto leading-relaxed">
             {language === 'de'
-              ? 'Moderne Körperbehandlungen für ein strafferes Hautbild, eine glattere Hautoberfläche bei Cellulite und die Unterstützung der Figurformung. Nicht-invasive Methoden für eine schönere Silhouette.'
-              : language === 'ru' ? 'Современные процедуры для тела: подтяжка кожи, более гладкий рельеф при целлюлите и поддержка моделирования фигуры. Неинвазивные методы для красивого силуэта.'
-              : 'Сучасні процедури для тіла: підтяжка шкіри, більш гладкий рельєф при целюліті та підтримка моделювання фігури. Неінвазивні методи для красивого силуету.'}
+              ? 'Moderne Körperbehandlungen für ein strafferes Hautbild, ein milderes Erscheinungsbild von Cellulite (Orangenhaut) und die Unterstützung der Figurformung. Nicht-invasive kosmetische Methoden für eine schönere Silhouette.'
+              : language === 'ru' ? 'Современные процедуры для тела: более подтянутый вид кожи, менее заметная «апельсиновая корка» и поддержка моделирования фигуры. Неинвазивные косметические методы для красивого силуэта.'
+              : 'Сучасні процедури для тіла: більш підтягнутий вигляд шкіри, менш помітна «апельсинова шкірка» та підтримка моделювання фігури. Неінвазивні косметичні методи для гарного силуету.'}
           </p>
         </div>
 
@@ -84,15 +84,15 @@ const Koerperbehandlungen = () => {
           </h2>
           <p className="text-brand-coffee/80 leading-relaxed mb-4">
             {language === 'de'
-              ? 'Unsere Körperbehandlungen nutzen modernste Technologien wie RF-Vakuum und Kavitation, um gezielt Problemzonen am Körper zu behandeln – ganz ohne Operation oder lange Ausfallzeiten.'
-              : language === 'ru' ? 'Наши процедуры используют современные технологии RF-вакуум и кавитация для целенаправленной работы с проблемными зонами тела — без операций и длительного восстановления.'
-              : 'Наші процедури використовують сучасні технології RF-вакуум та кавітацію для цілеспрямованої роботи з проблемними зонами тіла — без операцій та тривалого відновлення.'}
+              ? 'Unsere kosmetischen Körperbehandlungen nutzen moderne Technologien wie RF-Vakuum und Kavitation, um Problemzonen am Körper gezielt zu pflegen und zu formen – ohne Operation und in der Regel ohne Ausfallzeiten.'
+              : language === 'ru' ? 'Наши косметические процедуры используют современные технологии RF-вакуум и кавитацию для целенаправленного ухода за проблемными зонами тела и их моделирования — без операций и, как правило, без периода восстановления.'
+              : 'Наші косметичні процедури використовують сучасні технології RF-вакуум та кавітацію для цілеспрямованого догляду за проблемними зонами тіла та їх моделювання — без операцій і, як правило, без періоду відновлення.'}
           </p>
           <p className="text-brand-coffee/80 leading-relaxed">
             {language === 'de'
-              ? 'Ob glatteres Hautbild bei Cellulite, Hautstraffung oder Figurformung – unsere Behandlungen können Sie auf dem Weg zu einer schöneren, strafferen Silhouette an Bauch, Gesäß, Oberschenkeln und anderen Bereichen unterstützen.'
-              : language === 'ru' ? 'Более гладкая кожа при целлюлите, подтяжка или моделирование фигуры — наши процедуры могут помочь вам на пути к красивому, подтянутому силуэту на животе, ягодицах, бёдрах и других зонах.'
-              : 'Більш гладка шкіра при целюліті, підтяжка або моделювання фігури — наші процедури можуть допомогти вам на шляху до красивого, підтягнутого силуету на животі, сідницях, стегнах та інших зонах.'}
+              ? 'Ob ein glatter wirkendes Hautbild bei Orangenhaut, ein strafferes Hautgefühl oder Figurformung – unsere Behandlungen können Sie auf dem Weg zu einer schöneren, strafferen Silhouette an Bauch, Gesäß, Oberschenkeln und anderen Bereichen unterstützen.'
+              : language === 'ru' ? 'Более гладкий вид кожи при «апельсиновой корке», ощущение подтянутости или моделирование фигуры — наши процедуры могут помочь вам на пути к красивому, подтянутому силуэту на животе, ягодицах, бёдрах и других зонах.'
+              : 'Більш гладкий вигляд шкіри при «апельсиновій шкірці», відчуття підтягнутості або моделювання фігури — наші процедури можуть допомогти вам на шляху до красивого, підтягнутого силуету на животі, сідницях, стегнах та інших зонах.'}
           </p>
         </section>
 

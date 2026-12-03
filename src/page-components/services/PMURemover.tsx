@@ -58,40 +58,40 @@ const PMURemover = () => {
         : "Освітлення та видалення перманентного макіяжу – Професійно та щадно"}
       aboutTitle={language === 'de' ? "Was ist PMU Remover?" : language === 'ru' ? "Что такое PMU Remover?" : "Що таке PMU Remover?"}
       aboutDescription={language === 'de' ? [
-        'PMU Remover ist eine professionelle Methode zur Entfernung von unerwünschtem oder veraltetem Permanent Make-up. Anders als Laserbehandlungen arbeitet der Remover mit speziellen Lösungen, die die Pigmente schonend und schrittweise aus der Haut lösen können.',
+        'PMU Remover ist eine professionelle Methode zur Aufhellung und Entfernung von unerwünschtem oder veraltetem Permanent Make-up. Anders als Laserbehandlungen arbeitet der Remover mit speziellen Lösungen, die die Pigmente schonend und schrittweise aus der Haut lösen können.',
         'Diese Methode eignet sich besonders bei Fremdarbeiten, verblassten Farben oder wenn Sie einfach einen Neuanfang wünschen. Der Remover kann für Augenbrauen, Lippen und Eyeliner sowie für Tattoos eingesetzt werden – ohne Laser.',
-        'Die Behandlung erfolgt in 2 Schritten: erst im Salon, dann mit Heimpflege. Die Anzahl der Sitzungen ist individuell – je nach Pigmentierung in der Regel 1-3.'
+        'Die Behandlung erfolgt in 2 Schritten: erst im Salon, dann mit Heimpflege. Die Anzahl der Sitzungen ist individuell – je nach Pigmentierung in der Regel 1-3. Ziel ist eine deutliche Aufhellung; in vielen Fällen ist eine weitgehende Entfernung möglich, ein vollständiges Ergebnis kann jedoch nicht zugesichert werden.'
       ] : language === 'ru' ? [
-        'PMU Remover — это профессиональный метод удаления нежелательного или устаревшего перманентного макияжа. В отличие от лазерных процедур, ремувер работает со специальными растворами, которые могут мягко и постепенно выводить пигменты из кожи.',
+        'PMU Remover — это профессиональный метод осветления и удаления нежелательного или устаревшего перманентного макияжа. В отличие от лазерных процедур, ремувер работает со специальными растворами, которые могут мягко и постепенно выводить пигменты из кожи.',
         'Этот метод особенно подходит при неудачных работах, выцветших цветах или когда вы просто хотите начать заново. Ремувер можно использовать для бровей, губ и стрелок, а также для тату – без лазера.',
-        'Процедура проходит в 2 этапа: сначала в салоне, затем домашний уход. Количество сеансов индивидуально — в зависимости от пигментации обычно 1-3.'
+        'Процедура проходит в 2 этапа: сначала в салоне, затем домашний уход. Количество сеансов индивидуально — в зависимости от пигментации обычно 1-3. Цель — заметное осветление; во многих случаях возможно практически полное удаление, однако полный результат не может быть обещан.'
       ] : [
-        'PMU Remover — це професійний метод видалення небажаного або застарілого перманентного макіяжу. На відміну від лазерних процедур, ремувер працює зі спеціальними розчинами, які можуть м\'яко та поступово виводити пігменти зі шкіри.',
+        'PMU Remover — це професійний метод освітлення та видалення небажаного або застарілого перманентного макіяжу. На відміну від лазерних процедур, ремувер працює зі спеціальними розчинами, які можуть м\'яко та поступово виводити пігменти зі шкіри.',
         'Цей метод особливо підходить при невдалих роботах, вицвілих кольорах або коли ви просто хочете почати заново. Ремувер можна використовувати для брів, губ та стрілок, а також для тату – без лазера.',
-        'Процедура проходить у 2 етапи: спочатку в салоні, потім домашній догляд. Кількість сеансів індивідуальна — залежно від пігментації зазвичай 1-3.'
+        'Процедура проходить у 2 етапи: спочатку в салоні, потім домашній догляд. Кількість сеансів індивідуальна — залежно від пігментації зазвичай 1-3. Мета — помітне освітлення; у багатьох випадках можливе майже повне видалення, проте повний результат не може бути обіцяний.'
       ]}
       benefits={language === 'de' ? [
-        'In vielen Fällen schonender als Laserbehandlung',
+        'Alternative zur Laserbehandlung – ohne Laser',
         'Für verschiedene Farben geeignet (auch für helle Pigmente)',
-        'Geringes Narbenrisiko bei fachgerechter Anwendung',
+        'Fachgerechte Anwendung zur Minimierung von Risiken wie Narbenbildung',
         'Präzise, punktuelle Behandlung möglich',
         'Kombinierbar mit Nachkorrektur',
         'Durchdachtes 2-Stufen-Verfahren',
         'Nach Absprache auch bei empfindlicher Haut möglich',
         'Professionelle Betreuung während des gesamten Prozesses'
       ] : language === 'ru' ? [
-        'Во многих случаях более щадящий, чем лазерная процедура',
+        'Альтернатива лазерной процедуре – без лазера',
         'Подходит для разных цветов (включая светлые пигменты)',
-        'Низкий риск рубцов при профессиональном применении',
+        'Профессиональное применение для минимизации рисков, например образования рубцов',
         'Возможна точечная обработка',
         'Совместим с последующей коррекцией',
         'Продуманная 2-этапная процедура',
         'После консультации возможно и при чувствительной коже',
         'Профессиональное сопровождение на протяжении всего процесса'
       ] : [
-        'У багатьох випадках більш щадний, ніж лазерна процедура',
+        'Альтернатива лазерній процедурі – без лазера',
         'Підходить для різних кольорів (включаючи світлі пігменти)',
-        'Низький ризик рубців при професійному застосуванні',
+        'Професійне застосування для мінімізації ризиків, наприклад утворення рубців',
         'Можлива точкова обробка',
         'Сумісний з подальшою корекцією',
         'Продумана 2-етапна процедура',
@@ -182,11 +182,11 @@ const PMURemover = () => {
       faq={language === 'de' ? [
         {
           q: 'Wie viele Sitzungen brauche ich?',
-          a: 'Das hängt von der Intensität und Tiefe der Pigmentierung ab. Meist sind 1-3 Sitzungen nötig, mit 6-8 Wochen Abstand.'
+          a: 'Das hängt von der Intensität und Tiefe der Pigmentierung ab. Meist sind 1-3 Sitzungen nötig, mit 6-8 Wochen Abstand. Das PMU lässt sich in der Regel deutlich aufhellen, in vielen Fällen bis zur weitgehenden Entfernung – eine vollständige Entfernung kann nicht garantiert werden.'
         },
         {
           q: 'Ist die Entfernung schmerzhaft?',
-          a: 'Die Behandlung ist mit betäubender Creme gut erträglich. Während der Heilungsphase kann leichtes Jucken auftreten.'
+          a: 'Die Behandlung ist mit betäubender Creme in der Regel gut erträglich. Während der Heilungsphase kann leichtes Jucken auftreten.'
         },
         {
           q: 'Kann ich danach neues PMU machen lassen?',
@@ -194,16 +194,16 @@ const PMURemover = () => {
         },
         {
           q: 'Worin unterscheidet sich der Remover vom Laser?',
-          a: 'Der Remover kann bei allen Farben eingesetzt werden (auch Rot, Orange, Weiß), während Laser vor allem bei dunklen Pigmenten wirkt. Zudem gilt er als hautschonender. Das individuelle Ergebnis hängt von Pigment und Haut ab.'
+          a: 'Der Remover kann bei vielen Farben eingesetzt werden (auch Rot, Orange, Weiß), während Laser vor allem bei dunklen Pigmenten wirkt. Er arbeitet ohne Laserlicht mit einer speziellen Lösung. Das individuelle Ergebnis hängt von Pigment und Haut ab.'
         }
       ] : language === 'ru' ? [
         {
           q: 'Сколько сеансов мне нужно?',
-          a: 'Это зависит от интенсивности и глубины пигментации. Обычно требуется 1-3 сеанса с интервалом 6-8 недель.'
+          a: 'Это зависит от интенсивности и глубины пигментации. Обычно требуется 1-3 сеанса с интервалом 6-8 недель. Как правило, перманент можно заметно осветлить, во многих случаях — вплоть до практически полного удаления; полное удаление обещать нельзя.'
         },
         {
           q: 'Болезненно ли удаление?',
-          a: 'Процедура хорошо переносится с анестезирующим кремом. В период заживления может появиться лёгкий зуд.'
+          a: 'С анестезирующим кремом процедура, как правило, хорошо переносится. В период заживления может появиться лёгкий зуд.'
         },
         {
           q: 'Можно ли потом сделать новый перманент?',
@@ -211,16 +211,16 @@ const PMURemover = () => {
         },
         {
           q: 'Чем ремувер отличается от лазера?',
-          a: 'Ремувер можно применять при любых цветах (включая красный, оранжевый, белый), тогда как лазер действует в основном на тёмные пигменты. Кроме того, он считается более щадящим для кожи. Индивидуальный результат зависит от пигмента и кожи.'
+          a: 'Ремувер можно применять при многих цветах (включая красный, оранжевый, белый), тогда как лазер действует в основном на тёмные пигменты. Он работает без лазерного излучения, со специальным раствором. Индивидуальный результат зависит от пигмента и кожи.'
         }
       ] : [
         {
           q: 'Скільки сеансів мені потрібно?',
-          a: 'Це залежить від інтенсивності та глибини пігментації. Зазвичай потрібно 1-3 сеанси з інтервалом 6-8 тижнів.'
+          a: 'Це залежить від інтенсивності та глибини пігментації. Зазвичай потрібно 1-3 сеанси з інтервалом 6-8 тижнів. Як правило, перманент можна помітно освітлити, у багатьох випадках — аж до майже повного видалення; повне видалення обіцяти не можна.'
         },
         {
           q: 'Чи болісне видалення?',
-          a: 'Процедура добре переноситься зі знеболюючим кремом. У період загоєння може з\'явитися легкий свербіж.'
+          a: 'Зі знеболюючим кремом процедура, як правило, добре переноситься. У період загоєння може з\'явитися легкий свербіж.'
         },
         {
           q: 'Чи можна потім зробити новий перманент?',
@@ -228,7 +228,7 @@ const PMURemover = () => {
         },
         {
           q: 'Чим ремувер відрізняється від лазера?',
-          a: 'Ремувер можна застосовувати за будь-яких кольорів (включаючи червоний, оранжевий, білий), тоді як лазер діє переважно на темні пігменти. Крім того, він вважається більш щадним для шкіри. Індивідуальний результат залежить від пігменту та шкіри.'
+          a: 'Ремувер можна застосовувати за багатьох кольорів (включаючи червоний, оранжевий, білий), тоді як лазер діє переважно на темні пігменти. Він працює без лазерного випромінювання, зі спеціальним розчином. Індивідуальний результат залежить від пігменту та шкіри.'
         }
       ]}
       ctaTitle={language === 'de' ? "Bereit für einen Neuanfang?" : language === 'ru' ? "Готовы к новому началу?" : "Готові до нового початку?"}

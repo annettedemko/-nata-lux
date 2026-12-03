@@ -42,14 +42,14 @@ const RFVakuum = () => {
           />
           <ServiceCard
             title="RF-Lifting"
-            description={language === 'de' ? 'Radiofrequenz für Gesichtsstraffung' : language === 'ru' ? 'Радиочастоты для подтяжки лица' : 'Радіочастоти для підтяжки обличчя'}
+            description={language === 'de' ? 'Radiofrequenz für ein straffer wirkendes Gesicht' : language === 'ru' ? 'Радиочастоты для более подтянутого вида лица' : 'Радіочастоти для більш підтягнутого вигляду обличчя'}
             icon={Zap}
             href="/services/apparative-anti-aging/rf-lifting"
             image="/rf-lifting-behandlung-muenchen.jpeg"
           />
           <ServiceCard
             title={language === 'de' ? 'Biostrom' : language === 'ru' ? 'Биотоки' : 'Біотоки'}
-            description={language === 'de' ? 'Mikrostrom für Lifting-Effekt' : language === 'ru' ? 'Микротоки для лифтинг-эффекта' : 'Мікрострум для ліфтинг-ефекту'}
+            description={language === 'de' ? 'Mikrostrom für ein frischer wirkendes Hautbild' : language === 'ru' ? 'Микротоки для более свежего вида кожи' : 'Мікрострум для свіжішого вигляду шкіри'}
             icon={Activity}
             href="/services/apparative-anti-aging/biostrom"
             image="/apparative-anti-aging-geraet-muenchen.webp"
@@ -70,48 +70,48 @@ const RFVakuum = () => {
           : "Радіочастоти з вакуумом для більш підтягнутої та гладкої шкіри"}
       aboutTitle={language === 'de' ? "Was ist RF-Vakuum?" : language === 'ru' ? "Что такое RF-вакуум?" : "Що таке RF-вакуум?"}
       aboutDescription={language === 'de' ? [
-        'RF-Vakuum kombiniert zwei bewährte Technologien: Radiofrequenz-Wellen für ein strafferes Hautgefühl und Vakuum-Massage, die das Erscheinungsbild von Cellulite mildern und den Lymphfluss anregen kann.',
-        'Die Radiofrequenz erwärmt die tiefen Hautschichten und kann die Kollagenbildung anregen, während die Vakuum-Massage die Durchblutung fördert, das Gewebe mobilisiert und das Hautbild bei Cellulite sichtbar glätten kann.',
-        'Geeignet für Problemzonen wie Bauch, Gesäß, Oberschenkel und Arme. Die Kombination beider Technologien kann bereits nach wenigen Sitzungen sichtbare Ergebnisse ermöglichen.'
+        'RF-Vakuum kombiniert zwei moderne Technologien: Radiofrequenz-Wellen für ein strafferes Hautgefühl und eine Vakuum-Massage, die das Erscheinungsbild von Cellulite (Orangenhaut) mildern kann.',
+        'Die Radiofrequenz sorgt für ein angenehmes Wärmegefühl und kann die Haut straffer wirken lassen, während die Vakuum-Massage die Haut intensiv massiert, belebt und das Hautbild bei Orangenhaut sichtbar glätten kann.',
+        'Geeignet für Problemzonen wie Bauch, Gesäß, Oberschenkel und Arme. Erste sichtbare Veränderungen sind oft nach einigen Sitzungen möglich; das Ergebnis ist individuell unterschiedlich.'
       ] : language === 'ru' ? [
-        'RF-вакуум сочетает две проверенные технологии: радиочастотные волны для более подтянутой кожи и вакуумный массаж, который может сделать проявления целлюлита менее заметными и стимулировать лимфоток.',
-        'Радиочастоты прогревают глубокие слои кожи и могут стимулировать выработку коллагена, а вакуумный массаж улучшает кровообращение, мобилизует ткани и может заметно выровнять рельеф кожи при целлюлите.',
-        'Подходит для проблемных зон: живот, ягодицы, бёдра и руки. Сочетание обеих технологий может дать видимый результат уже после нескольких сеансов.'
+        'RF-вакуум сочетает две современные технологии: радиочастотные волны для ощущения более подтянутой кожи и вакуумный массаж, который может сделать «апельсиновую корку» менее заметной.',
+        'Радиочастоты дают приятное ощущение тепла и могут сделать кожу визуально более подтянутой, а вакуумный массаж интенсивно массирует и освежает кожу и может заметно выровнять её рельеф при «апельсиновой корке».',
+        'Подходит для проблемных зон: живот, ягодицы, бёдра и руки. Первые видимые изменения часто возможны после нескольких сеансов; результат индивидуален.'
       ] : [
-        'RF-вакуум поєднує дві перевірені технології: радіочастотні хвилі для більш підтягнутої шкіри та вакуумний масаж, який може зробити прояви целюліту менш помітними та стимулювати лімфотік.',
-        'Радіочастоти прогрівають глибокі шари шкіри та можуть стимулювати вироблення колагену, а вакуумний масаж покращує кровообіг, мобілізує тканини та може помітно вирівняти рельєф шкіри при целюліті.',
-        'Підходить для проблемних зон: живіт, сідниці, стегна та руки. Поєднання обох технологій може дати видимий результат уже після кількох сеансів.'
+        'RF-вакуум поєднує дві сучасні технології: радіочастотні хвилі для відчуття більш підтягнутої шкіри та вакуумний масаж, який може зробити «апельсинову шкірку» менш помітною.',
+        'Радіочастоти дають приємне відчуття тепла і можуть зробити шкіру візуально більш підтягнутою, а вакуумний масаж інтенсивно масажує та освіжає шкіру і може помітно вирівняти її рельєф при «апельсиновій шкірці».',
+        'Підходить для проблемних зон: живіт, сідниці, стегна та руки. Перші видимі зміни часто можливі після кількох сеансів; результат індивідуальний.'
       ]}
       benefits={language === 'de' ? [
         'Kann das Erscheinungsbild von Cellulite sichtbar mildern',
-        'Hautstraffung und Konturierung',
-        'Anregung des Lymphflusses',
-        'Verbesserung der Durchblutung',
-        'Mobilisierung des Gewebes',
-        'Glattere, festere Haut',
+        'Für ein strafferes Hautbild und definiertere Konturen',
+        'Angenehm leichtes Körpergefühl',
+        'Belebt und erfrischt die Haut',
+        'Wohltuende, intensive Massagewirkung',
+        'Für ein glatteres, fester wirkendes Hautbild',
         'Kann die Konturen sichtbar modellieren',
-        'Keine Ausfallzeit',
-        'In der Regel schmerzfreie Behandlung'
+        'In der Regel keine Ausfallzeit',
+        'In der Regel gut verträgliche Behandlung'
       ] : language === 'ru' ? [
         'Может заметно сгладить проявления целлюлита',
-        'Подтяжка и контурирование кожи',
-        'Стимуляция лимфотока',
-        'Улучшение кровообращения',
-        'Мобилизация тканей',
-        'Более гладкая, упругая кожа',
+        'Более подтянутый вид кожи и чёткие контуры',
+        'Приятное ощущение лёгкости в теле',
+        'Освежает и тонизирует кожу',
+        'Приятный интенсивный массажный эффект',
+        'Более гладкий и упругий вид кожи',
         'Может заметно смоделировать контуры',
-        'Без периода восстановления',
-        'Как правило, безболезненная процедура'
+        'Как правило, без периода восстановления',
+        'Как правило, хорошо переносится'
       ] : [
         'Може помітно згладити прояви целюліту',
-        'Підтяжка та контурування шкіри',
-        'Стимуляція лімфотоку',
-        'Покращення кровообігу',
-        'Мобілізація тканин',
-        'Більш гладка, пружна шкіра',
+        'Більш підтягнутий вигляд шкіри та чіткі контури',
+        'Приємне відчуття легкості в тілі',
+        'Освіжає та тонізує шкіру',
+        'Приємний інтенсивний масажний ефект',
+        'Більш гладкий і пружний вигляд шкіри',
         'Може помітно змоделювати контури',
-        'Без періоду відновлення',
-        'Як правило, безболісна процедура'
+        'Як правило, без періоду відновлення',
+        'Як правило, добре переноситься'
       ]}
       steps={language === 'de' ? [
         {
@@ -128,7 +128,7 @@ const RFVakuum = () => {
         },
         {
           title: 'Nachpflege',
-          description: 'Straffende Körperpflege und Empfehlungen für zu Hause.'
+          description: 'Pflegende Körperpflege und Empfehlungen für zu Hause.'
         }
       ] : language === 'ru' ? [
         {
@@ -145,7 +145,7 @@ const RFVakuum = () => {
         },
         {
           title: 'Уход после процедуры',
-          description: 'Подтягивающий уход и рекомендации для дома.'
+          description: 'Ухаживающее средство для тела и рекомендации для дома.'
         }
       ] : [
         {
@@ -162,7 +162,7 @@ const RFVakuum = () => {
         },
         {
           title: 'Догляд після процедури',
-          description: 'Підтягуючий догляд та рекомендації для дому.'
+          description: 'Доглядовий засіб для тіла та рекомендації для дому.'
         }
       ]}
       procedureSchema={<SchemaSection />}
@@ -175,7 +175,7 @@ const RFVakuum = () => {
         'Aktive Hautinfektionen',
         'Krebs oder Chemotherapie',
         'Frische Operationen (mind. 6 Monate Abstand)',
-        'Menstruation (keine Bauchbehandlung)'
+        'Menstruation (keine Behandlung am Bauch)'
       ] : language === 'ru' ? [
         'Беременность и период кормления',
         'Кардиостимулятор или металлические имплантаты',
@@ -183,7 +183,7 @@ const RFVakuum = () => {
         'Активные кожные инфекции',
         'Онкология или химиотерапия',
         'Недавние операции (минимум 6 месяцев перерыва)',
-        'Менструация (нет обработки живота)'
+        'Менструация (без обработки живота)'
       ] : [
         'Вагітність та період годування',
         'Кардіостимулятор або металеві імплантати',
@@ -191,7 +191,7 @@ const RFVakuum = () => {
         'Активні шкірні інфекції',
         'Онкологія або хіміотерапія',
         'Нещодавні операції (мінімум 6 місяців перерви)',
-        'Менструація (немає обробки живота)'
+        'Менструація (без обробки живота)'
       ]}
       faq={language === 'de' ? [
         {
@@ -200,19 +200,19 @@ const RFVakuum = () => {
         },
         {
           q: 'Ist die Behandlung schmerzhaft?',
-          a: 'Nein, die Behandlung ist angenehm. Sie spüren Wärme und eine Massage-Wirkung, ähnlich wie eine intensive Massage.'
+          a: 'Die Behandlung wird in der Regel als angenehm empfunden. Sie spüren Wärme und eine Massage-Wirkung, ähnlich wie bei einer intensiven Massage. Die Intensität wird individuell angepasst.'
         },
         {
           q: 'Wann sehe ich Ergebnisse?',
-          a: 'Erste Verbesserungen sind oft nach 3-4 Sitzungen sichtbar. Die volle Wirkung zeigt sich in der Regel nach 10-12 Sitzungen.'
+          a: 'Erste Veränderungen sind oft nach 3-4 Sitzungen sichtbar. Das Ergebnis entwickelt sich über die gesamte Kur (ca. 10-12 Sitzungen) und ist individuell unterschiedlich.'
         },
         {
           q: 'Kann ich damit abnehmen?',
-          a: 'RF-Vakuum ist keine Methode zur Gewichtsreduktion und ersetzt keine gesunde Ernährung und Bewegung. Es kann jedoch helfen, Problemzonen sichtbar zu konturieren und das Hautbild zu straffen.'
+          a: 'RF-Vakuum ist keine Methode zur Gewichtsreduktion und ersetzt keine gesunde Ernährung und Bewegung. Es kann jedoch helfen, Problemzonen sichtbar zu konturieren und das Hautbild straffer wirken zu lassen.'
         },
         {
           q: 'Gibt es Ausfallzeiten?',
-          a: 'Nein, Sie können sofort wieder Ihren normalen Aktivitäten nachgehen. Die Haut kann leicht gerötet sein, was nach 1-2 Stunden verschwindet.'
+          a: 'In der Regel nicht, Sie können meist direkt wieder Ihren normalen Aktivitäten nachgehen. Die Haut kann leicht gerötet sein, was in der Regel nach 1-2 Stunden abklingt.'
         }
       ] : language === 'ru' ? [
         {
@@ -221,19 +221,19 @@ const RFVakuum = () => {
         },
         {
           q: 'Болезненна ли процедура?',
-          a: 'Нет, процедура приятная. Вы ощущаете тепло и массажный эффект, похоже на интенсивный массаж.'
+          a: 'Как правило, процедура воспринимается как приятная. Вы ощущаете тепло и массажный эффект, похожий на интенсивный массаж. Интенсивность подбирается индивидуально.'
         },
         {
           q: 'Когда я увижу результаты?',
-          a: 'Первые улучшения часто заметны после 3-4 сеансов. Полный эффект, как правило, проявляется после 10-12 сеансов.'
+          a: 'Первые изменения часто заметны после 3-4 сеансов. Результат развивается в течение всего курса (около 10-12 сеансов) и индивидуален.'
         },
         {
           q: 'Могу ли я похудеть с этим?',
-          a: 'RF-вакуум не является методом снижения веса и не заменяет здоровое питание и движение. Однако он может помочь заметно смоделировать контуры проблемных зон и подтянуть кожу.'
+          a: 'RF-вакуум не является методом снижения веса и не заменяет здоровое питание и движение. Однако он может помочь заметно смоделировать контуры проблемных зон и сделать кожу визуально более подтянутой.'
         },
         {
           q: 'Есть ли период восстановления?',
-          a: 'Нет, вы можете сразу вернуться к обычной деятельности. Кожа может быть слегка покрасневшей, что проходит через 1-2 часа.'
+          a: 'Как правило, нет: обычно вы можете сразу вернуться к привычным делам. Кожа может быть слегка покрасневшей, обычно это проходит через 1-2 часа.'
         }
       ] : [
         {
@@ -242,27 +242,27 @@ const RFVakuum = () => {
         },
         {
           q: 'Чи болісна процедура?',
-          a: 'Ні, процедура приємна. Ви відчуваєте тепло та масажний ефект, схоже на інтенсивний масаж.'
+          a: 'Як правило, процедура сприймається як приємна. Ви відчуваєте тепло та масажний ефект, схожий на інтенсивний масаж. Інтенсивність підбирається індивідуально.'
         },
         {
           q: 'Коли я побачу результати?',
-          a: 'Перші покращення часто помітні після 3-4 сеансів. Повний ефект, як правило, проявляється після 10-12 сеансів.'
+          a: 'Перші зміни часто помітні після 3-4 сеансів. Результат розвивається протягом усього курсу (близько 10-12 сеансів) і є індивідуальним.'
         },
         {
           q: 'Чи можу я схуднути з цим?',
-          a: 'RF-вакуум не є методом зниження ваги і не замінює здорове харчування та рух. Однак він може допомогти помітно змоделювати контури проблемних зон і підтягнути шкіру.'
+          a: 'RF-вакуум не є методом зниження ваги і не замінює здорове харчування та рух. Однак він може допомогти помітно змоделювати контури проблемних зон і зробити шкіру візуально більш підтягнутою.'
         },
         {
           q: 'Чи є період відновлення?',
-          a: 'Ні, ви можете одразу повернутися до звичайної діяльності. Шкіра може бути злегка почервонілою, що проходить через 1-2 години.'
+          a: 'Як правило, ні: зазвичай ви можете одразу повернутися до звичних справ. Шкіра може бути злегка почервонілою, зазвичай це минає через 1-2 години.'
         }
       ]}
-      ctaTitle={language === 'de' ? "Bereit für straffere, glattere Haut?" : language === 'ru' ? "Готовы к более упругой, гладкой коже?" : "Готові до більш пружної, гладкої шкіри?"}
+      ctaTitle={language === 'de' ? "Bereit für ein glatter wirkendes Hautbild?" : language === 'ru' ? "Готовы к более гладкому виду кожи?" : "Готові до більш гладкого вигляду шкіри?"}
       ctaDescription={language === 'de'
-        ? "Buchen Sie jetzt Ihre RF-Vakuum Behandlung für ein sichtbar glatteres Hautbild!"
+        ? "Buchen Sie jetzt Ihre RF-Vakuum Behandlung für ein glatter und straffer wirkendes Hautbild!"
         : language === 'ru'
-          ? "Запишитесь на процедуру RF-вакуум для заметно более гладкой кожи!"
-          : "Запишіться на процедуру RF-вакуум для помітно більш гладкої шкіри!"}
+          ? "Запишитесь на процедуру RF-вакуум для более гладкого и подтянутого вида кожи!"
+          : "Запишіться на процедуру RF-вакуум для більш гладкого та підтягнутого вигляду шкіри!"}
     />
   );
 };

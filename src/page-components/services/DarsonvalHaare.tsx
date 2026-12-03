@@ -24,63 +24,63 @@ const DarsonvalHaare = () => {
       icon={Zap}
       title={language === 'de' ? "Darsonval für Haare" : language === 'ru' ? "Дарсонваль для волос" : "Дарсонваль для волосся"}
       subtitle={language === 'de'
-        ? "Pflege für Kopfhaut und Haarwurzeln mit Hochfrequenzstrom"
+        ? "Kosmetische Pflege der Kopfhaut mit Hochfrequenzstrom"
         : language === 'ru'
-          ? "Уход за кожей головы и корнями волос с помощью высокочастотного тока"
-          : "Догляд за шкірою голови та корінням волосся за допомогою високочастотного струму"}
+          ? "Косметический уход за кожей головы с помощью высокочастотного тока"
+          : "Косметичний догляд за шкірою голови за допомогою високочастотного струму"}
       aboutTitle={language === 'de' ? "Was ist Darsonval für Haare?" : language === 'ru' ? "Что такое дарсонваль для волос?" : "Що таке дарсонваль для волосся?"}
       aboutDescription={language === 'de' ? [
-        'Darsonval ist eine bewährte kosmetische Behandlung mit Hochfrequenzstrom, die die Kopfhaut belebt und das Haarwachstum unterstützen kann.',
-        'Die sanften elektrischen Impulse fördern die Mikrozirkulation der Kopfhaut und unterstützen so die Versorgung der Haarwurzeln. Das Haar kann dadurch kräftiger und vitaler wirken.',
+        'Darsonval ist eine bewährte kosmetische Anwendung mit Hochfrequenzstrom zur Pflege der Kopfhaut. Die Behandlung wird als belebend und erfrischend empfunden.',
+        'Die sanften Impulse werden mit einer Kammelektrode über die Kopfhaut geführt und als leichtes Kribbeln wahrgenommen. Die Kopfhaut fühlt sich danach gepflegt und frisch an, das Haar kann kräftiger und vitaler wirken.',
         'Die Behandlung ist angenehm, gut verträglich und besonders empfehlenswert in Kombination mit pflegenden Seren oder als Kur über mehrere Wochen.'
       ] : language === 'ru' ? [
-        'Дарсонваль — это проверенная косметическая процедура с высокочастотным током, которая тонизирует кожу головы и может поддержать рост волос.',
-        'Мягкие электрические импульсы улучшают микроциркуляцию кожи головы и тем самым поддерживают питание корней волос. Волосы могут выглядеть более крепкими и живыми.',
+        'Дарсонваль — это проверенная косметическая процедура с высокочастотным током для ухода за кожей головы. Процедура ощущается как освежающая и тонизирующая.',
+        'Мягкие импульсы подаются с помощью электрода-гребешка, который проводят по коже головы, — ощущается лёгкое покалывание. После процедуры кожа головы ощущается ухоженной и свежей, а волосы могут выглядеть более крепкими и живыми.',
         'Процедура комфортна, хорошо переносится и особенно рекомендуется в сочетании с питательными сыворотками или курсом в течение нескольких недель.'
       ] : [
-        'Дарсонваль — це перевірена косметична процедура з високочастотним струмом, яка тонізує шкіру голови та може підтримати ріст волосся.',
-        'М’які електричні імпульси покращують мікроциркуляцію шкіри голови і тим самим підтримують живлення коренів волосся. Волосся може виглядати міцнішим та живішим.',
+        'Дарсонваль — це перевірена косметична процедура з високочастотним струмом для догляду за шкірою голови. Процедура відчувається як освіжаюча та тонізуюча.',
+        'М’які імпульси подаються за допомогою електрода-гребінця, який проводять по шкірі голови, — відчувається легке поколювання. Після процедури шкіра голови відчувається доглянутою та свіжою, а волосся може виглядати міцнішим та живішим.',
         'Процедура комфортна, добре переноситься та особливо рекомендується у поєднанні з живильними сироватками або курсом протягом кількох тижнів.'
       ]}
       benefits={language === 'de' ? [
-        'Kann das Haarwachstum unterstützen',
-        'Pflege für die Haarwurzeln',
-        'Fördert die Mikrozirkulation der Kopfhaut',
+        'Belebende Pflege für die Kopfhaut',
+        'Angenehm erfrischendes Kopfhautgefühl',
+        'Ideal in Kombination mit pflegenden Kopfhautseren',
         'Für eine gepflegte, vital wirkende Kopfhaut',
         'Kräftiger und gepflegter wirkendes Haar',
-        'Kann Schuppenbildung mildern',
-        'Für eine ausgeglichene Kopfhaut bei fettigem Ansatz',
-        'Klärende Wirkung auf die Kopfhaut',
+        'Für ein gepflegtes Kopfhautgefühl bei trockener Kopfhaut',
+        'Pflege bei schnell fettendem Ansatz',
+        'Klärende Pflege für die Kopfhaut',
         'Angenehm und entspannend'
       ] : language === 'ru' ? [
-        'Может поддержать рост волос',
-        'Уход за корнями волос',
-        'Улучшение микроциркуляции кожи головы',
+        'Тонизирующий уход за кожей головы',
+        'Приятное ощущение свежести кожи головы',
+        'Идеально в сочетании с ухаживающими сыворотками для кожи головы',
         'Для ухоженной, здоровой на вид кожи головы',
         'Волосы выглядят более крепкими и ухоженными',
-        'Может уменьшить шелушение',
-        'Помогает сбалансировать жирность кожи головы',
-        'Очищающее действие на кожу головы',
+        'Для ощущения ухоженности при сухой коже головы',
+        'Уход при быстро жирнеющих корнях',
+        'Очищающий уход за кожей головы',
         'Комфортно и расслабляюще'
       ] : [
-        'Може підтримати ріст волосся',
-        'Догляд за корінням волосся',
-        'Покращення мікроциркуляції шкіри голови',
+        'Тонізуючий догляд за шкірою голови',
+        'Приємне відчуття свіжості шкіри голови',
+        'Ідеально у поєднанні з доглядовими сироватками для шкіри голови',
         'Для доглянутої, здорової на вигляд шкіри голови',
         'Волосся виглядає міцнішим та доглянутішим',
-        'Може зменшити лущення',
-        'Допомагає збалансувати жирність шкіри голови',
-        'Очищувальна дія на шкіру голови',
+        'Для відчуття доглянутості при сухій шкірі голови',
+        'Догляд при коренях, що швидко жирніють',
+        'Очищувальний догляд за шкірою голови',
         'Комфортно та розслаблююче'
       ]}
       steps={language === 'de' ? [
         {
           title: 'Analyse',
-          description: 'Begutachtung der Kopfhaut und Besprechung Ihrer Haarprobleme.'
+          description: 'Begutachtung der Kopfhaut und Besprechung Ihrer Wünsche zur Haar- und Kopfhautpflege.'
         },
         {
           title: 'Vorbereitung',
-          description: 'Optional: Auftragen von pflegenden Seren für bessere Wirkstoffaufnahme.'
+          description: 'Optional: Auftragen von pflegenden Seren für die Kopfhaut.'
         },
         {
           title: 'Darsonval-Behandlung',
@@ -93,11 +93,11 @@ const DarsonvalHaare = () => {
       ] : language === 'ru' ? [
         {
           title: 'Анализ',
-          description: 'Осмотр кожи головы и обсуждение ваших проблем с волосами.'
+          description: 'Осмотр кожи головы и обсуждение ваших пожеланий по уходу за волосами и кожей головы.'
         },
         {
           title: 'Подготовка',
-          description: 'По желанию: нанесение питательных сывороток для лучшего впитывания.'
+          description: 'По желанию: нанесение ухаживающих сывороток для кожи головы.'
         },
         {
           title: 'Процедура дарсонваль',
@@ -110,11 +110,11 @@ const DarsonvalHaare = () => {
       ] : [
         {
           title: 'Аналіз',
-          description: 'Огляд шкіри голови та обговорення ваших проблем з волоссям.'
+          description: 'Огляд шкіри голови та обговорення ваших побажань щодо догляду за волоссям і шкірою голови.'
         },
         {
           title: 'Підготовка',
-          description: 'За бажанням: нанесення живильних сироваток для кращого всмоктування.'
+          description: 'За бажанням: нанесення доглядових сироваток для шкіри голови.'
         },
         {
           title: 'Процедура дарсонваль',
@@ -158,15 +158,15 @@ const DarsonvalHaare = () => {
         },
         {
           q: 'Wann sehe ich erste Ergebnisse?',
-          a: 'Viele Kunden bemerken nach 4-6 Wochen regelmäßiger Anwendung, dass das Haar kräftiger und gepflegter wirkt. Ergebnisse sind individuell verschieden – Geduld ist wichtig!'
+          a: 'Viele Kunden bemerken nach 4-6 Wochen regelmäßiger Anwendung, dass das Haar kräftiger und gepflegter wirkt. Ergebnisse sind individuell verschieden.'
         },
         {
           q: 'Spürt man etwas bei der Behandlung?',
-          a: 'Sie spüren ein leichtes Kribbeln oder Prickeln, das angenehm und entspannend ist. Die Behandlung ist gut verträglich.'
+          a: 'Sie spüren ein leichtes Kribbeln oder Prickeln, das meist als angenehm und entspannend empfunden wird. Die Behandlung ist in der Regel gut verträglich.'
         },
         {
-          q: 'Kann Darsonval bei Haarausfall helfen?',
-          a: 'Darsonval ist eine kosmetische Pflegebehandlung und ersetzt keine ärztliche Behandlung. Sie belebt die Kopfhaut und kann das Haarwachstum unterstützen. Bei starkem oder anhaltendem Haarausfall empfehlen wir, die Ursache dermatologisch abklären zu lassen.'
+          q: 'Ist Darsonval eine Behandlung bei Haarausfall?',
+          a: 'Nein. Darsonval ist eine kosmetische Pflege der Kopfhaut und ersetzt keine ärztliche Behandlung. Bei Haarausfall bieten wir die Anwendung nur nach vorheriger Beratung an und empfehlen, die Ursache ärztlich (dermatologisch) abklären zu lassen.'
         }
       ] : language === 'ru' ? [
         {
@@ -175,15 +175,15 @@ const DarsonvalHaare = () => {
         },
         {
           q: 'Когда я увижу первые результаты?',
-          a: 'Многие клиенты замечают через 4-6 недель регулярного применения, что волосы выглядят крепче и ухоженнее. Результаты индивидуальны — важно терпение!'
+          a: 'Многие клиенты замечают через 4-6 недель регулярного применения, что волосы выглядят крепче и ухоженнее. Результаты индивидуальны.'
         },
         {
           q: 'Что ощущается во время процедуры?',
-          a: 'Вы ощущаете лёгкое покалывание или пощипывание, которое приятно и расслабляет. Процедура хорошо переносится.'
+          a: 'Вы ощущаете лёгкое покалывание или пощипывание, которое обычно воспринимается как приятное и расслабляющее. Процедура, как правило, хорошо переносится.'
         },
         {
-          q: 'Может ли дарсонваль помочь при выпадении волос?',
-          a: 'Дарсонваль — это косметическая ухаживающая процедура, которая не заменяет лечение у врача. Она тонизирует кожу головы и может поддержать рост волос. При сильном или длительном выпадении волос рекомендуем выяснить причину у врача-дерматолога.'
+          q: 'Является ли дарсонваль процедурой при выпадении волос?',
+          a: 'Нет. Дарсонваль — это косметический уход за кожей головы, который не заменяет лечение у врача. При выпадении волос мы проводим процедуру только после предварительной консультации и рекомендуем выяснить причину у врача-дерматолога.'
         }
       ] : [
         {
@@ -192,24 +192,24 @@ const DarsonvalHaare = () => {
         },
         {
           q: 'Коли я побачу перші результати?',
-          a: 'Багато клієнтів помічають через 4-6 тижнів регулярного застосування, що волосся виглядає міцнішим та доглянутішим. Результати індивідуальні — важливе терпіння!'
+          a: 'Багато клієнтів помічають через 4-6 тижнів регулярного застосування, що волосся виглядає міцнішим та доглянутішим. Результати індивідуальні.'
         },
         {
           q: 'Що відчувається під час процедури?',
-          a: 'Ви відчуваєте легке поколювання або пощипування, яке приємне та розслаблює. Процедура добре переноситься.'
+          a: 'Ви відчуваєте легке поколювання або пощипування, яке зазвичай сприймається як приємне та розслаблююче. Процедура, як правило, добре переноситься.'
         },
         {
-          q: 'Чи може дарсонваль допомогти при випаданні волосся?',
-          a: 'Дарсонваль — це косметична доглядова процедура, яка не замінює лікування в лікаря. Вона тонізує шкіру голови та може підтримати ріст волосся. При сильному або тривалому випаданні волосся рекомендуємо з’ясувати причину в лікаря-дерматолога.'
+          q: 'Чи є дарсонваль процедурою при випаданні волосся?',
+          a: 'Ні. Дарсонваль — це косметичний догляд за шкірою голови, який не замінює лікування в лікаря. При випаданні волосся ми проводимо процедуру лише після попередньої консультації та рекомендуємо з’ясувати причину в лікаря-дерматолога.'
         }
       ]}
       procedureSchema={<SchemaSection />}
       ctaTitle={language === 'de' ? "Bereit für kräftiger wirkendes, gepflegtes Haar?" : language === 'ru' ? "Готовы к более крепким на вид, ухоженным волосам?" : "Готові до міцнішого на вигляд, доглянутого волосся?"}
       ctaDescription={language === 'de'
-        ? "Buchen Sie jetzt Ihre Darsonval-Behandlung und starten Sie Ihre Haar-Kur."
+        ? "Buchen Sie jetzt Ihre Darsonval-Behandlung und starten Sie Ihre Kopfhautpflege-Kur."
         : language === 'ru'
-          ? "Запишитесь на процедуру дарсонваль и начните курс для волос."
-          : "Запишіться на процедуру дарсонваль та розпочніть курс для волосся."}
+          ? "Запишитесь на процедуру дарсонваль и начните курс ухода за кожей головы."
+          : "Запишіться на процедуру дарсонваль та розпочніть курс догляду за шкірою голови."}
     />
   );
 };

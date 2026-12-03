@@ -300,10 +300,10 @@ const Prices = () => {
         {
           name: language === 'de' ? 'Apparative Massage (30 Min)' : language === 'ru' ? 'Аппаратный массаж (30 мин)' : 'Апаратний масаж (30 хв)',
           description: language === 'de'
-            ? 'Lymphdrainage · Anti-Cellulite · Bodyforming · Hautstraffung · Figurformung. RF + Vakuum + Infrarot.'
+            ? 'Lymphdrainage-Massage · Anti-Cellulite-Massage · Bodyforming · für ein glatter wirkendes Hautbild. RF + Vakuum + Infrarot.'
             : language === 'ru'
-            ? 'Лимфодренаж · Антицеллюлитный · Бодиформинг · Подтяжка кожи · Моделирование фигуры. RF + вакуум + инфракрасный свет.'
-            : 'Лімфодренаж · Антицелюлітний · Бодіформінг · Підтяжка шкіри · Моделювання фігури. RF + вакуум + інфрачервоне світло.',
+            ? 'Лимфодренажный массаж · Антицеллюлитный массаж · Бодиформинг · для более гладкого вида кожи. RF + вакуум + инфракрасный свет.'
+            : 'Лімфодренажний масаж · Антицелюлітний масаж · Бодіформінг · для гладкішого вигляду шкіри. RF + вакуум + інфрачервоне світло.',
           items: [
             { name: language === 'de' ? 'Einzelbehandlung' : language === 'ru' ? 'Разовая процедура' : 'Разова процедура', price: '79 €' },
             { name: language === 'de' ? 'Kurs (10 Behandlungen)' : language === 'ru' ? 'Курс (10 процедур)' : 'Курс (10 процедур)', price: '699 €' },
@@ -349,7 +349,7 @@ const Prices = () => {
           items: [
             { name: tr('Spa-Facelift-Massage · 1 Std.', 'Spa Facelift массаж · 1 ч', 'Spa Facelift масаж · 1 год'), price: '110 €' },
             { name: tr('Lymphdrainage-Gesichtsmassage · 1 Std.', 'Лимфодренажный массаж лица · 1 ч', 'Лімфодренажний масаж обличчя · 1 год'), price: '99 €' },
-            { name: tr('Facelift-Massage (Straffung des Gesichtsovals) · 1 Std.', 'Массаж Facelift (подтяжка овала лица) · 1 ч', 'Масаж Facelift (підтяжка овалу обличчя) · 1 год'), price: '99 €' },
+            { name: tr('Facelift-Massage (für ein definierter wirkendes Gesichtsoval) · 1 Std.', 'Массаж Facelift (для более чёткого вида овала лица) · 1 ч', 'Масаж Facelift (для чіткішого вигляду овалу обличчя) · 1 год'), price: '99 €' },
             { name: tr('Klassische Gesichtsmassage · 45 Min', 'Классический массаж лица · 45 мин', 'Класичний масаж обличчя · 45 хв'), price: '79 €' },
           ]
         },
@@ -369,7 +369,7 @@ const Prices = () => {
         },
         {
           name: tr('Peeling PRO GLOW MULTI-ACID (RENEW Pro Glow Foaming Peeling)', 'Пилинг PRO GLOW MULTI-ACID (RENEW Pro Glow Foaming Peeling)', 'Пілінг PRO GLOW MULTI-ACID (RENEW Pro Glow Foaming Peeling)'),
-          description: tr('Geeignet für normale, Misch- und fettige Haut mit intakter Hautbarriere; lichtbedingte Hautveränderungen und ungleichmäßiger Hautton; Pigmentflecken; vergrößerte Poren und unebene Hautstruktur.', 'Подходит для: нормальной, комбинированной и жирной кожи при сохранённом барьере; изменения кожи, вызванные солнцем, и неровный тон; пигментные пятна; расширенные поры и неровная текстура.', 'Підходить для: нормальної, комбінованої та жирної шкіри за збереженого бар’єру; зміни шкіри, спричинені сонцем, і нерівний тон; пігментні плями; розширені пори та нерівна текстура.'),
+          description: tr('Geeignet für normale, Misch- und fettige Haut mit intakter Hautbarriere; sonnengestresste Haut und ungleichmäßiger Hautton; Pigmentflecken; vergrößerte Poren und unebene Hautstruktur.', 'Подходит для: нормальной, комбинированной и жирной кожи при сохранённом барьере; кожа, подвергшаяся воздействию солнца, и неровный тон; пигментные пятна; расширенные поры и неровная текстура.', 'Підходить для: нормальної, комбінованої та жирної шкіри за збереженого бар’єру; шкіра, що зазнала впливу сонця, і нерівний тон; пігментні плями; розширені пори та нерівна текстура.'),
           items: [
             { name: tr('Aktives Multi-Säure-Peeling · 1 Std.', 'Активный мультикислотный пилинг · 1 ч', 'Активний мультикислотний пілінг · 1 год'), price: '129 €' },
           ]
@@ -386,10 +386,10 @@ const Prices = () => {
         {
           name: language === 'de' ? 'Microneedling-Behandlung' : language === 'ru' ? 'Процедура микронидлинг' : 'Процедура мікронідлінг',
           description: language === 'de'
-            ? 'Behandlung inkl. Hautvorbereitung, Anästhetikum (bei Bedarf), Darsonval oder Peeling (falls nötig). Ampullen mit Exosomen, Vitaminen, Kollagen, Hyaluronsäure usw. gegen Aufpreis. Empfohlen: Wiederholung alle 2–3 Wochen je nach individuellen Zielen. Für Haarwuchsstimulation wird ein Behandlungskurs empfohlen.'
+            ? 'Behandlung inkl. Hautvorbereitung, Anästhetikum (bei Bedarf), Darsonval oder Peeling (falls nötig). Ampullen mit Exosomen, Vitaminen, Kollagen, Hyaluronsäure usw. gegen Aufpreis. Empfohlen: Wiederholung alle 2–3 Wochen je nach individuellen Zielen. Für die Kopfhautpflege wird ein Behandlungskurs empfohlen.'
             : language === 'ru'
-            ? 'Процедура включает подготовку кожи, анестетик (при необходимости), дарсонваль или пилинг (при необходимости). Ампула экзосомы, витамины, коллаген, гиалурон и т.д. за доп. плату. Рекомендовано повторять через 2-3 недели, в зависимости от индивидуальных целей. Например, для стимуляции роста волос рекомендуется курс процедур.'
-            : 'Процедура включає підготовку шкіри, анестетик (за необхідності), дарсонваль або пілінг (за необхідності). Ампула екзосоми, вітаміни, колаген, гіалурон тощо за дод. плату. Рекомендовано повторювати через 2-3 тижні, залежно від індивідуальних цілей. Наприклад, для стимуляції росту волосся рекомендується курс процедур.',
+            ? 'Процедура включает подготовку кожи, анестетик (при необходимости), дарсонваль или пилинг (при необходимости). Ампула экзосомы, витамины, коллаген, гиалурон и т.д. за доп. плату. Рекомендовано повторять через 2-3 недели, в зависимости от индивидуальных целей. Например, для ухода за кожей головы рекомендуется курс процедур.'
+            : 'Процедура включає підготовку шкіри, анестетик (за необхідності), дарсонваль або пілінг (за необхідності). Ампула екзосоми, вітаміни, колаген, гіалурон тощо за дод. плату. Рекомендовано повторювати через 2-3 тижні, залежно від індивідуальних цілей. Наприклад, для догляду за шкірою голови рекомендується курс процедур.',
           items: [
             { name: tr('Gesicht · 1 Std.', 'Лицо · 1 ч', 'Обличчя · 1 год'), price: '159 €' },
             { name: tr('Gesicht + Hals + Dekolleté · 1 Std. 30 Min', 'Лицо + шея + декольте · 1 ч 30 мин', 'Обличчя + шия + декольте · 1 год 30 хв'), price: '249 €' },
@@ -414,7 +414,7 @@ const Prices = () => {
         },
         {
           name: tr('Kopfhautpflege bei Haarausfall', 'Уход за кожей головы при выпадении волос', 'Догляд за шкірою голови при випадінні волосся'),
-          description: tr('Individuell abgestimmtes Pflegekonzept für Kopfhaut und Haar, das das Haarwachstum unterstützen kann. Kosmetische Behandlung, ersetzt keine ärztliche Behandlung.', 'Индивидуально подобранная программа ухода за кожей головы и волосами, которая может поддержать рост волос. Косметическая процедура, не заменяет лечение у врача.', 'Індивідуально підібрана програма догляду за шкірою голови та волоссям, яка може підтримати ріст волосся. Косметична процедура, не замінює лікування в лікаря.'),
+          description: tr('Individuell abgestimmtes Pflegekonzept für eine gepflegte Kopfhaut und ein voller wirkendes Haarbild. Kosmetische Behandlung; bei Haarausfall bitte vorab ärztlich abklären lassen.', 'Индивидуально подобранная программа ухода за кожей головы и волосами для ухоженного вида и визуально более густых волос. Косметическая процедура; при выпадении волос, пожалуйста, предварительно проконсультируйтесь с врачом.', 'Індивідуально підібрана програма догляду за шкірою голови та волоссям для доглянутого вигляду та візуально густішого волосся. Косметична процедура; при випадінні волосся, будь ласка, попередньо проконсультуйтеся з лікарем.'),
           items: [
             { name: tr('Individuelles Konzept · nur nach Beratung', 'Индивидуальная программа · только после консультации', 'Індивідуальна програма · лише після консультації'), price: tr('ab 100 €', 'от 100 €', 'від 100 €') },
           ]

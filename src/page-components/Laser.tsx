@@ -104,7 +104,7 @@ const Laser = () => {
     {
       icon: Zap,
       title: '3 Wellenlängen in einem Gerät',
-      description: 'Optimale Behandlung für jeden Haut- und Haartyp ohne Gerätewechsel'
+      description: 'Passende Wellenlänge für viele Haut- und Haartypen ohne Gerätewechsel'
     },
     {
       icon: Shield,
@@ -125,7 +125,7 @@ const Laser = () => {
     {
       icon: Zap,
       title: '3 длины волны в одном аппарате',
-      description: 'Оптимальная процедура для любого типа кожи и волос без смены оборудования'
+      description: 'Подходящая длина волны для многих типов кожи и волос без смены оборудования'
     },
     {
       icon: Shield,
@@ -146,7 +146,7 @@ const Laser = () => {
     {
       icon: Zap,
       title: '3 довжини хвилі в одному апараті',
-      description: 'Оптимальна процедура для будь-якого типу шкіри та волосся без зміни обладнання'
+      description: 'Відповідна довжина хвилі для багатьох типів шкіри та волосся без зміни обладнання'
     },
     {
       icon: Shield,

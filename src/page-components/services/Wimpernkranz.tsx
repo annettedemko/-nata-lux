@@ -77,7 +77,7 @@ const Wimpernkranz = () => {
         'Wasserfest und wischfest',
         'Spart Zeit beim Schminken',
         'Präzise, symmetrisch gezeichnete Linie',
-        'Langlebig: 2-4 Jahre haltbar',
+        'Langlebig: hält in der Regel 2-4 Jahre',
         'Individuell anpassbar (dezent bis intensiv)'
       ] : language === 'ru' ? [
         'Визуально более густые, объёмные ресницы',
@@ -86,7 +86,7 @@ const Wimpernkranz = () => {
         'Водостойкий и стойкий к смазыванию',
         'Экономит время на макияж',
         'Аккуратная, симметричная линия',
-        'Долговечность: 2-4 года',
+        'Долговечность: держится, как правило, 2-4 года',
         'Индивидуальная настройка (от деликатной до интенсивной)'
       ] : [
         'Візуально більш густі, об\'ємні вії',
@@ -95,7 +95,7 @@ const Wimpernkranz = () => {
         'Водостійкий та стійкий до розмазування',
         'Економить час на макіяж',
         'Акуратна, симетрична лінія',
-        'Довговічність: 2-4 роки',
+        'Довговічність: тримається, як правило, 2-4 роки',
         'Індивідуальне налаштування (від делікатної до інтенсивної)'
       ]}
       steps={language === 'de' ? [
@@ -186,7 +186,7 @@ const Wimpernkranz = () => {
         },
         {
           q: 'Ist die Behandlung schmerzhaft?',
-          a: 'Mit betäubender Creme ist die Behandlung gut erträglich. Die Augen können leicht tränen, was völlig normal ist.'
+          a: 'Mit betäubender Creme ist die Behandlung in der Regel gut erträglich. Die Augen können leicht tränen, was völlig normal ist.'
         },
         {
           q: 'Was ist der Unterschied zwischen Wimpernkranz und Lid-Strich?',
@@ -203,7 +203,7 @@ const Wimpernkranz = () => {
         },
         {
           q: 'Больно ли делать процедуру?',
-          a: 'С анестезирующим кремом процедура хорошо переносится. Глаза могут немного слезиться, что совершенно нормально.'
+          a: 'С анестезирующим кремом процедура, как правило, хорошо переносится. Глаза могут немного слезиться, что совершенно нормально.'
         },
         {
           q: 'В чём разница между межресничкой и стрелкой?',
@@ -220,7 +220,7 @@ const Wimpernkranz = () => {
         },
         {
           q: 'Чи боляче робити процедуру?',
-          a: 'Зі знеболюючим кремом процедура добре переноситься. Очі можуть трохи сльозитися, що цілком нормально.'
+          a: 'Зі знеболюючим кремом процедура, як правило, добре переноситься. Очі можуть трохи сльозитися, що цілком нормально.'
         },
         {
           q: 'Яка різниця між міжвійкою та стрілкою?',

@@ -136,7 +136,7 @@ const WimpernAugenbrauenLaminierung = () => {
         },
         {
           title: '4. Neutralisierung und Pflege',
-          description: 'Neutralisierende Lösung stoppt den Prozess. Anschließend Keratin- und Pflegebehandlung für Glanz, Stärke und Geschmeidigkeit.'
+          description: 'Neutralisierende Lösung stoppt den Prozess. Anschließend Keratin- und Pflegebehandlung für gepflegt wirkende, glänzende und geschmeidige Härchen.'
         },
         {
           title: '5. Optional: Färbung',
@@ -157,7 +157,7 @@ const WimpernAugenbrauenLaminierung = () => {
         },
         {
           title: '4. Нейтрализация и уход',
-          description: 'Нейтрализующий состав останавливает процесс. Затем кератиновая и ухаживающая обработка для блеска, прочности и мягкости.'
+          description: 'Нейтрализующий состав останавливает процесс. Затем кератиновая и ухаживающая обработка для ухоженного вида, блеска и мягкости волосков.'
         },
         {
           title: '5. Опционально: окрашивание',
@@ -178,7 +178,7 @@ const WimpernAugenbrauenLaminierung = () => {
         },
         {
           title: '4. Нейтралізація та догляд',
-          description: 'Нейтралізувальний склад зупиняє процес. Потім кератинова та доглядова обробка для блиску, міцності та м\'якості.'
+          description: 'Нейтралізувальний склад зупиняє процес. Потім кератинова та доглядова обробка для доглянутого вигляду, блиску та м\'якості волосинок.'
         },
         {
           title: '5. За бажанням: фарбування',

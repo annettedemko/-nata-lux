@@ -107,7 +107,7 @@ const Index = () => {
     {
       title: language === 'de' ? 'Diodenlaser-Haarentfernung' : language === 'ru' ? 'Диодный лазер (удаление волос)' : 'Діодний лазер (видалення волосся)',
       description: language === 'de'
-        ? 'Langanhaltende Haarreduktion mit modernster Diodenlaser-Technologie'
+        ? 'Langanhaltende Haarreduktion mit moderner Diodenlaser-Technologie'
         : language === 'ru'
         ? 'Длительное уменьшение роста волос с помощью современной диодной лазерной технологии'
         : 'Тривале зменшення росту волосся за допомогою сучасної діодної лазерної технології',
@@ -118,10 +118,10 @@ const Index = () => {
     {
       title: language === 'de' ? 'RF-Lifting für den Körper' : language === 'ru' ? 'РФ лифтинг для тела' : 'РФ ліфтинг для тіла',
       description: language === 'de'
-        ? 'Straffung und Konturierung des Körpers mit Radiofrequenz-Technologie'
+        ? 'Radiofrequenz-Körperbehandlung für ein straffer und glatter wirkendes Hautbild'
         : language === 'ru'
-        ? 'Подтяжка и контурирование тела с помощью радиочастотной технологии'
-        : 'Підтяжка та контурування тіла за допомогою радіочастотної технології',
+        ? 'Радиочастотная процедура для тела для более подтянутого и гладкого вида кожи'
+        : 'Радіочастотна процедура для тіла для підтягнутішого та гладкішого вигляду шкіри',
       icon: Star,
       href: '/services/koerperbehandlungen/rf-vakuum',
       image: '/anti-aging-gesichtsbehandlung-muenchen.jpeg',
@@ -129,10 +129,10 @@ const Index = () => {
     {
       title: language === 'de' ? 'Microneedling' : language === 'ru' ? 'Микронидлинг' : 'Мікронідлінг',
       description: language === 'de'
-        ? 'Innovative Hautbehandlung, die die Kollagenbildung anregen und die Hauterneuerung unterstützen kann'
+        ? 'Kosmetische Hautbehandlung für ein ebenmäßiger und frischer wirkendes Hautbild'
         : language === 'ru'
-        ? 'Инновационная процедура, которая может стимулировать выработку коллагена и поддерживать обновление кожи'
-        : 'Інноваційна процедура, яка може стимулювати вироблення колагену та підтримувати оновлення шкіри',
+        ? 'Косметическая процедура для более ровного и свежего вида кожи'
+        : 'Косметична процедура для рівнішого та свіжішого вигляду шкіри',
       icon: Star,
       href: '/services/microneedling',
       image: '/apparative-kosmetik-muenchen.webp',
@@ -222,7 +222,7 @@ const Index = () => {
     {
       name: 'Ольга Хан',
       rating: 5,
-      text: 'Делала у Наталии межресничку. Очень приятный опыт! Отличная консультация, чувствовала себя максимально комфортно и спокойно. Во время процедуры — никаких болевых ощущений, после — лишь лёгкая припухлость. Результат ПЕРФЕКТНЫЙ! Огромное спасибо!!',
+      text: 'Делала у Наталии межресничку. Очень приятный опыт! Отличная консультация, чувствовала себя максимально комфортно и спокойно. Результат ПЕРФЕКТНЫЙ! Огромное спасибо!!',
     },
     {
       name: 'Ольга Бойкова',
@@ -263,7 +263,7 @@ const Index = () => {
     {
       name: 'Ольга Хан',
       rating: 5,
-      text: 'Робила у Наталії міжвійку. Дуже приємний досвід! Чудова консультація, почувалася максимально комфортно і спокійно. Під час процедури — ніяких больових відчуттів, після — лише легка припухлість. Результат ПЕРФЕКТНИЙ! Величезне спасибі!!',
+      text: 'Робила у Наталії міжвійку. Дуже приємний досвід! Чудова консультація, почувалася максимально комфортно і спокійно. Результат ПЕРФЕКТНИЙ! Величезне спасибі!!',
     },
     {
       name: 'Ольга Бойкова',
@@ -431,10 +431,10 @@ const Index = () => {
                     </div>
                     <p className="text-brand-coffee/60 text-sm md:text-base mb-3">
                       {language === 'de'
-                        ? 'Lymphdrainage · Anti-Cellulite · Bodyforming · Hautstraffung · Figurformung'
+                        ? 'Lymphdrainage-Massage · Anti-Cellulite-Massage · Bodyforming · Glatter wirkende Haut'
                         : language === 'ru'
-                        ? 'Лимфодренаж · Антицеллюлитный · Бодиформинг · Подтяжка кожи · Моделирование фигуры'
-                        : 'Лімфодренаж · Антицелюлітний · Бодіформінг · Підтяжка шкіри · Моделювання фігури'}
+                        ? 'Лимфодренажный массаж · Антицеллюлитный массаж · Бодиформинг · Более гладкий вид кожи'
+                        : 'Лімфодренажний масаж · Антицелюлітний масаж · Бодіформінг · Гладкіший вигляд шкіри'}
                     </p>
                     <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4">
                       <span className="text-brand-gold font-heading font-bold text-2xl md:text-3xl">
@@ -777,54 +777,18 @@ const Index = () => {
             className="max-w-6xl mx-auto"
           >
             <div
-              className="relative rounded-2xl md:rounded-3xl overflow-hidden h-[250px] sm:h-[300px] md:h-[400px] lg:h-[500px]"
+              className="relative rounded-2xl md:rounded-3xl overflow-hidden"
               style={{
                 boxShadow: '0 20px 60px rgba(197,151,80,0.2), 0 8px 24px rgba(0,0,0,0.1)',
                 border: '2px solid rgba(197,151,80,0.2)',
               }}
             >
-              {/* Clickable overlay with address */}
-              <a
-                href="https://www.google.com/maps/dir/?api=1&destination=Elsässer+Straße+33+81667+München"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="absolute inset-0 z-10 cursor-pointer group"
-              >
-                <div className="absolute inset-0 bg-gradient-to-t from-white/40 via-transparent to-transparent flex items-end justify-center pb-8 opacity-100 group-hover:opacity-100 transition-opacity">
-                  <div className="bg-white/95 backdrop-blur-xl px-8 py-6 rounded-3xl shadow-2xl border border-brand-gold/20" style={{
-                    boxShadow: '0 10px 40px rgba(197,151,80,0.3), 0 4px 12px rgba(0,0,0,0.1), inset 0 1px 0 rgba(255,255,255,0.8)'
-                  }}>
-                    <div className="flex items-start gap-4">
-                      <div className="w-12 h-12 rounded-2xl bg-brand-gold/10 flex items-center justify-center flex-shrink-0">
-                        <MapPin className="w-6 h-6 text-brand-gold" />
-                      </div>
-                      <div>
-                        <p className="text-brand-espresso font-bold text-xl mb-1">
-                          NataLux Studio
-                        </p>
-                        <p className="text-brand-coffee/90 text-base font-medium mb-0.5">
-                          Elsässer Straße 33
-                        </p>
-                        <p className="text-brand-coffee/70 text-sm mb-3">
-                          81667 München-Haidhausen
-                        </p>
-                        <p className="text-brand-gold text-sm font-semibold flex items-center gap-2 group-hover:gap-3 transition-all">
-                          <span>{language === 'de' ? 'Route in Google Maps öffnen' : language === 'ru' ? 'Открыть маршрут в Google Maps' : 'Відкрити маршрут в Google Maps'}</span>
-                          <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                          </svg>
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </a>
-
               {/* Google Maps Embed - DSGVO two-click consent */}
               <GoogleMapsEmbed
                 src="https://www.google.com/maps?q=Elsässer+Straße+33,+81667+München&output=embed&z=17"
+                routeUrl="https://www.google.com/maps/dir/?api=1&destination=Elsässer+Straße+33+81667+München"
                 className="rounded-xl"
-                height="400"
+                height="420"
               />
             </div>
 

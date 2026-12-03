@@ -98,19 +98,25 @@ export const SearchBar = ({ autoFocus = false, onNavigate }: SearchBarProps = {}
             }}
           />
           {query && (
-            <motion.button
-              initial={{ scale: 0, opacity: 0 }}
-              animate={{ scale: 1, opacity: 1 }}
-              exit={{ scale: 0, opacity: 0 }}
-              onClick={handleClear}
-              className="absolute right-4 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full flex items-center justify-center transition-all duration-200 hover:scale-110"
-              style={{
-                backgroundColor: 'rgba(197,151,80,0.1)',
-                color: '#9C7438',
-              }}
-            >
-              <X className="w-4 h-4" />
-            </motion.button>
+            // Centering lives on a static wrapper: framer-motion's inline transform
+            // (scale) would override a translate class on the button itself.
+            <div className="absolute inset-y-0 right-4 flex items-center">
+              <motion.button
+                type="button"
+                initial={{ scale: 0, opacity: 0 }}
+                animate={{ scale: 1, opacity: 1 }}
+                exit={{ scale: 0, opacity: 0 }}
+                onClick={handleClear}
+                aria-label={language === 'de' ? 'Suche leeren' : language === 'ru' ? 'Очистить поиск' : 'Очистити пошук'}
+                className="w-7 h-7 rounded-full flex items-center justify-center transition-colors duration-200"
+                style={{
+                  backgroundColor: 'rgba(197,151,80,0.1)',
+                  color: '#9C7438',
+                }}
+              >
+                <X className="w-4 h-4" />
+              </motion.button>
+            </div>
           )}
         </div>
       </motion.div>
