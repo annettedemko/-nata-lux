@@ -347,10 +347,10 @@ const Prices = () => {
         {
           name: tr('Gesichtsmassage', 'Массаж лица', 'Масаж обличчя'),
           items: [
+            { name: tr('Klassische Gesichtsmassage · 45 Min', 'Классический массаж лица · 45 мин', 'Класичний масаж обличчя · 45 хв'), price: '79 €' },
             { name: tr('Spa-Facelift-Massage · 1 Std.', 'Spa Facelift массаж · 1 ч', 'Spa Facelift масаж · 1 год'), price: '110 €' },
             { name: tr('Lymphdrainage-Gesichtsmassage · 1 Std.', 'Лимфодренажный массаж лица · 1 ч', 'Лімфодренажний масаж обличчя · 1 год'), price: '99 €' },
             { name: tr('Facelift-Massage (für ein definierter wirkendes Gesichtsoval) · 1 Std.', 'Массаж Facelift (для более чёткого вида овала лица) · 1 ч', 'Масаж Facelift (для чіткішого вигляду овалу обличчя) · 1 год'), price: '99 €' },
-            { name: tr('Klassische Gesichtsmassage · 45 Min', 'Классический массаж лица · 45 мин', 'Класичний масаж обличчя · 45 хв'), price: '79 €' },
           ]
         },
         {
