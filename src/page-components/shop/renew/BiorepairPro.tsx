@@ -14,9 +14,9 @@ const BiorepairPro = () => {
       id: "aczen",
       name: "Aczen",
       description: language === 'de'
-        ? "Anti-Akne Konzentrat mit Azelainsäure und Salicylsäure. Reguliert Talgproduktion, bekämpft Entzündungen und verhindert neue Unreinheiten."
-        : language === 'ru' ? "Концентрат против акне с азелаиновой и салициловой кислотами. Регулирует выработку кожного сала, борется с воспалениями и предотвращает новые высыпания."
-        : "Концентрат проти акне з азелаїновою та саліциловою кислотами. Регулює вироблення шкірного сала, бореться із запаленнями та запобігає новим висипанням.",
+        ? "Konzentrat für ölige, zu Unreinheiten neigende Haut mit Azelainsäure und Salicylsäure. Mattiert und sorgt bei regelmäßiger Anwendung für ein klarer und reiner wirkendes Hautbild."
+        : language === 'ru' ? "Концентрат для жирной кожи, склонной к несовершенствам, с азелаиновой и салициловой кислотами. Матирует и при регулярном применении делает кожу более чистой и ровной на вид."
+        : "Концентрат для жирної шкіри, схильної до недосконалостей, з азелаїновою та саліциловою кислотами. Матує та за регулярного застосування робить шкіру чистішою й рівнішою на вигляд.",
       image: "/Renew/renew-anti-aging-produkt-13.webp",
       variants: [{ volume: "10ml" }]
     },
@@ -24,9 +24,9 @@ const BiorepairPro = () => {
       id: "biolumine",
       name: "Biolumine",
       description: language === 'de'
-        ? "Aufhellendes Konzentrat mit Tranexamsäure. Hemmt Melaninbildung, reduziert Pigmentflecken und sorgt für strahlenden, ebenmäßigen Teint."
-        : language === 'ru' ? "Осветляющий концентрат с транексамовой кислотой. Подавляет образование меланина, уменьшает пигментные пятна и придает сияющий ровный тон."
-        : "Освітлювальний концентрат з транексамовою кислотою. Пригнічує утворення меланіну, зменшує пігментні плями та надає сяючий рівний тон.",
+        ? "Aufhellendes Konzentrat mit Tranexamsäure. Lässt Pigmentflecken bei regelmäßiger Anwendung weniger sichtbar wirken und sorgt für einen strahlender und ebenmäßiger wirkenden Teint."
+        : language === 'ru' ? "Осветляющий концентрат с транексамовой кислотой. При регулярном применении делает пигментные пятна менее заметными и придает лицу более сияющий и ровный вид."
+        : "Освітлювальний концентрат з транексамовою кислотою. За регулярного застосування робить пігментні плями менш помітними та надає обличчю більш сяючого й рівного вигляду.",
       image: "/Renew/renew-anti-aging-produkt-14.webp",
       variants: [{ volume: "10ml" }]
     },
@@ -34,9 +34,9 @@ const BiorepairPro = () => {
       id: "bioreparant",
       name: "Bioreparant",
       description: language === 'de'
-        ? "Regenerierendes Konzentrat mit Wachstumsfaktoren. Beschleunigt Wundheilung, fördert Hauterneuerung und repariert geschädigte Haut."
-        : language === 'ru' ? "Регенерирующий концентрат с факторами роста. Ускоряет заживление, способствует обновлению кожи и восстанавливает поврежденную кожу."
-        : "Регенерувальний концентрат з факторами росту. Прискорює загоєння, сприяє оновленню шкіри та відновлює пошкоджену шкіру.",
+        ? "Pflegekonzentrat mit Wachstumsfaktoren. Intensivpflege für beanspruchte Haut – pflegt die Hautbarriere und lässt die Haut glatter und erholter wirken."
+        : language === 'ru' ? "Ухаживающий концентрат с факторами роста. Интенсивный уход для ослабленной кожи – ухаживает за защитным барьером и придает коже более гладкий и отдохнувший вид."
+        : "Доглядовий концентрат з факторами росту. Інтенсивний догляд для ослабленої шкіри – доглядає за захисним бар'єром і надає шкірі більш гладкого та відпочилого вигляду.",
       image: "/Renew/renew-anti-aging-produkt-15.jpeg",
       variants: [{ volume: "10ml" }]
     },
@@ -44,9 +44,9 @@ const BiorepairPro = () => {
       id: "botopeptide",
       name: "Botopeptide",
       description: language === 'de'
-        ? "Peptid-Konzentrat mit Botox-ähnlicher Wirkung. Entspannt mimische Falten ohne Injektion, glättet Stirnfalten und Krähenfüße."
-        : language === 'ru' ? "Пептидный концентрат с ботокс-подобным эффектом. Расслабляет мимические морщины без инъекций, разглаживает морщины на лбу и гусиные лапки."
-        : "Пептидний концентрат з ботокс-подібним ефектом. Розслаблює мімічні зморшки без ін'єкцій, розгладжує зморшки на лобі та гусячі лапки.",
+        ? "Peptid-Konzentrat für mimische Fältchen. Kann bei regelmäßiger Anwendung Ausdrucksfältchen auf der Stirn und um die Augen sichtbar mildern und lässt die Haut glatter wirken."
+        : language === 'ru' ? "Пептидный концентрат для мимических морщин. При регулярном применении может визуально смягчить мимические морщинки на лбу и вокруг глаз и придает коже более гладкий вид."
+        : "Пептидний концентрат для мімічних зморшок. За регулярного застосування може візуально пом'якшити мімічні зморшки на лобі та навколо очей і надає шкірі більш гладкого вигляду.",
       image: "/Renew/renew-anti-aging-produkt-16.webp",
       variants: [{ volume: "10ml" }]
     },
@@ -54,9 +54,9 @@ const BiorepairPro = () => {
       id: "dermacell",
       name: "Dermacell",
       description: language === 'de'
-        ? "Stammzellen-Konzentrat. Aktiviert hauteigene Regenerationsprozesse, verjüngt tiefgreifend und verbessert die Hautdichte."
-        : language === 'ru' ? "Концентрат стволовых клеток. Активирует собственные регенерационные процессы кожи, глубоко омолаживает и улучшает плотность кожи."
-        : "Концентрат стовбурових клітин. Активує власні регенераційні процеси шкіри, глибоко омолоджує та покращує щільність шкіри.",
+        ? "Konzentrat mit Stammzellen-Extrakt. Pflegt intensiv und kann die Haut bei regelmäßiger Anwendung praller, dichter und frischer wirken lassen."
+        : language === 'ru' ? "Концентрат с экстрактом стволовых клеток. Интенсивно ухаживает и при регулярном применении может придать коже более упругий, плотный и свежий вид."
+        : "Концентрат з екстрактом стовбурових клітин. Інтенсивно доглядає та за регулярного застосування може надати шкірі пружнішого, щільнішого й свіжішого вигляду.",
       image: "/Renew/renew-anti-aging-produkt-17.webp",
       variants: [{ volume: "10ml" }]
     },
@@ -64,9 +64,9 @@ const BiorepairPro = () => {
       id: "eyessence",
       name: "Eyessence",
       description: language === 'de'
-        ? "Spezielles Augenkonzentrat mit Peptiden und Koffein. Reduziert Tränensäcke, dunkle Ringe und glättet feine Fältchen um die Augen."
-        : language === 'ru' ? "Специальный концентрат для глаз с пептидами и кофеином. Уменьшает мешки под глазами, темные круги и разглаживает мелкие морщинки вокруг глаз."
-        : "Спеціальний концентрат для очей з пептидами та кофеїном. Зменшує мішки під очима, темні кола та розгладжує дрібні зморшки навколо очей.",
+        ? "Spezielles Augenkonzentrat mit Peptiden und Koffein. Kann Schwellungen und Augenschatten weniger sichtbar wirken lassen und feine Fältchen um die Augen optisch glätten."
+        : language === 'ru' ? "Специальный концентрат для глаз с пептидами и кофеином. Может сделать отечность и темные круги под глазами менее заметными и визуально разгладить мелкие морщинки вокруг глаз."
+        : "Спеціальний концентрат для очей з пептидами та кофеїном. Може зробити набряклість і темні кола під очима менш помітними та візуально розгладити дрібні зморшки навколо очей.",
       image: "/Renew/renew-anti-aging-produkt-18.webp",
       variants: [{ volume: "10ml" }]
     }
@@ -98,9 +98,9 @@ const BiorepairPro = () => {
             </h1>
             <p className="text-lg text-brand-coffee/80 max-w-3xl mx-auto leading-relaxed">
               {language === 'de'
-                ? "Professionelle Meso-Konzentrate für gezielte Behandlungen. Hochkonzentrierte Wirkstoffe für spezifische Hautprobleme: Anti-Akne, Aufhellung, Regeneration, Anti-Falten und Augenpflege."
-                : language === 'ru' ? "Профессиональные мезо-концентраты для целевых процедур. Высококонцентрированные активные ингредиенты для специфических проблем кожи: анти-акне, осветление, регенерация, анти-морщины и уход за глазами."
-                : "Професійні мезо-концентрати для цільових процедур. Висококонцентровані активні інгредієнти для специфічних проблем шкіри: анти-акне, освітлення, регенерація, анти-зморшки та догляд за очима."}
+                ? "Professionelle Pflegekonzentrate für gezielte kosmetische Anwendungen. Hochkonzentrierte Wirkstoffe für spezielle Hautbedürfnisse: zu Unreinheiten neigende Haut, ebenmäßiger Teint, Intensivpflege, mimische Fältchen und Augenpflege."
+                : language === 'ru' ? "Профессиональные ухаживающие концентраты для целевых косметических процедур. Высококонцентрированные активные ингредиенты для особых потребностей кожи: кожа, склонная к несовершенствам, ровный тон, интенсивный уход, мимические морщинки и уход за кожей вокруг глаз."
+                : "Професійні доглядові концентрати для цільових косметичних процедур. Висококонцентровані активні інгредієнти для особливих потреб шкіри: шкіра, схильна до недосконалостей, рівний тон, інтенсивний догляд, мімічні зморшки та догляд за шкірою навколо очей."}
             </p>
           </div>
 

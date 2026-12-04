@@ -15,9 +15,9 @@ const Whitening = () => {
       id: "aha-bha-lotion",
       name: "AHA & BHA Lotion",
       description: language === 'de'
-        ? "Aufhellende Lotion mit AHA- und BHA-Säuren. Entfernt abgestorbene Hautzellen, hellt Pigmentflecken auf und sorgt für einen ebenmäßigen Teint. Wirkstoffe: Glykolsäure, Salicylsäure, Arbutin."
-        : language === 'ru' ? "Осветляющий лосьон с AHA и BHA кислотами. Удаляет омертвевшие клетки кожи, осветляет пигментные пятна и выравнивает тон кожи. Активные ингредиенты: гликолевая кислота, салициловая кислота, арбутин."
-        : "Освітлювальний лосьйон з AHA та BHA кислотами. Видаляє омертвілі клітини шкіри, освітлює пігментні плями та вирівнює тон шкіри. Активні інгредієнти: гліколева кислота, саліцилова кислота, арбутин.",
+        ? "Aufhellende Lotion mit AHA- und BHA-Säuren. Löst sanft abgestorbene Hautschüppchen, lässt Pigmentflecken weniger sichtbar wirken und sorgt für einen ebenmäßiger wirkenden Teint. Inhaltsstoffe: Glykolsäure, Salicylsäure, Arbutin."
+        : language === 'ru' ? "Осветляющий лосьон с AHA и BHA кислотами. Мягко отшелушивает ороговевшие частички кожи, делает пигментные пятна менее заметными и придает коже более ровный тон. Ингредиенты: гликолевая кислота, салициловая кислота, арбутин."
+        : "Освітлювальний лосьйон з AHA та BHA кислотами. М'яко відлущує ороговілі частинки шкіри, робить пігментні плями менш помітними та надає шкірі рівнішого тону. Інгредієнти: гліколева кислота, саліцилова кислота, арбутин.",
       image: "/Renew/renew-whitening-produkt-1.png",
       hoverImage: "/Renew/renew-whitening-produkt-1-detail.jpeg",
       variants: [
@@ -27,11 +27,11 @@ const Whitening = () => {
     },
     {
       id: "depigmenting-mask",
-      name: language === 'de' ? "Depigmentierende Maske" : language === 'ru' ? "Депигментирующая маска" : "Депігментувальна маска",
+      name: language === 'de' ? "Aufhellende Maske" : language === 'ru' ? "Осветляющая маска" : "Освітлювальна маска",
       description: language === 'de'
-        ? "Intensive Maske mit Arbutin und Vitamin C. Reduziert Hyperpigmentierung und verleiht der Haut Ausstrahlung. Ideal bei Altersflecken, Melasma und ungleichmäßigem Teint."
-        : language === 'ru' ? "Интенсивная маска с арбутином и витамином С. Уменьшает гиперпигментацию и придает коже сияние. Идеально при возрастных пятнах, мелазме и неровном тоне кожи."
-        : "Інтенсивна маска з арбутином та вітаміном С. Зменшує гіперпігментацію та надає шкірі сяйво. Ідеально при вікових плямах, мелазмі та нерівному тоні шкіри.",
+        ? "Intensive Maske mit Arbutin und Vitamin C. Lässt Pigmentflecken weniger sichtbar wirken und verleiht der Haut Ausstrahlung. Ideal bei Pigment- und Altersflecken sowie ungleichmäßig wirkendem Teint."
+        : language === 'ru' ? "Интенсивная маска с арбутином и витамином С. Делает пигментные пятна менее заметными и придает коже сияние. Идеально при пигментных и возрастных пятнах и неровном тоне кожи."
+        : "Інтенсивна маска з арбутином та вітаміном С. Робить пігментні плями менш помітними та надає шкірі сяйва. Ідеально при пігментних і вікових плямах та нерівному тоні шкіри.",
       image: "/Renew/renew-whitening-produkt-2.png",
       hoverImage: "/Renew/renew-whitening-produkt-2-detail.jpeg",
       variants: [
@@ -41,11 +41,11 @@ const Whitening = () => {
     },
     {
       id: "depigmenting-serum",
-      name: language === 'de' ? "Depigmentierendes Serum" : language === 'ru' ? "Депигментирующая сыворотка" : "Депігментувальна сироватка",
+      name: language === 'de' ? "Aufhellendes Serum" : language === 'ru' ? "Осветляющая сыворотка" : "Освітлювальна сироватка",
       description: language === 'de'
-        ? "Hochkonzentriertes Serum mit Kojisäure und Niacinamid. Hemmt die Melaninproduktion und hellt bestehende Pigmentflecken auf. Für sichtbare Ergebnisse in 4-6 Wochen."
-        : language === 'ru' ? "Высококонцентрированная сыворотка с койевой кислотой и ниацинамидом. Подавляет выработку меланина и осветляет существующие пигментные пятна. Видимые результаты через 4-6 недель."
-        : "Висококонцентрована сироватка з коєвою кислотою та ніацинамідом. Пригнічує вироблення меланіну та освітлює наявні пігментні плями. Видимі результати через 4-6 тижнів.",
+        ? "Hochkonzentriertes Serum mit Kojisäure und Niacinamid. Kann Pigmentflecken bei regelmäßiger Anwendung weniger sichtbar machen und sorgt für einen ebenmäßiger wirkenden Teint."
+        : language === 'ru' ? "Высококонцентрированная сыворотка с койевой кислотой и ниацинамидом. При регулярном применении может сделать пигментные пятна менее заметными и придает коже более ровный тон."
+        : "Висококонцентрована сироватка з коєвою кислотою та ніацинамідом. При регулярному застосуванні може зробити пігментні плями менш помітними та надає шкірі рівнішого тону.",
       image: "/Renew/renew-whitening-produkt-3.png",
       variants: [
         { volume: "30ml" }
@@ -53,11 +53,11 @@ const Whitening = () => {
     },
     {
       id: "depigmenting-cream",
-      name: language === 'de' ? "Depigmentierende Creme" : language === 'ru' ? "Депигментирующий крем" : "Депігментувальний крем",
+      name: language === 'de' ? "Aufhellende Creme" : language === 'ru' ? "Осветляющий крем" : "Освітлювальний крем",
       description: language === 'de'
-        ? "Tägliche Pflegecreme mit aufhellenden Wirkstoffen. Schützt vor neuer Pigmentierung und pflegt die Haut intensiv. Mit Vitamin C, Arbutin und Süßholzwurzelextrakt."
-        : language === 'ru' ? "Ежедневный крем с осветляющими компонентами. Защищает от новой пигментации и интенсивно ухаживает за кожей. С витамином С, арбутином и экстрактом корня солодки."
-        : "Щоденний крем з освітлювальними компонентами. Захищає від нової пігментації та інтенсивно доглядає за шкірою. З вітаміном С, арбутином та екстрактом кореня солодки.",
+        ? "Tägliche Pflegecreme mit aufhellenden Inhaltsstoffen. Unterstützt einen gleichmäßig wirkenden Teint und pflegt die Haut intensiv. Mit Vitamin C, Arbutin und Süßholzwurzelextrakt."
+        : language === 'ru' ? "Ежедневный крем с осветляющими компонентами. Помогает сохранить более ровный вид тона кожи и интенсивно ухаживает за ней. С витамином С, арбутином и экстрактом корня солодки."
+        : "Щоденний крем з освітлювальними компонентами. Допомагає зберегти рівніший вигляд тону шкіри та інтенсивно доглядає за нею. З вітаміном С, арбутином та екстрактом кореня солодки.",
       image: "/Renew/renew-whitening-produkt-4.png",
       variants: [
         { volume: "50ml" }
@@ -91,9 +91,9 @@ const Whitening = () => {
             </h1>
             <p className="text-lg text-brand-coffee/80 max-w-3xl mx-auto leading-relaxed">
               {language === 'de'
-                ? "RENEW Whitening - Professionelle Produkte gegen Pigmentflecken, Altersflecken und Hyperpigmentierung. Die Linie enthält hochwirksame aufhellende Wirkstoffe wie Arbutin, Kojisäure, Vitamin C und Niacinamid für einen ebenmäßigen, strahlenden Teint."
-                : language === 'ru' ? "RENEW Whitening - Профессиональные средства против пигментных пятен, возрастных пятен и гиперпигментации. Линия содержит высокоэффективные осветляющие компоненты: арбутин, койевую кислоту, витамин С и ниацинамид для ровного сияющего тона кожи."
-                : "RENEW Whitening - Професійні засоби проти пігментних плям, вікових плям та гіперпігментації. Лінія містить високоефективні освітлювальні компоненти: арбутин, коєву кислоту, вітамін С та ніацинамід для рівного сяючого тону шкіри."}
+                ? "RENEW Whitening - Professionelle Pflege bei Pigmentflecken, Altersflecken und ungleichmäßigem Teint. Die Linie enthält aufhellende Inhaltsstoffe wie Arbutin, Kojisäure, Vitamin C und Niacinamid für einen ebenmäßiger und strahlender wirkenden Teint."
+                : language === 'ru' ? "RENEW Whitening - Профессиональный уход при пигментных пятнах, возрастных пятнах и неровном тоне кожи. Линия содержит осветляющие компоненты: арбутин, койевую кислоту, витамин С и ниацинамид для ровного сияющего тона кожи."
+                : "RENEW Whitening - Професійний догляд при пігментних плямах, вікових плямах та нерівному тоні шкіри. Лінія містить освітлювальні компоненти: арбутин, коєву кислоту, вітамін С та ніацинамід для рівного сяючого тону шкіри."}
             </p>
           </div>
 

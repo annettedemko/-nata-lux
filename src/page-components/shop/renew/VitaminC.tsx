@@ -25,9 +25,9 @@ const VitaminC = () => {
       id: "vitamin-c-peel-lotion",
       name: "Vitamin C Peel Lotion",
       description: language === 'de'
-        ? "Lotion mit pH 3,5 und 4% AHA-Säuren, 2% Salicylsäure zur effektiven Gesichtsreinigung und Vorbereitung auf weitere Produkte. Peelt sanft abgestorbene Hautzellen"
-        : language === 'ru' ? "Лосьон с рН 3,5 и содержанием АНА кислот 4%, салициловой кислоты 2% для эффективного очищения кожи лица и подготовки её к нанесению других препаратов. Мягко отшелушивает мертвые клетки"
-        : "Лосьйон з рН 3,5 та вмістом АНА кислот 4%, саліцилової кислоти 2% для ефективного очищення шкіри обличчя та підготовки її до нанесення інших засобів. М'яко відлущує мертві клітини",
+        ? "Lotion mit pH 3,5 und 4% AHA-Säuren, 2% Salicylsäure zur effektiven Gesichtsreinigung und Vorbereitung auf weitere Produkte. Peelt sanft abgestorbene Hautschüppchen"
+        : language === 'ru' ? "Лосьон с рН 3,5 и содержанием АНА кислот 4%, салициловой кислоты 2% для эффективного очищения кожи лица и подготовки её к нанесению других средств. Мягко отшелушивает ороговевшие частички кожи"
+        : "Лосьйон з рН 3,5 та вмістом АНА кислот 4%, саліцилової кислоти 2% для ефективного очищення шкіри обличчя та підготовки її до нанесення інших засобів. М'яко відлущує ороговілі частинки шкіри",
       image: "/Renew/renew-hydration-produkt-10.jpeg",
       hoverImage: "/Renew/renew-hydration-produkt-10-detail.jpeg",
       variants: [{ volume: "250ml" }, { volume: "500ml" }]
@@ -36,9 +36,9 @@ const VitaminC = () => {
       id: "age-reverse-mask",
       name: "Age Reverse Mask",
       description: language === 'de'
-        ? "Cremige Maske mit hoher Konzentration an stabilem Vitamin C in Kombination mit Silizium für normale Kollagensynthese und Schutz vor schädlichen Umwelteinflüssen"
-        : language === 'ru' ? "Маска приятной кремообразной текстуры с высокой концентрацией витамина С в стабильной форме в сочетании с кремнием для нормального синтеза коллагена и защиты от вредного воздействия"
-        : "Маска приємної кремоподібної текстури з високою концентрацією вітаміну С у стабільній формі в поєднанні з кремнієм для нормального синтезу колагену та захисту від шкідливого впливу",
+        ? "Cremige Maske mit hoher Konzentration an stabilem Vitamin C in Kombination mit Silizium – für ein straffer und frischer wirkendes Hautbild und zum Schutz vor schädlichen Umwelteinflüssen"
+        : language === 'ru' ? "Маска приятной кремообразной текстуры с высокой концентрацией витамина С в стабильной форме в сочетании с кремнием — для более упругого и свежего вида кожи и защиты от вредного воздействия окружающей среды"
+        : "Маска приємної кремоподібної текстури з високою концентрацією вітаміну С у стабільній формі в поєднанні з кремнієм — для пружнішого та свіжішого вигляду шкіри та захисту від шкідливого впливу навколишнього середовища",
       image: "/Renew/renew-hydration-produkt-11.webp",
       hoverImage: "/Renew/renew-hydration-produkt-11-detail.jpeg",
       variants: [{ volume: "70ml" }, { volume: "250ml" }]
@@ -47,9 +47,9 @@ const VitaminC = () => {
       id: "age-reverse-serum",
       name: "Age Reverse Serum",
       description: language === 'de'
-        ? "Reichhaltiger Komplex natürlicher Extrakte und Öle mit reinem Vitamin C. Schützt die Haut vor schädlichen Umwelteinflüssen, neutralisiert freie Radikale, fördert die Kollagenproduktion"
-        : language === 'ru' ? "Богатый комплекс натуральных экстрактов и масел, содержащих чистый витамин С. Защищает кожу от вредного воздействия окружающей среды, нейтрализует свободные радикалы, способствует выработке коллагена"
-        : "Багатий комплекс натуральних екстрактів та олій, що містять чистий вітамін С. Захищає шкіру від шкідливого впливу навколишнього середовища, нейтралізує вільні радикали, сприяє виробленню колагену",
+        ? "Reichhaltiger Komplex natürlicher Extrakte und Öle mit reinem Vitamin C. Hilft, die Haut vor schädlichen Umwelteinflüssen und freien Radikalen zu schützen, für ein strahlender und praller wirkendes Hautbild"
+        : language === 'ru' ? "Богатый комплекс натуральных экстрактов и масел, содержащих чистый витамин С. Помогает защитить кожу от вредного воздействия окружающей среды и свободных радикалов, придает коже более сияющий и упругий вид"
+        : "Багатий комплекс натуральних екстрактів та олій, що містять чистий вітамін С. Допомагає захистити шкіру від шкідливого впливу навколишнього середовища та вільних радикалів, надає шкірі сяйливішого та пружнішого вигляду",
       image: "/Renew/renew-hydration-produkt-12.jpeg",
       hoverImage: "/Renew/renew-hydration-produkt-12-detail.jpeg",
       variants: [{ volume: "30ml" }, { volume: "100ml" }]
@@ -58,9 +58,9 @@ const VitaminC = () => {
       id: "age-reverse-cream",
       name: "Age Reverse Cream",
       description: language === 'de'
-        ? "Nährende Creme mit Vitamin C enthält einzigartige Kombination aktiver Inhaltsstoffe zur schnellen Regeneration und Pflege ohne komedogene Wirkung. Erneuert die Haut, gleicht Ton und Relief aus"
-        : language === 'ru' ? "Питательный крем с витамином С содержит уникальную композицию активных ингредиентов, способных быстро восстанавливать кожу и питать её без комедогенного воздействия. Обновляет кожу, выравнивает тон и рельеф"
-        : "Поживний крем з вітаміном С містить унікальну композицію активних інгредієнтів, здатних швидко відновлювати шкіру та живити її без комедогенного впливу. Оновлює шкіру, вирівнює тон та рельєф",
+        ? "Nährende Creme mit Vitamin C enthält eine besondere Kombination pflegender Inhaltsstoffe für intensive Pflege, nicht komedogen. Für ein frisch wirkendes Hautbild mit ebenmäßiger wirkendem Ton und glatter wirkender Oberfläche"
+        : language === 'ru' ? "Питательный крем с витамином С содержит особую композицию ухаживающих ингредиентов для интенсивного ухода и питания кожи, не комедогенен. Для свежего вида кожи с визуально более ровным тоном и рельефом"
+        : "Поживний крем з вітаміном С містить особливу композицію доглядових інгредієнтів для інтенсивного догляду та живлення шкіри, не комедогенний. Для свіжого вигляду шкіри з візуально рівнішим тоном та рельєфом",
       image: "/Renew/renew-hydration-produkt-13.jpeg",
       hoverImage: "/Renew/renew-hydration-produkt-13-detail.jpeg",
       variants: [{ volume: "50ml" }, { volume: "250ml" }]
@@ -116,9 +116,9 @@ const VitaminC = () => {
             </h1>
             <p className="text-lg text-brand-coffee/80 max-w-3xl mx-auto leading-relaxed">
               {language === 'de'
-                ? "Antioxidative Linie mit stabilem Vitamin C für strahlende Haut. Schützt vor schädlichen Umwelteinflüssen, fördert die Kollagenproduktion und gleicht den Hautton aus."
-                : language === 'ru' ? "Антиоксидантная линия со стабильным витамином С для сияющей кожи. Защищает от вредного воздействия окружающей среды, стимулирует выработку коллагена и выравнивает тон кожи."
-                : "Антиоксидантна лінія зі стабільним вітаміном С для сяючої шкіри. Захищає від шкідливого впливу навколишнього середовища, стимулює вироблення колагену та вирівнює тон шкіри."}
+                ? "Antioxidative Linie mit stabilem Vitamin C für strahlende Haut. Hilft, die Haut vor schädlichen Umwelteinflüssen zu schützen, und sorgt für einen frischer und ebenmäßiger wirkenden Teint."
+                : language === 'ru' ? "Антиоксидантная линия со стабильным витамином С для сияющей кожи. Помогает защитить кожу от вредного воздействия окружающей среды и придает ей более свежий и ровный тон."
+                : "Антиоксидантна лінія зі стабільним вітаміном С для сяючої шкіри. Допомагає захистити шкіру від шкідливого впливу навколишнього середовища та надає їй свіжішого та рівнішого тону."}
             </p>
           </div>
 

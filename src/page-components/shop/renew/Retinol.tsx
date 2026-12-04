@@ -13,22 +13,22 @@ const Retinol = () => {
   const products = [
     {
       id: "rejuvenating-serum-retinol",
-      name: language === 'de' ? "Verjüngendes Retinol Serum" : language === 'ru' ? "Омолаживающая сыворотка с ретинолом" : "Омолоджувальна сироватка з ретинолом",
+      name: language === 'de' ? "Retinol Anti-Aging Serum" : language === 'ru' ? "Антивозрастная сыворотка с ретинолом" : "Антивікова сироватка з ретинолом",
       description: language === 'de'
-        ? "Hochdosiertes Retinol-Serum. Beschleunigt die Zellerneuerung, glättet Falten und verfeinert die Poren. Abends auf die gereinigte Haut auftragen."
-        : language === 'ru' ? "Высокодозированная сыворотка с ретинолом. Ускоряет обновление клеток, разглаживает морщины и сужает поры. Наносить вечером на очищенную кожу."
-        : "Високодозована сироватка з ретинолом. Прискорює оновлення клітин, розгладжує зморшки та звужує пори. Наносити ввечері на очищену шкіру.",
+        ? "Konzentriertes Retinol-Serum für ein glatter und feiner wirkendes Hautbild. Kann Fältchen weniger sichtbar machen und lässt die Poren verfeinert aussehen. Abends auf die gereinigte Haut auftragen."
+        : language === 'ru' ? "Концентрированная сыворотка с ретинолом для более гладкого и ровного вида кожи. Может сделать морщинки менее заметными, а поры — визуально более узкими. Наносить вечером на очищенную кожу."
+        : "Концентрована сироватка з ретинолом для гладкішого та рівнішого вигляду шкіри. Може зробити зморшки менш помітними, а пори — візуально вужчими. Наносити ввечері на очищену шкіру.",
       image: "/Renew/renew-anti-aging-produkt-11.jpeg",
       hoverImage: "/Renew/renew-anti-aging-produkt-11-detail.jpeg",
       variants: [{ volume: "30ml" }, { volume: "50ml" }]
     },
     {
       id: "rejuvenating-cream-retinol",
-      name: language === 'de' ? "Verjüngende Retinol Creme" : language === 'ru' ? "Омолаживающий крем с ретинолом" : "Омолоджувальний крем з ретинолом",
+      name: language === 'de' ? "Retinol Anti-Aging Creme" : language === 'ru' ? "Антивозрастной крем с ретинолом" : "Антивіковий крем з ретинолом",
       description: language === 'de'
-        ? "Retinol-Creme für die Nacht. Mildert Pigmentflecken, verbessert die Hautstruktur und reduziert feine Linien. Mit Vitamin E für zusätzliche Pflege."
-        : language === 'ru' ? "Ночной крем с ретинолом. Осветляет пигментные пятна, улучшает текстуру кожи и уменьшает мелкие морщинки. С витамином Е для дополнительного ухода."
-        : "Нічний крем з ретинолом. Освітлює пігментні плями, покращує текстуру шкіри та зменшує дрібні зморшки. З вітаміном Е для додаткового догляду.",
+        ? "Retinol-Creme für die Nacht. Kann Pigmentflecken weniger sichtbar machen, sorgt für ein feiner wirkendes Hautbild und lässt feine Linien gemildert wirken. Mit Vitamin E für zusätzliche Pflege."
+        : language === 'ru' ? "Ночной крем с ретинолом. Может сделать пигментные пятна менее заметными, придает коже более ровный вид и визуально смягчает мелкие морщинки. С витамином Е для дополнительного ухода."
+        : "Нічний крем з ретинолом. Може зробити пігментні плями менш помітними, надає шкірі рівнішого вигляду та візуально пом'якшує дрібні зморшки. З вітаміном Е для додаткового догляду.",
       image: "/Renew/renew-anti-aging-produkt-12.jpeg",
       hoverImage: "/Renew/renew-anti-aging-produkt-12-detail.jpeg",
       variants: [{ volume: "50ml" }]
@@ -61,9 +61,9 @@ const Retinol = () => {
             </h1>
             <p className="text-lg text-brand-coffee/80 max-w-3xl mx-auto leading-relaxed">
               {language === 'de'
-                ? "Intensive Zellerneuerung mit Retinol. Beschleunigt die Hauterneuerung, glättet Falten, verfeinert Poren und mildert Pigmentflecken."
-                : language === 'ru' ? "Интенсивное обновление клеток с ретинолом. Ускоряет обновление кожи, разглаживает морщины, сужает поры и осветляет пигментные пятна."
-                : "Інтенсивне оновлення клітин з ретинолом. Прискорює оновлення шкіри, розгладжує зморшки, звужує пори та освітлює пігментні плями."}
+                ? "Intensivpflege mit Retinol für ein glatter und feiner wirkendes Hautbild. Kann Fältchen, vergrößert wirkende Poren und Pigmentflecken weniger sichtbar machen."
+                : language === 'ru' ? "Интенсивный уход с ретинолом для более гладкого и ровного вида кожи. Может сделать морщинки, расширенные поры и пигментные пятна менее заметными."
+                : "Інтенсивний догляд з ретинолом для гладкішого та рівнішого вигляду шкіри. Може зробити зморшки, розширені пори та пігментні плями менш помітними."}
             </p>
           </div>
 

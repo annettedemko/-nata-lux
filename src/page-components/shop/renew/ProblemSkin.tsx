@@ -16,10 +16,10 @@ const ProblemSkin = () => {
       name: "Cleansing Gel",
       line: "Dermo Control",
       description: language === 'de'
-        ? "Reinigungsgel mit Salicylsäure und Teebaumöl. Entfernt überschüssigen Talg ohne auszutrocknen, reinigt die Poren und beugt Unreinheiten vor."
+        ? "Reinigungsgel mit Salicylsäure und Teebaumöl. Entfernt überschüssigen Talg ohne auszutrocknen, reinigt die Poren gründlich und sorgt bei regelmäßiger Anwendung für ein reiner wirkendes Hautbild."
         : language === 'ru'
-        ? "Очищающий гель с салициловой кислотой и маслом чайного дерева. Удаляет избыток кожного сала не пересушивая, очищает поры и предотвращает высыпания."
-        : "Очищувальний гель із саліциловою кислотою та олією чайного дерева. Видаляє надлишок шкірного сала не пересушуючи, очищує пори та запобігає висипанням.",
+        ? "Очищающий гель с салициловой кислотой и маслом чайного дерева. Удаляет избыток кожного сала, не пересушивая, тщательно очищает поры и при регулярном применении делает кожу более чистой на вид."
+        : "Очищувальний гель із саліциловою кислотою та олією чайного дерева. Видаляє надлишок шкірного сала, не пересушуючи, ретельно очищує пори та за регулярного застосування робить шкіру чистішою на вигляд.",
       image: "/Renew/renew-dermo-control-produkt-1.png",
       hoverImage: "/Renew/renew-dermo-control-produkt-1-detail.jpeg",
       variants: [{ volume: "250ml" }]
@@ -41,10 +41,10 @@ const ProblemSkin = () => {
       name: language === 'de' ? "Dermo Control Maske" : language === 'ru' ? "Маска Дермо Контроль" : "Маска Дермо Контроль",
       line: "Dermo Control",
       description: language === 'de'
-        ? "Reinigende Maske mit Kaolin und Zink. Absorbiert überschüssigen Talg, verfeinert die Poren und beruhigt entzündete Haut."
+        ? "Reinigende Maske mit Kaolin und Zink. Absorbiert überschüssigen Talg, lässt die Poren verfeinert wirken und beruhigt gerötet wirkende Haut."
         : language === 'ru'
-        ? "Очищающая маска с каолином и цинком. Абсорбирует избыток кожного сала, сужает поры и успокаивает воспаленную кожу."
-        : "Очищувальна маска з каоліном та цинком. Абсорбує надлишок шкірного сала, звужує пори та заспокоює запалену шкіру.",
+        ? "Очищающая маска с каолином и цинком. Абсорбирует избыток кожного сала, визуально сужает поры и успокаивает кожу, склонную к покраснениям."
+        : "Очищувальна маска з каоліном та цинком. Абсорбує надлишок шкірного сала, візуально звужує пори та заспокоює шкіру, схильну до почервонінь.",
       image: "/Renew/renew-dermo-control-produkt-3.png",
       hoverImage: "/Renew/renew-dermo-control-produkt-3-detail.jpeg",
       variants: [{ volume: "70ml" }]
@@ -54,10 +54,10 @@ const ProblemSkin = () => {
       name: language === 'de' ? "Dermo Control Lotion" : language === 'ru' ? "Лосьон Дермо Контроль" : "Лосьйон Дермо Контроль",
       line: "Dermo Control",
       description: language === 'de'
-        ? "Ausgleichende Lotion mit BHA. Klärt die Haut, reguliert die Talgproduktion und beugt Unreinheiten vor. Täglich nach der Reinigung anwenden."
+        ? "Ausgleichende Lotion mit BHA für ölige und Mischhaut. Hilft, überschüssigen Glanz zu reduzieren, und sorgt bei regelmäßiger Anwendung für ein reiner wirkendes Hautbild. Täglich nach der Reinigung anwenden."
         : language === 'ru'
-        ? "Балансирующий лосьон с BHA. Очищает кожу, регулирует выработку себума и предотвращает высыпания. Применять ежедневно после очищения."
-        : "Балансувальний лосьйон з BHA. Очищує шкіру, регулює вироблення себуму та запобігає висипанням. Застосовувати щоденно після очищення.",
+        ? "Балансирующий лосьон с BHA для жирной и комбинированной кожи. Помогает уменьшить жирный блеск и при регулярном применении делает кожу более чистой на вид. Применять ежедневно после очищения."
+        : "Балансувальний лосьйон з BHA для жирної та комбінованої шкіри. Допомагає зменшити жирний блиск і за регулярного застосування робить шкіру чистішою на вигляд. Застосовувати щоденно після очищення.",
       image: "/Renew/renew-dermo-control-produkt-4.png",
       hoverImage: "/Renew/renew-dermo-control-produkt-4-detail.jpeg",
       variants: [{ volume: "250ml" }]
@@ -67,10 +67,10 @@ const ProblemSkin = () => {
       name: "Balance Recovery Peeling",
       line: "Dermo Control",
       description: language === 'de'
-        ? "Sanftes Enzympeeling zur Wiederherstellung des Hautgleichgewichts. Entfernt Verhornungen und reguliert die Talgproduktion ohne zu reizen."
+        ? "Sanftes Enzympeeling für ein ausgeglichen wirkendes Hautbild. Löst schonend abgestorbene Hautschüppchen und lässt die Haut glatter und matter wirken."
         : language === 'ru'
-        ? "Мягкий энзимный пилинг для восстановления баланса кожи. Удаляет ороговевшие клетки и регулирует выработку себума без раздражения."
-        : "М'який ензимний пілінг для відновлення балансу шкіри. Видаляє зроговілі клітини та регулює вироблення себуму без подразнення.",
+        ? "Мягкий энзимный пилинг для сбалансированного вида кожи. Бережно удаляет ороговевшие частички и придает коже более гладкий и матовый вид."
+        : "М'який ензимний пілінг для збалансованого вигляду шкіри. Дбайливо видаляє зроговілі частинки та надає шкірі більш гладкого й матового вигляду.",
       image: "/Renew/renew-dermo-control-produkt-5.jpeg",
       variants: [{ volume: "70ml" }]
     },
@@ -79,10 +79,10 @@ const ProblemSkin = () => {
       name: language === 'de' ? "Feuchtigkeitscreme SPF-15" : language === 'ru' ? "Увлажняющий крем SPF-15" : "Зволожувальний крем SPF-15",
       line: "Dermo Control",
       description: language === 'de'
-        ? "Leichte Tagescreme mit Sonnenschutz für fettige Haut. Mattiert, schützt vor UV-Strahlung und spendet Feuchtigkeit ohne zu glänzen."
+        ? "Leichte Tagescreme mit Sonnenschutz (SPF 15) für fettige Haut. Mattiert, spendet Feuchtigkeit ohne zu glänzen und hilft, die Haut vor UV-Strahlung zu schützen."
         : language === 'ru'
-        ? "Легкий дневной крем с защитой от солнца для жирной кожи. Матирует, защищает от УФ-излучения и увлажняет без жирного блеска."
-        : "Легкий денний крем із захистом від сонця для жирної шкіри. Матує, захищає від УФ-випромінювання та зволожує без жирного блиску.",
+        ? "Легкий дневной крем с защитой от солнца (SPF 15) для жирной кожи. Матирует, увлажняет без жирного блеска и помогает защитить кожу от УФ-излучения."
+        : "Легкий денний крем із захистом від сонця (SPF 15) для жирної шкіри. Матує, зволожує без жирного блиску та допомагає захистити шкіру від УФ-випромінювання.",
       image: "/Renew/renew-dermo-control-produkt-6.png",
       hoverImage: "/Renew/renew-dermo-control-produkt-6-detail.jpeg",
       variants: [{ volume: "50ml" }]
@@ -105,10 +105,10 @@ const ProblemSkin = () => {
       name: "Phyto Complex",
       line: "Dermo Control",
       description: language === 'de'
-        ? "Pflanzliches Konzentrat mit Teebaumöl und Salbei. Beruhigt Entzündungen, klärt Unreinheiten und reguliert die Talgproduktion."
+        ? "Pflanzliches Konzentrat mit Teebaumöl und Salbei für zu Unreinheiten neigende Haut. Beruhigt gerötet wirkende Haut und sorgt für ein klarer und matter wirkendes Hautbild."
         : language === 'ru'
-        ? "Растительный концентрат с маслом чайного дерева и шалфеем. Успокаивает воспаления, очищает несовершенства и регулирует выработку себума."
-        : "Рослинний концентрат з олією чайного дерева та шавлією. Заспокоює запалення, очищує недосконалості та регулює вироблення себуму.",
+        ? "Растительный концентрат с маслом чайного дерева и шалфеем для кожи, склонной к несовершенствам. Успокаивает кожу, склонную к покраснениям, и делает ее более чистой и матовой на вид."
+        : "Рослинний концентрат з олією чайного дерева та шавлією для шкіри, схильної до недосконалостей. Заспокоює шкіру, схильну до почервонінь, і робить її чистішою та матовішою на вигляд.",
       image: "/Renew/renew-dermo-control-produkt-8.jpeg",
       variants: [{ volume: "30ml" }]
     },
@@ -117,10 +117,10 @@ const ProblemSkin = () => {
       name: "Drying Treatment",
       line: "Dermo Control",
       description: language === 'de'
-        ? "Lokale SOS-Behandlung zum Austrocknen von Unreinheiten. Punktgenau auf Pickel auftragen für schnelle Reduzierung von Rötungen und Schwellungen."
+        ? "Lokale SOS-Pflege mit austrocknendem Effekt für einzelne Unreinheiten. Punktgenau auftragen – kann Rötungen sichtbar mildern und Unreinheiten weniger auffällig wirken lassen."
         : language === 'ru'
-        ? "Локальное SOS-средство для подсушивания воспалений. Точечно наносить на прыщи для быстрого уменьшения покраснений и отечности."
-        : "Локальний SOS-засіб для підсушування запалень. Точково наносити на прищі для швидкого зменшення почервонінь та набряклості.",
+        ? "Локальное SOS-средство с подсушивающим эффектом для отдельных несовершенств. Наносить точечно – может визуально уменьшить покраснения и сделать несовершенства менее заметными."
+        : "Локальний SOS-засіб з підсушувальним ефектом для окремих недосконалостей. Наносити точково – може візуально зменшити почервоніння та зробити недосконалості менш помітними.",
       image: "/Renew/renew-dermo-control-produkt-9.jpeg",
       variants: [{ volume: "30ml" }]
     },
@@ -130,10 +130,10 @@ const ProblemSkin = () => {
       name: "Deep Lathering Abstergent",
       line: "Propioguard",
       description: language === 'de'
-        ? "Tiefenreinigender Schaum mit Propolis und Zink. Bekämpft Akne-Bakterien, beruhigt die Haut und verhindert neue Entzündungen."
+        ? "Tiefenreinigender Schaum mit Propolis und Zink für zu Unreinheiten neigende Haut. Reinigt die Poren gründlich, beruhigt die Haut und sorgt bei regelmäßiger Anwendung für ein reiner wirkendes Hautbild."
         : language === 'ru'
-        ? "Глубоко очищающая пена с прополисом и цинком. Борется с бактериями акне, успокаивает кожу и предотвращает новые воспаления."
-        : "Глибоко очищувальна піна з прополісом та цинком. Бореться з бактеріями акне, заспокоює шкіру та запобігає новим запаленням.",
+        ? "Глубоко очищающая пена с прополисом и цинком для кожи, склонной к несовершенствам. Тщательно очищает поры, успокаивает кожу и при регулярном применении делает ее более чистой на вид."
+        : "Глибоко очищувальна піна з прополісом та цинком для шкіри, схильної до недосконалостей. Ретельно очищує пори, заспокоює шкіру та за регулярного застосування робить її чистішою на вигляд.",
       image: "/Renew/renew-problemhaut-produkt-10.png",
       variants: [{ volume: "200ml" }]
     },
@@ -142,10 +142,10 @@ const ProblemSkin = () => {
       name: "Make-Up Treatment Cream",
       line: "Propioguard",
       description: language === 'de'
-        ? "Getönte Behandlungscreme mit antibakterieller Wirkung. Kaschiert Unreinheiten, pflegt und behandelt problematische Haut gleichzeitig."
+        ? "Getönte Pflegecreme für zu Unreinheiten neigende Haut. Kaschiert Unreinheiten optisch und pflegt die Haut gleichzeitig mit einem ebenmäßig wirkenden Finish."
         : language === 'ru'
-        ? "Тонирующий лечебный крем с антибактериальным действием. Маскирует несовершенства, ухаживает и лечит проблемную кожу одновременно."
-        : "Тонувальний лікувальний крем з антибактеріальною дією. Маскує недосконалості, доглядає та лікує проблемну шкіру одночасно.",
+        ? "Тонирующий ухаживающий крем для кожи, склонной к несовершенствам. Визуально маскирует несовершенства и одновременно ухаживает за кожей, придавая ей ровный вид."
+        : "Тонувальний доглядовий крем для шкіри, схильної до недосконалостей. Візуально маскує недосконалості та водночас доглядає за шкірою, надаючи їй рівного вигляду.",
       image: "/Renew/renew-problemhaut-produkt-11.webp",
       variants: [{ volume: "50ml" }]
     },
@@ -154,10 +154,10 @@ const ProblemSkin = () => {
       name: "Complex Peel Solution",
       line: "Propioguard",
       description: language === 'de'
-        ? "Komplexes Peeling mit Mandel- und Salicylsäure. Öffnet verstopfte Poren, bekämpft Akne und verhindert neue Unreinheiten."
+        ? "Komplexes Peeling mit Mandel- und Salicylsäure für zu Unreinheiten neigende Haut. Reinigt die Poren gründlich, löst abgestorbene Hautschüppchen und sorgt für ein reiner wirkendes Hautbild."
         : language === 'ru'
-        ? "Комплексный пилинг с миндальной и салициловой кислотами. Открывает закупоренные поры, борется с акне и предотвращает новые высыпания."
-        : "Комплексний пілінг з мигдальною та саліциловою кислотами. Відкриває закупорені пори, бореться з акне та запобігає новим висипанням.",
+        ? "Комплексный пилинг с миндальной и салициловой кислотами для кожи, склонной к несовершенствам. Тщательно очищает поры, отшелушивает ороговевшие частички и делает кожу более чистой на вид."
+        : "Комплексний пілінг з мигдальною та саліциловою кислотами для шкіри, схильної до недосконалостей. Ретельно очищує пори, відлущує зроговілі частинки та робить шкіру чистішою на вигляд.",
       image: "/Renew/renew-problemhaut-produkt-12.png",
       variants: [{ volume: "70ml" }]
     },
@@ -166,10 +166,10 @@ const ProblemSkin = () => {
       name: "Sunscreen Triple Active Day Cream",
       line: "Propioguard",
       description: language === 'de'
-        ? "Dreifach aktive Tagescreme mit SPF. Schützt vor UV-Strahlung, mattiert fettige Haut und behandelt Akne gleichzeitig."
+        ? "Dreifach aktive Tagescreme mit SPF für ölige, zu Unreinheiten neigende Haut. Hilft, die Haut vor UV-Strahlung zu schützen, mattiert und pflegt in einem Produkt."
         : language === 'ru'
-        ? "Тройной активный дневной крем с SPF. Защищает от УФ-излучения, матирует жирную кожу и лечит акне одновременно."
-        : "Потрійний активний денний крем з SPF. Захищає від УФ-випромінювання, матує жирну шкіру та лікує акне одночасно.",
+        ? "Тройной активный дневной крем с SPF для жирной кожи, склонной к несовершенствам. Помогает защитить кожу от УФ-излучения, матирует и ухаживает в одном средстве."
+        : "Потрійний активний денний крем з SPF для жирної шкіри, схильної до недосконалостей. Допомагає захистити шкіру від УФ-випромінювання, матує та доглядає в одному засобі.",
       image: "/Renew/renew-problemhaut-produkt-13.png",
       hoverImage: "/Renew/renew-problemhaut-produkt-13-detail.jpeg",
       variants: [{ volume: "50ml" }]
@@ -179,10 +179,10 @@ const ProblemSkin = () => {
       name: language === 'de' ? "Beruhigende Kohlemaske" : language === 'ru' ? "Успокаивающая угольная маска" : "Заспокійлива вугільна маска",
       line: "Propioguard",
       description: language === 'de'
-        ? "Tiefenreinigende Maske mit Aktivkohle. Entgiftet die Haut, absorbiert Unreinheiten und beruhigt Entzündungen."
+        ? "Tiefenreinigende Maske mit Aktivkohle. Reinigt die Poren gründlich, absorbiert überschüssigen Talg und Schmutz und beruhigt gerötet wirkende Haut."
         : language === 'ru'
-        ? "Глубоко очищающая маска с активированным углем. Детоксифицирует кожу, абсорбирует загрязнения и успокаивает воспаления."
-        : "Глибоко очищувальна маска з активованим вугіллям. Детоксифікує шкіру, абсорбує забруднення та заспокоює запалення.",
+        ? "Глубоко очищающая маска с активированным углем. Тщательно очищает поры, абсорбирует избыток себума и загрязнения и успокаивает кожу, склонную к покраснениям."
+        : "Глибоко очищувальна маска з активованим вугіллям. Ретельно очищує пори, абсорбує надлишок себуму та забруднення і заспокоює шкіру, схильну до почервонінь.",
       image: "/Renew/renew-problemhaut-produkt-14.png",
       hoverImage: "/Renew/renew-problemhaut-produkt-14-detail.jpeg",
       variants: [{ volume: "70ml" }]
@@ -192,10 +192,10 @@ const ProblemSkin = () => {
       name: "Multifunctional Accelerative Cream",
       line: "Propioguard",
       description: language === 'de'
-        ? "Multifunktionale Creme zur Beschleunigung der Hautregeneration. Verhindert Narbenbildung und beschleunigt die Heilung von Akne-Läsionen."
+        ? "Multifunktionale Intensivpflege für beanspruchte, zu Unreinheiten neigende Haut. Pflegt die Hautbarriere und lässt das Hautbild bei regelmäßiger Anwendung ebenmäßiger und glatter wirken."
         : language === 'ru'
-        ? "Мультифункциональный крем для ускорения регенерации кожи. Предотвращает образование рубцов и ускоряет заживление акне."
-        : "Мультифункціональний крем для прискорення регенерації шкіри. Запобігає утворенню рубців та прискорює загоєння акне.",
+        ? "Мультифункциональный интенсивный уход для ослабленной кожи, склонной к несовершенствам. Ухаживает за защитным барьером кожи и при регулярном применении делает ее более ровной и гладкой на вид."
+        : "Мультифункціональний інтенсивний догляд для ослабленої шкіри, схильної до недосконалостей. Доглядає за захисним бар'єром шкіри та за регулярного застосування робить її рівнішою й гладшою на вигляд.",
       image: "/Renew/renew-problemhaut-produkt-15.png",
       hoverImage: "/Renew/renew-problemhaut-produkt-15-detail.jpeg",
       variants: [{ volume: "50ml" }]
@@ -224,14 +224,14 @@ const ProblemSkin = () => {
               ← {language === 'de' ? "Zurück zum Shop" : language === 'ru' ? "Назад в магазин" : "Назад до магазину"}
             </Link>
             <h1 className="text-4xl md:text-5xl font-heading font-semibold text-brand-espresso mb-4">
-              {language === 'de' ? "Problemhaut & Akne" : language === 'ru' ? "Проблемная кожа и акне" : "Проблемна шкіра та акне"}
+              {language === 'de' ? "Problemhaut & Unreinheiten" : language === 'ru' ? "Проблемная кожа и несовершенства" : "Проблемна шкіра та недосконалості"}
             </h1>
             <p className="text-lg text-brand-coffee/80 max-w-3xl mx-auto leading-relaxed">
               {language === 'de'
-                ? "Zwei spezialisierte Linien für fettige und problematische Haut: Dermo Control reguliert die Talgproduktion und mattiert, Propioguard bekämpft aktiv Akne und Entzündungen. Mit antibakteriellen Wirkstoffen, Salicylsäure und beruhigenden Pflanzenextrakten."
+                ? "Zwei spezialisierte Linien für ölige und zu Unreinheiten neigende Haut: Dermo Control mattiert und sorgt für ein ausgeglichen wirkendes Hautbild, Propioguard reinigt die Poren gründlich und pflegt zu Unreinheiten neigende Haut intensiv. Mit Salicylsäure, Zink, Propolis und beruhigenden Pflanzenextrakten."
                 : language === 'ru'
-                ? "Две специализированные линии для жирной и проблемной кожи: Dermo Control регулирует выработку себума и матирует, Propioguard активно борется с акне и воспалениями. С антибактериальными компонентами, салициловой кислотой и успокаивающими растительными экстрактами."
-                : "Дві спеціалізовані лінії для жирної та проблемної шкіри: Dermo Control регулює вироблення себуму та матує, Propioguard активно бореться з акне та запаленнями. З антибактеріальними компонентами, саліциловою кислотою та заспокійливими рослинними екстрактами."}
+                ? "Две специализированные линии для жирной кожи, склонной к несовершенствам: Dermo Control матирует и выравнивает внешний вид кожи, Propioguard тщательно очищает поры и интенсивно ухаживает за кожей, склонной к несовершенствам. С салициловой кислотой, цинком, прополисом и успокаивающими растительными экстрактами."
+                : "Дві спеціалізовані лінії для жирної шкіри, схильної до недосконалостей: Dermo Control матує та вирівнює вигляд шкіри, Propioguard ретельно очищує пори та інтенсивно доглядає за шкірою, схильною до недосконалостей. Із саліциловою кислотою, цинком, прополісом та заспокійливими рослинними екстрактами."}
             </p>
           </div>
 

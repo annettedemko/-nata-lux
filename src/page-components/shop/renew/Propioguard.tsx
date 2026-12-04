@@ -15,10 +15,10 @@ const Propioguard = () => {
       id: "deep-lathering-abstergent",
       name: "Deep Lathering Abstergent",
       description: language === 'de'
-        ? "Tiefenreinigender Schaum mit Propolis und Zink. Bekämpft Akne-Bakterien, beruhigt die Haut und verhindert neue Entzündungen."
+        ? "Tiefenreinigender Schaum mit Propolis und Zink für zu Unreinheiten neigende Haut. Reinigt die Poren gründlich, beruhigt die Haut und sorgt bei regelmäßiger Anwendung für ein reiner wirkendes Hautbild."
         : language === 'ru'
-        ? "Глубоко очищающая пена с прополисом и цинком. Борется с бактериями акне, успокаивает кожу и предотвращает новые воспаления."
-        : "Глибоко очищувальна піна з прополісом та цинком. Бореться з бактеріями акне, заспокоює шкіру та запобігає новим запаленням.",
+        ? "Глубоко очищающая пена с прополисом и цинком для кожи, склонной к несовершенствам. Тщательно очищает поры, успокаивает кожу и при регулярном применении делает ее более чистой на вид."
+        : "Глибоко очищувальна піна з прополісом та цинком для шкіри, схильної до недосконалостей. Ретельно очищує пори, заспокоює шкіру та за регулярного застосування робить її чистішою на вигляд.",
       image: "/Renew/renew-problemhaut-produkt-10.png",
       variants: [{ volume: "250ml" }]
     },
@@ -26,10 +26,10 @@ const Propioguard = () => {
       id: "make-up-treatment-cream",
       name: "Make-Up Treatment Cream",
       description: language === 'de'
-        ? "Getönte Behandlungscreme mit antibakterieller Wirkung. Kaschiert Unreinheiten, pflegt und behandelt problematische Haut gleichzeitig."
+        ? "Getönte Pflegecreme für zu Unreinheiten neigende Haut. Kaschiert Unreinheiten optisch und pflegt die Haut gleichzeitig mit einem ebenmäßig wirkenden Finish."
         : language === 'ru'
-        ? "Тонирующий лечебный крем с антибактериальным действием. Маскирует несовершенства, ухаживает и лечит проблемную кожу одновременно."
-        : "Тонувальний лікувальний крем з антибактеріальною дією. Маскує недосконалості, доглядає та лікує проблемну шкіру одночасно.",
+        ? "Тонирующий ухаживающий крем для кожи, склонной к несовершенствам. Визуально маскирует несовершенства и одновременно ухаживает за кожей, придавая ей ровный вид."
+        : "Тонувальний доглядовий крем для шкіри, схильної до недосконалостей. Візуально маскує недосконалості та водночас доглядає за шкірою, надаючи їй рівного вигляду.",
       image: "/Renew/renew-problemhaut-produkt-11.webp",
       variants: [{ volume: "50ml" }]
     },
@@ -37,10 +37,10 @@ const Propioguard = () => {
       id: "complex-peel-solution",
       name: "Complex Peel Solution",
       description: language === 'de'
-        ? "Komplexes Peeling mit Mandel- und Salicylsäure. Öffnet verstopfte Poren, bekämpft Akne und verhindert neue Unreinheiten."
+        ? "Komplexes Peeling mit Mandel- und Salicylsäure für zu Unreinheiten neigende Haut. Reinigt die Poren gründlich, löst abgestorbene Hautschüppchen und sorgt für ein reiner wirkendes Hautbild."
         : language === 'ru'
-        ? "Комплексный пилинг с миндальной и салициловой кислотами. Открывает закупоренные поры, борется с акне и предотвращает новые высыпания."
-        : "Комплексний пілінг з мигдальною та саліциловою кислотами. Відкриває закупорені пори, бореться з акне та запобігає новим висипанням.",
+        ? "Комплексный пилинг с миндальной и салициловой кислотами для кожи, склонной к несовершенствам. Тщательно очищает поры, отшелушивает ороговевшие частички и делает кожу более чистой на вид."
+        : "Комплексний пілінг з мигдальною та саліциловою кислотами для шкіри, схильної до недосконалостей. Ретельно очищує пори, відлущує зроговілі частинки та робить шкіру чистішою на вигляд.",
       image: "/Renew/renew-problemhaut-produkt-12.png",
       variants: [{ volume: "250ml" }]
     },
@@ -48,10 +48,10 @@ const Propioguard = () => {
       id: "sunscreen-triple-active",
       name: "Sunscreen Triple Active Day Cream",
       description: language === 'de'
-        ? "Dreifach aktive Tagescreme mit SPF. Schützt vor UV-Strahlung, mattiert fettige Haut und behandelt Akne gleichzeitig."
+        ? "Dreifach aktive Tagescreme mit SPF für ölige, zu Unreinheiten neigende Haut. Hilft, die Haut vor UV-Strahlung zu schützen, mattiert und pflegt in einem Produkt."
         : language === 'ru'
-        ? "Тройной активный дневной крем с SPF. Защищает от УФ-излучения, матирует жирную кожу и лечит акне одновременно."
-        : "Потрійний активний денний крем з SPF. Захищає від УФ-випромінювання, матує жирну шкіру та лікує акне одночасно.",
+        ? "Тройной активный дневной крем с SPF для жирной кожи, склонной к несовершенствам. Помогает защитить кожу от УФ-излучения, матирует и ухаживает в одном средстве."
+        : "Потрійний активний денний крем з SPF для жирної шкіри, схильної до недосконалостей. Допомагає захистити шкіру від УФ-випромінювання, матує та доглядає в одному засобі.",
       image: "/Renew/renew-problemhaut-produkt-13.png",
       hoverImage: "/Renew/renew-problemhaut-produkt-13-detail.jpeg",
       variants: [{ volume: "50ml" }]
@@ -60,10 +60,10 @@ const Propioguard = () => {
       id: "charcoal-soothing-mask",
       name: language === 'de' ? "Beruhigende Kohlemaske" : language === 'ru' ? "Успокаивающая угольная маска" : "Заспокійлива вугільна маска",
       description: language === 'de'
-        ? "Tiefenreinigende Maske mit Aktivkohle. Entgiftet die Haut, absorbiert Unreinheiten und beruhigt Entzündungen."
+        ? "Tiefenreinigende Maske mit Aktivkohle. Reinigt die Poren gründlich, absorbiert überschüssigen Talg und Schmutz und beruhigt gerötet wirkende Haut."
         : language === 'ru'
-        ? "Глубоко очищающая маска с активированным углем. Детоксифицирует кожу, абсорбирует загрязнения и успокаивает воспаления."
-        : "Глибоко очищувальна маска з активованим вугіллям. Детоксифікує шкіру, абсорбує забруднення та заспокоює запалення.",
+        ? "Глубоко очищающая маска с активированным углем. Тщательно очищает поры, абсорбирует избыток себума и загрязнения и успокаивает кожу, склонную к покраснениям."
+        : "Глибоко очищувальна маска з активованим вугіллям. Ретельно очищує пори, абсорбує надлишок себуму та забруднення і заспокоює шкіру, схильну до почервонінь.",
       image: "/Renew/renew-problemhaut-produkt-14.png",
       hoverImage: "/Renew/renew-problemhaut-produkt-14-detail.jpeg",
       variants: [{ volume: "70ml" }]
@@ -72,10 +72,10 @@ const Propioguard = () => {
       id: "multifunctional-accelerative-cream",
       name: "Multifunctional Accelerative Cream",
       description: language === 'de'
-        ? "Multifunktionale Creme zur Beschleunigung der Hautregeneration. Verhindert Narbenbildung und beschleunigt die Heilung von Akne-Läsionen."
+        ? "Multifunktionale Intensivpflege für beanspruchte, zu Unreinheiten neigende Haut. Pflegt die Hautbarriere und lässt das Hautbild bei regelmäßiger Anwendung ebenmäßiger und glatter wirken."
         : language === 'ru'
-        ? "Мультифункциональный крем для ускорения регенерации кожи. Предотвращает образование рубцов и ускоряет заживление акне."
-        : "Мультифункціональний крем для прискорення регенерації шкіри. Запобігає утворенню рубців та прискорює загоєння акне.",
+        ? "Мультифункциональный интенсивный уход для ослабленной кожи, склонной к несовершенствам. Ухаживает за защитным барьером кожи и при регулярном применении делает ее более ровной и гладкой на вид."
+        : "Мультифункціональний інтенсивний догляд для ослабленої шкіри, схильної до недосконалостей. Доглядає за захисним бар'єром шкіри та за регулярного застосування робить її рівнішою й гладшою на вигляд.",
       image: "/Renew/renew-problemhaut-produkt-15.png",
       hoverImage: "/Renew/renew-problemhaut-produkt-15-detail.jpeg",
       variants: [
@@ -111,10 +111,10 @@ const Propioguard = () => {
             </h1>
             <p className="text-lg text-brand-coffee/80 max-w-3xl mx-auto leading-relaxed">
               {language === 'de'
-                ? "Professionelle Linie zur aktiven Bekämpfung von Akne und Entzündungen. Mit Propolis, Zink und antibakteriellen Wirkstoffen. Verhindert Narbenbildung und beschleunigt die Hautregeneration."
+                ? "Professionelle Pflegelinie für zu Unreinheiten neigende Haut. Mit Propolis, Zink und Salicylsäure. Reinigt die Poren gründlich, beruhigt gerötet wirkende Haut und sorgt für ein klarer wirkendes Hautbild."
                 : language === 'ru'
-                ? "Профессиональная линия для активной борьбы с акне и воспалениями. С прополисом, цинком и антибактериальными компонентами. Предотвращает образование рубцов и ускоряет регенерацию кожи."
-                : "Професійна лінія для активної боротьби з акне та запаленнями. З прополісом, цинком та антибактеріальними компонентами. Запобігає утворенню рубців та прискорює регенерацію шкіри."}
+                ? "Профессиональная линия ухода за кожей, склонной к несовершенствам. С прополисом, цинком и салициловой кислотой. Тщательно очищает поры, успокаивает кожу, склонную к покраснениям, и делает ее более чистой на вид."
+                : "Професійна лінія догляду за шкірою, схильною до недосконалостей. З прополісом, цинком та саліциловою кислотою. Ретельно очищує пори, заспокоює шкіру, схильну до почервонінь, і робить її чистішою на вигляд."}
             </p>
           </div>
 

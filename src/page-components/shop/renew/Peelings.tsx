@@ -27,10 +27,10 @@ const Peelings = () => {
       id: "azelaic-acid-peeling",
       name: "Azelaic Acid Peeling",
       description: language === 'de'
-        ? "Peeling mit 15% Azelainsäure. Wirksam gegen Pigmentierung, Akne und Rosazea. Antibakteriell und entzündungshemmend, verfeinert die Hautstruktur."
+        ? "Peeling mit 15% Azelainsäure für zu Unreinheiten neigende Haut und einen ungleichmäßig wirkenden Teint. Beruhigt gerötet wirkende Haut, verfeinert die Hautstruktur und sorgt für ein ebenmäßiger wirkendes Hautbild."
         : language === 'ru'
-        ? "Пилинг с 15% азелаиновой кислотой. Эффективен против пигментации, акне и розацеа. Антибактериальный и противовоспалительный, улучшает текстуру кожи."
-        : "Пілінг з 15% азелаїновою кислотою. Ефективний проти пігментації, акне та розацеа. Антибактеріальний та протизапальний, покращує текстуру шкіри.",
+        ? "Пилинг с 15% азелаиновой кислотой для кожи, склонной к несовершенствам, и неровного тона. Успокаивает кожу, склонную к покраснениям, улучшает текстуру и делает тон кожи более ровным на вид."
+        : "Пілінг з 15% азелаїновою кислотою для шкіри, схильної до недосконалостей, та нерівного тону. Заспокоює шкіру, схильну до почервонінь, покращує текстуру та робить тон шкіри рівнішим на вигляд.",
       image: "/Renew/renew-peeling-produkt-2.jpeg",
       variants: [{ volume: "150ml" }]
     },
@@ -38,10 +38,10 @@ const Peelings = () => {
       id: "aha-bha-peeling",
       name: "AHA & BHA Peeling",
       description: language === 'de'
-        ? "Kombiniertes Säurepeeling mit Glykolsäure und Salicylsäure. Tiefe Hauterneuerung, Porenreinigung und Verfeinerung der Hautstruktur in einem Produkt."
+        ? "Kombiniertes Säurepeeling mit Glykolsäure und Salicylsäure. Gründliche Exfoliation, Porenreinigung und eine feiner wirkende Hautstruktur in einem Produkt."
         : language === 'ru'
-        ? "Комбинированный кислотный пилинг с гликолевой и салициловой кислотами. Глубокое обновление кожи, очищение пор и улучшение текстуры в одном продукте."
-        : "Комбінований кислотний пілінг з гліколевою та саліциловою кислотами. Глибоке оновлення шкіри, очищення пор та покращення текстури в одному продукті.",
+        ? "Комбинированный кислотный пилинг с гликолевой и салициловой кислотами. Интенсивное отшелушивание, очищение пор и более гладкая на вид текстура кожи в одном продукте."
+        : "Комбінований кислотний пілінг з гліколевою та саліциловою кислотами. Інтенсивне відлущення, очищення пор і більш гладка на вигляд текстура шкіри в одному продукті.",
       image: "/Renew/renew-peeling-produkt-3.jpeg",
       variants: [{ volume: "250ml" }]
     },
@@ -64,10 +64,10 @@ const Peelings = () => {
       id: "aha-refreshing-exfoliator",
       name: "AHA Refreshing Exfoliator",
       description: language === 'de'
-        ? "Erfrischendes AHA-Peeling für die tägliche Anwendung. Milde Konzentration für kontinuierliche Hauterneuerung ohne Irritation."
+        ? "Erfrischendes AHA-Peeling für die tägliche Anwendung. Milde Konzentration für eine schonende, regelmäßige Erneuerung der Hautoberfläche."
         : language === 'ru'
-        ? "Освежающий AHA-эксфолиант для ежедневного применения. Мягкая концентрация для постоянного обновления кожи без раздражения."
-        : "Освіжальний AHA-ексфоліант для щоденного застосування. М'яка концентрація для постійного оновлення шкіри без подразнення.",
+        ? "Освежающий AHA-эксфолиант для ежедневного применения. Мягкая концентрация для бережного регулярного обновления поверхности кожи."
+        : "Освіжальний AHA-ексфоліант для щоденного застосування. М'яка концентрація для дбайливого регулярного оновлення поверхні шкіри.",
       image: "/Renew/renew-peeling-produkt-5.jpeg",
       hoverImage: "/Renew/renew-peeling-produkt-5-detail.jpeg",
       variants: [
@@ -79,10 +79,10 @@ const Peelings = () => {
       id: "intensive-repair-peel",
       name: "Intensive Repair Peel",
       description: language === 'de'
-        ? "Intensives Reparatur-Peeling für beschädigte und sonnengeschädigte Haut. Regeneriert, glättet Narben und verbessert den Gesamtteint."
+        ? "Intensives Peeling für beanspruchte, sonnengestresste Haut. Glättet die Hautoberfläche, lässt Unebenheiten weniger sichtbar wirken und sorgt für einen ebenmäßiger wirkenden Teint."
         : language === 'ru'
-        ? "Интенсивный восстанавливающий пилинг для поврежденной и фотоповрежденной кожи. Регенерирует, разглаживает рубцы и улучшает общий тон."
-        : "Інтенсивний відновлювальний пілінг для пошкодженої та фотопошкодженої шкіри. Регенерує, розгладжує рубці та покращує загальний тон.",
+        ? "Интенсивный пилинг для ослабленной кожи, подвергавшейся воздействию солнца. Разглаживает поверхность кожи, делает неровности менее заметными и придает цвету лица более ровный вид."
+        : "Інтенсивний пілінг для ослабленої шкіри, що зазнала впливу сонця. Розгладжує поверхню шкіри, робить нерівності менш помітними та надає кольору обличчя рівнішого вигляду.",
       image: "/Renew/renew-peeling-produkt-6.jpeg",
       variants: [{ volume: "30ml" }]
     },
@@ -105,10 +105,10 @@ const Peelings = () => {
       id: "pro-glow-foaming-peeling",
       name: "Pro Glow Foaming Peeling",
       description: language === 'de'
-        ? "Schäumendes Peeling für professionellen Glow. Sofortige Ausstrahlung durch Kombination von Säuren und Sauerstoff-Technologie."
+        ? "Schäumendes Peeling für professionellen Glow. Für einen frisch und strahlend wirkenden Teint durch die Kombination von Säuren und Sauerstoff-Technologie."
         : language === 'ru'
-        ? "Пенящийся пилинг для профессионального сияния. Мгновенный эффект благодаря комбинации кислот и кислородной технологии."
-        : "Пінистий пілінг для професійного сяйва. Миттєвий ефект завдяки комбінації кислот та кисневої технології.",
+        ? "Пенящийся пилинг для профессионального сияния. Придает коже свежий, сияющий вид благодаря комбинации кислот и кислородной технологии."
+        : "Пінистий пілінг для професійного сяйва. Надає шкірі свіжого, сяючого вигляду завдяки комбінації кислот та кисневої технології.",
       image: "/Renew/renew-peeling-produkt-8.webp",
       variants: [{ volume: "150ml" }]
     },
@@ -116,10 +116,10 @@ const Peelings = () => {
       id: "bioenzyme-therapy",
       name: "Bioenzyme Therapy",
       description: language === 'de'
-        ? "Bioenzym-Therapie mit Probiotika. Stärkt die Hautbarriere, erneuert sanft und fördert ein gesundes Hautmikrobiom."
+        ? "Bioenzym-Peeling-Pflege mit Probiotika. Pflegt die Hautbarriere, löst sanft abgestorbene Hautschüppchen und sorgt für ein ausgeglichen wirkendes Hautbild."
         : language === 'ru'
-        ? "Биоэнзимная терапия с пробиотиками. Укрепляет кожный барьер, мягко обновляет и способствует здоровому микробиому кожи."
-        : "Біоензимна терапія з пробіотиками. Зміцнює шкірний бар'єр, м'яко оновлює та сприяє здоровому мікробіому шкіри.",
+        ? "Биоэнзимный пилинг-уход с пробиотиками. Ухаживает за кожным барьером, мягко отшелушивает ороговевшие частички и придает коже сбалансированный вид."
+        : "Біоензимний пілінг-догляд із пробіотиками. Доглядає за шкірним бар'єром, м'яко відлущує зроговілі частинки та надає шкірі збалансованого вигляду.",
       image: "/Renew/renew-peeling-produkt-9.webp",
       variants: [{ volume: "70ml" }]
     },
@@ -127,10 +127,10 @@ const Peelings = () => {
       id: "redness-gentle-peel",
       name: "Redness Gentle Peel",
       description: language === 'de'
-        ? "Sanftes Peeling speziell für empfindliche Haut mit Rötungen und Couperose. Enthält beruhigende Wirkstoffe und milde Fruchtsäuren für schonende Hauterneuerung."
+        ? "Sanftes Peeling speziell für empfindliche, zu Rötungen neigende Haut. Enthält beruhigende Wirkstoffe und milde Fruchtsäuren für eine schonende Erneuerung der Hautoberfläche."
         : language === 'ru'
-        ? "Мягкий пилинг специально для чувствительной кожи с покраснениями и куперозом. Содержит успокаивающие компоненты и мягкие фруктовые кислоты для бережного обновления кожи."
-        : "М'який пілінг спеціально для чутливої шкіри з почервоніннями та куперозом. Містить заспокійливі компоненти та м'які фруктові кислоти для дбайливого оновлення шкіри.",
+        ? "Мягкий пилинг специально для чувствительной кожи, склонной к покраснениям. Содержит успокаивающие компоненты и мягкие фруктовые кислоты для бережного обновления поверхности кожи."
+        : "М'який пілінг спеціально для чутливої шкіри, схильної до почервонінь. Містить заспокійливі компоненти та м'які фруктові кислоти для дбайливого оновлення поверхні шкіри.",
       image: "/Renew/renew-peeling-produkt-10.jpg",
       variants: [{ volume: "50ml" }]
     }
@@ -162,10 +162,10 @@ const Peelings = () => {
             </h1>
             <p className="text-lg text-brand-coffee/80 max-w-3xl mx-auto leading-relaxed">
               {language === 'de'
-                ? "Professionelle Peelings für alle Hautbedürfnisse: von sanften Enzympeelings für empfindliche Haut bis zu intensiven Säurepeelings für tiefe Hauterneuerung. Mit AHA, BHA, Azelainsäure und Bioenzym-Technologie für strahlende, erneuerte Haut."
+                ? "Professionelle Peelings für alle Hautbedürfnisse: von sanften Enzympeelings für empfindliche Haut bis zu intensiven Säurepeelings für eine gründliche Exfoliation. Mit AHA, BHA, Azelainsäure und Bioenzym-Technologie für eine strahlend frisch wirkende Haut."
                 : language === 'ru'
-                ? "Профессиональные пилинги для всех потребностей кожи: от мягких энзимных пилингов для чувствительной кожи до интенсивных кислотных пилингов для глубокого обновления. С AHA, BHA, азелаиновой кислотой и биоэнзимной технологией для сияющей обновленной кожи."
-                : "Професійні пілінги для всіх потреб шкіри: від м'яких ензимних пілінгів для чутливої шкіри до інтенсивних кислотних пілінгів для глибокого оновлення. З AHA, BHA, азелаїновою кислотою та біоензимною технологією для сяючої оновленої шкіри."}
+                ? "Профессиональные пилинги для всех потребностей кожи: от мягких энзимных пилингов для чувствительной кожи до интенсивных кислотных пилингов для глубокого отшелушивания. С AHA, BHA, азелаиновой кислотой и биоэнзимной технологией для сияющего, свежего вида кожи."
+                : "Професійні пілінги для всіх потреб шкіри: від м'яких ензимних пілінгів для чутливої шкіри до інтенсивних кислотних пілінгів для глибокого відлущення. З AHA, BHA, азелаїновою кислотою та біоензимною технологією для сяючого, свіжого вигляду шкіри."}
             </p>
           </div>
 

@@ -53,10 +53,10 @@ const Professional = () => {
       id: "spot-local-gel",
       name: "Spot Local Gel",
       description: language === 'de'
-        ? "Lokale Behandlung für punktuelle Anwendung"
+        ? "Pflegegel zum punktuellen Auftragen auf Unreinheiten"
         : language === 'ru'
-        ? "Локальное средство для точечного применения"
-        : "Локальний засіб для точкового застосування",
+        ? "Локальное средство для точечного нанесения на несовершенства кожи"
+        : "Локальний засіб для точкового нанесення на недосконалості шкіри",
       image: "/Renew/renew-professional-spot-local-gel.jpeg",
       variants: [{ volume: "30ml" }],
       fitContain: true
@@ -65,10 +65,10 @@ const Professional = () => {
       id: "skin-recover-cream",
       name: "Skin Recover Cream",
       description: language === 'de'
-        ? "Regenerierende Creme für geschädigte Haut"
+        ? "Intensivpflege-Creme für beanspruchte Haut"
         : language === 'ru'
-        ? "Восстанавливающий крем для поврежденной кожи"
-        : "Відновлювальний крем для пошкодженої шкіри",
+        ? "Крем интенсивного ухода для ослабленной кожи"
+        : "Крем інтенсивного догляду для ослабленої шкіри",
       image: "/Renew/renew-professional-skin-recover-cream.png",
       hoverImage: "/Renew/renew-professional-skin-recover-cream-detail.webp",
       variants: [{ volume: "100ml" }, { volume: "250ml" }],
@@ -89,10 +89,10 @@ const Professional = () => {
       id: "aloevend-gel",
       name: "Aloevend Gel",
       description: language === 'de'
-        ? "Beruhigendes Aloe Vera Gel für gereizte Haut"
+        ? "Beruhigendes Aloe-Vera-Gel für empfindliche, gereizt wirkende Haut"
         : language === 'ru'
-        ? "Успокаивающий гель с алоэ вера для раздраженной кожи"
-        : "Заспокійливий гель з алое вера для подразненої шкіри",
+        ? "Успокаивающий гель с алоэ вера для чувствительной кожи, склонной к раздражению"
+        : "Заспокійливий гель з алое вера для чутливої шкіри, схильної до подразнення",
       image: "/Renew/renew-professional-aloevend-gel.webp",
       hoverImage: "/Renew/renew-professional-aloevend-gel-detail.webp",
       variants: [{ volume: "100ml" }, { volume: "250ml" }],

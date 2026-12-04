@@ -14,9 +14,9 @@ const Aqualia = () => {
       id: "fresh-calming-foam",
       name: "Fresh Calming Skin Foam",
       description: language === 'de'
-        ? "Reinigungsschaum für jeden Hauttyp mit tiefenwirksamer Feuchtigkeitspflege. Enthält PHA-Säure Gluconolacton für sanfte Hauterneuerung ohne Reizung mit sofortigem Lifting-Effekt nach der Reinigung"
-        : language === 'ru' ? "Пенка для очищения кожи любого типа с эффектом глубокого увлажнения. Содержит РНА-кислоту глюконолактон, которая бережно восстанавливает кожу без раздражения, оказывая эффект лифтинга сразу после умывания"
-        : "Пінка для очищення шкіри будь-якого типу з ефектом глибокого зволоження. Містить РНА-кислоту глюконолактон, яка дбайливо відновлює шкіру без подразнення, забезпечуючи ефект ліфтингу одразу після вмивання",
+        ? "Reinigungsschaum für jeden Hauttyp mit Feuchtigkeitspflege. Enthält die PHA-Säure Gluconolacton für eine sanfte, hautschonende Reinigung. Nach der Reinigung fühlt sich die Haut frisch und glatt an"
+        : language === 'ru' ? "Пенка для очищения кожи любого типа с увлажняющим уходом. Содержит РНА-кислоту глюконолактон для мягкого, бережного очищения. После умывания кожа ощущается свежей и гладкой"
+        : "Пінка для очищення шкіри будь-якого типу зі зволожувальним доглядом. Містить РНА-кислоту глюконолактон для м'якого, дбайливого очищення. Після вмивання шкіра відчувається свіжою та гладкою",
       image: "/Renew/renew-aqualia-produkt-1.jpeg",
       variants: [{ volume: "220ml" }]
     },
@@ -24,9 +24,9 @@ const Aqualia = () => {
       id: "eye-lip-makeup-remover",
       name: language === 'de' ? "Augen & Lippen Make-up Entferner" : language === 'ru' ? "Средство для снятия макияжа с глаз и губ" : "Засіб для зняття макіяжу з очей та губ",
       description: language === 'de'
-        ? "Speziell entwickeltes Mittel zur Make-up-Entfernung und Hautreinigung. Reizt nicht die empfindliche Haut um die Augen und entfernt effektiv Kosmetik sowie Verschmutzungen"
-        : language === 'ru' ? "Специально разработанное средство для снятия макияжа и очищения кожи. Не раздражает чувствительную кожу вокруг глаз и эффективно удаляет косметику, а также загрязнения с поверхности кожи"
-        : "Спеціально розроблений засіб для зняття макіяжу та очищення шкіри. Не подразнює чутливу шкіру навколо очей та ефективно видаляє косметику, а також забруднення з поверхні шкіри",
+        ? "Speziell entwickeltes Mittel zur Make-up-Entfernung und Hautreinigung. Schonend zur empfindlichen Haut um die Augen, entfernt gründlich Kosmetik sowie Verschmutzungen"
+        : language === 'ru' ? "Специально разработанное средство для снятия макияжа и очищения кожи. Деликатно к чувствительной коже вокруг глаз, тщательно удаляет косметику, а также загрязнения с поверхности кожи"
+        : "Спеціально розроблений засіб для зняття макіяжу та очищення шкіри. Делікатний до чутливої шкіри навколо очей, ретельно видаляє косметику, а також забруднення з поверхні шкіри",
       image: "/Renew/renew-aqualia-produkt-2.jpeg",
       hoverImage: "/Renew/renew-aqualia-produkt-2-detail.jpeg",
       variants: [{ volume: "250ml" }, { volume: "500ml" }]
@@ -35,9 +35,9 @@ const Aqualia = () => {
       id: "pha-refining-tonic",
       name: "PHA Refining Skin Tonic",
       description: language === 'de'
-        ? "Feuchtigkeitsspendendes Tonikum mit ausgeprägter antioxidativer Wirkung für jeden Hauttyp. Enthält 5% PHA-Gluconsäure für Hauterneuerung mit strahlendem, gesundem Aussehen"
-        : language === 'ru' ? "Увлажняющий тоник с выраженным антиоксидантным действием для кожи любого типа. Содержит 5% РНА-глюконовой кислоты для обновления кожи, придавая ей сияние и здоровый вид"
-        : "Зволожувальний тонік з вираженою антиоксидантною дією для шкіри будь-якого типу. Містить 5% РНА-глюконової кислоти для оновлення шкіри, надаючи їй сяйво та здоровий вигляд",
+        ? "Feuchtigkeitsspendendes Tonikum mit Antioxidantien für jeden Hauttyp. Enthält 5% PHA-Gluconsäure für ein ebenmäßig und strahlend wirkendes Hautbild"
+        : language === 'ru' ? "Увлажняющий тоник с антиоксидантами для кожи любого типа. Содержит 5% РНА-глюконовой кислоты для более ровного и сияющего вида кожи"
+        : "Зволожувальний тонік з антиоксидантами для шкіри будь-якого типу. Містить 5% РНА-глюконової кислоти для рівнішого та сяйливого вигляду шкіри",
       image: "/Renew/renew-aqualia-produkt-3.jpeg",
       hoverImage: "/Renew/renew-aqualia-produkt-3-detail.jpeg",
       variants: [{ volume: "250ml" }, { volume: "500ml" }]
@@ -46,19 +46,19 @@ const Aqualia = () => {
       id: "soft-peeling-gel",
       name: "Soft Peeling Gel",
       description: language === 'de'
-        ? "Abrollendes Gel zur sanften Reinigung jeden Hauttyps. Einzigartige Synergie von Hyaluronsäure mit Pflanzenextrakten sättigt die Haut mit Mikroelementen und Vitaminen"
-        : language === 'ru' ? "Скатывающийся гель для мягкого очищения кожи любого типа. Уникальная синергия гиалуроновой кислоты с растительными экстрактами насыщает кожу микроэлементами и витаминами"
-        : "Скатувальний гель для м'якого очищення шкіри будь-якого типу. Унікальна синергія гіалуронової кислоти з рослинними екстрактами насичує шкіру мікроелементами та вітамінами",
+        ? "Abrollendes Gel zur sanften Reinigung jeden Hauttyps. Die Kombination aus Hyaluronsäure und Pflanzenextrakten mit Mikroelementen und Vitaminen pflegt die Haut"
+        : language === 'ru' ? "Скатывающийся гель для мягкого очищения кожи любого типа. Сочетание гиалуроновой кислоты и растительных экстрактов с микроэлементами и витаминами ухаживает за кожей"
+        : "Скатувальний гель для м'якого очищення шкіри будь-якого типу. Поєднання гіалуронової кислоти та рослинних екстрактів з мікроелементами та вітамінами доглядає за шкірою",
       image: "/Renew/renew-aqualia-produkt-4.jpeg",
       variants: [{ volume: "150ml" }]
     },
     {
       id: "skin-repair-moisturizing-mask",
-      name: language === 'de' ? "Reparierende Feuchtigkeitsmaske" : language === 'ru' ? "Восстанавливающая увлажняющая маска" : "Відновлювальна зволожувальна маска",
+      name: language === 'de' ? "Pflegende Feuchtigkeitsmaske" : language === 'ru' ? "Ухаживающая увлажняющая маска" : "Доглядова зволожувальна маска",
       description: language === 'de'
-        ? "Angenehme Gelmaske mit aktiven Komponenten zur Normalisierung physiologischer Prozesse in der Epidermis, Aufrechterhaltung des Wasserhaushalts und Hautverjüngung"
-        : language === 'ru' ? "Приятная гелевая маска с активными компонентами, нормализующими физиологические процессы в эпидермисе, поддерживающими водный баланс и способствующими омоложению кожи"
-        : "Приємна гелева маска з активними компонентами, що нормалізують фізіологічні процеси в епідермісі, підтримують водний баланс та сприяють омолодженню шкіри",
+        ? "Angenehme Gelmaske mit pflegenden Komponenten, die die Haut mit Feuchtigkeit versorgen, ihren Feuchtigkeitshaushalt unterstützen und für ein frisches, jugendlich wirkendes Aussehen sorgen"
+        : language === 'ru' ? "Приятная гелевая маска с ухаживающими компонентами, которые увлажняют кожу, помогают поддерживать её водный баланс и придают ей свежий, молодой вид"
+        : "Приємна гелева маска з доглядовими компонентами, які зволожують шкіру, допомагають підтримувати її водний баланс та надають їй свіжого, молодого вигляду",
       image: "/Renew/renew-aqualia-produkt-5.jpeg",
       hoverImage: "/Renew/renew-aqualia-produkt-5-detail.jpeg",
       variants: [{ volume: "70ml" }, { volume: "250ml" }]
@@ -67,9 +67,9 @@ const Aqualia = () => {
       id: "hydro-comfort-glow",
       name: "Hydro Comfort Glow Moisturizer",
       description: language === 'de'
-        ? "Feuchtigkeitscreme verleiht der Haut sofort Ausstrahlung und gesundes Aussehen. Erhält den Feuchtigkeitshaushalt, stellt Barriereeigenschaften wieder her, verbessert die Durchblutung. SPF 25"
-        : language === 'ru' ? "Увлажняющий крем мгновенно придает коже сияние и здоровый вид. Поддерживает баланс увлажненности, восстанавливает барьерные свойства эпидермиса, улучшает кровообращение. SPF 25"
-        : "Зволожувальний крем миттєво надає шкірі сяйво та здоровий вигляд. Підтримує баланс зволоженості, відновлює бар'єрні властивості епідермісу, покращує кровообіг. SPF 25",
+        ? "Feuchtigkeitscreme für einen frischen, strahlenden Teint. Unterstützt den Feuchtigkeitshaushalt, pflegt die Hautbarriere und verleiht ein rosiges, gesund wirkendes Aussehen. SPF 25"
+        : language === 'ru' ? "Увлажняющий крем для свежего, сияющего цвета лица. Помогает поддерживать баланс увлажненности, ухаживает за защитным барьером кожи и придает ей свежий, здоровый вид. SPF 25"
+        : "Зволожувальний крем для свіжого, сяйливого кольору обличчя. Допомагає підтримувати баланс зволоженості, доглядає за захисним бар'єром шкіри та надає їй свіжого, здорового вигляду. SPF 25",
       image: "/Renew/renew-aqualia-produkt-6.webp",
       hoverImage: "/Renew/renew-aqualia-produkt-6-detail.jpeg",
       variants: [{ volume: "50ml" }, { volume: "250ml" }],
@@ -79,9 +79,9 @@ const Aqualia = () => {
       id: "eye-contour-gel",
       name: language === 'de' ? "Augenkontur-Gel" : language === 'ru' ? "Гель для контура глаз" : "Гель для контуру очей",
       description: language === 'de'
-        ? "Gel mit leichter Textur und starker Wirkung glättet und hellt die Haut um die Augen auf. Spezieller Peptidkomplex BIO-Placenta reguliert Wachstum und Teilung der Epidermiszellen"
-        : language === 'ru' ? "Гель легкой текстуры и мощного действия разглаживает и осветляет кожу вокруг глаз. Специальный комплекс пептидов BIO-Placenta регулирует рост и деление клеток эпидермиса"
-        : "Гель легкої текстури та потужної дії розгладжує та освітлює шкіру навколо очей. Спеціальний комплекс пептидів BIO-Placenta регулює ріст та поділ клітин епідермісу",
+        ? "Gel mit leichter Textur pflegt die zarte Haut um die Augen und lässt sie glatter und frischer wirken. Mit dem speziellen Peptidkomplex BIO-Placenta"
+        : language === 'ru' ? "Гель легкой текстуры ухаживает за нежной кожей вокруг глаз, делая ее визуально более гладкой и свежей. Со специальным комплексом пептидов BIO-Placenta"
+        : "Гель легкої текстури доглядає за ніжною шкірою навколо очей, роблячи її візуально гладшою та свіжішою. Зі спеціальним комплексом пептидів BIO-Placenta",
       image: "/Renew/renew-aqualia-produkt-7.jpeg",
       hoverImage: "/Renew/renew-aqualia-produkt-7-detail.jpeg",
       variants: [{ volume: "30ml" }, { volume: "100ml" }]
@@ -90,9 +90,9 @@ const Aqualia = () => {
       id: "antistress-nourishing-cream",
       name: language === 'de' ? "Antistress Nährcreme" : language === 'ru' ? "Антистресс питательный крем" : "Антистрес поживний крем",
       description: language === 'de'
-        ? "Zarte Creme mit nährenden Eigenschaften bildet ein Schutzsystem gegen äußere Aggressionen. Babassuöl beruhigt gereizte und empfindliche Haut, AQUAXYL spendet Feuchtigkeit"
-        : language === 'ru' ? "Нежный крем с питательными свойствами формирует защитную систему для сопротивления внешней агрессии. Масло бабассу смягчает раздраженную и чувствительную кожу, AQUAXYL увлажняет"
-        : "Ніжний крем з поживними властивостями формує захисну систему для протистояння зовнішній агресії. Олія бабассу пом'якшує подразнену та чутливу шкіру, AQUAXYL зволожує",
+        ? "Zarte Creme mit nährenden Eigenschaften pflegt die Haut und hilft, sie vor äußeren Umwelteinflüssen zu schützen. Babassuöl pflegt empfindliche, gereizt wirkende Haut, AQUAXYL spendet Feuchtigkeit"
+        : language === 'ru' ? "Нежный крем с питательными свойствами ухаживает за кожей и помогает защитить ее от внешних воздействий. Масло бабассу смягчает чувствительную кожу, склонную к раздражению, AQUAXYL увлажняет"
+        : "Ніжний крем з поживними властивостями доглядає за шкірою та допомагає захистити її від зовнішніх впливів. Олія бабасу пом'якшує чутливу шкіру, схильну до подразнення, AQUAXYL зволожує",
       image: "/Renew/renew-aqualia-produkt-8.jpeg",
       hoverImage: "/Renew/renew-aqualia-produkt-8-detail.jpeg",
       variants: [{ volume: "50ml" }, { volume: "250ml" }]
@@ -125,9 +125,9 @@ const Aqualia = () => {
             </h1>
             <p className="text-lg text-brand-coffee/80 max-w-3xl mx-auto leading-relaxed">
               {language === 'de'
-                ? "Intensive Feuchtigkeitslinie für jeden Hauttyp. Mit PHA-Säuren, Hyaluronsäure und aktiven Pflanzenextrakten für tiefenwirksame Hydratation und strahlende Haut."
-                : language === 'ru' ? "Интенсивная увлажняющая линия для любого типа кожи. С РНА-кислотами, гиалуроновой кислотой и активными растительными экстрактами для глубокого увлажнения и сияния кожи."
-                : "Інтенсивна зволожувальна лінія для будь-якого типу шкіри. З РНА-кислотами, гіалуроновою кислотою та активними рослинними екстрактами для глибокого зволоження та сяйва шкіри."}
+                ? "Intensive Feuchtigkeitslinie für jeden Hauttyp. Mit PHA-Säuren, Hyaluronsäure und aktiven Pflanzenextrakten für intensive Feuchtigkeitspflege und einen strahlend wirkenden Teint."
+                : language === 'ru' ? "Интенсивная увлажняющая линия для любого типа кожи. С РНА-кислотами, гиалуроновой кислотой и активными растительными экстрактами для интенсивного увлажнения и сияющего вида кожи."
+                : "Інтенсивна зволожувальна лінія для будь-якого типу шкіри. З РНА-кислотами, гіалуроновою кислотою та активними рослинними екстрактами для інтенсивного зволоження та сяйливого вигляду шкіри."}
             </p>
           </div>
 

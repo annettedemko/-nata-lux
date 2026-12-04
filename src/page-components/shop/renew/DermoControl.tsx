@@ -14,9 +14,9 @@ const DermoControl = () => {
       id: "cleansing-gel",
       name: "Cleansing Gel",
       description: language === 'de'
-        ? "Reinigungsgel mit Salicylsäure und Teebaumöl. Entfernt überschüssigen Talg ohne auszutrocknen, reinigt die Poren und beugt Unreinheiten vor."
-        : language === 'ru' ? "Очищающий гель с салициловой кислотой и маслом чайного дерева. Удаляет избыток кожного сала не пересушивая, очищает поры и предотвращает высыпания."
-        : "Очищувальний гель із саліциловою кислотою та олією чайного дерева. Видаляє надлишок шкірного сала не пересушуючи, очищує пори та запобігає висипанням.",
+        ? "Reinigungsgel mit Salicylsäure und Teebaumöl. Entfernt überschüssigen Talg ohne auszutrocknen, reinigt die Poren gründlich und sorgt bei regelmäßiger Anwendung für ein reiner wirkendes Hautbild."
+        : language === 'ru' ? "Очищающий гель с салициловой кислотой и маслом чайного дерева. Удаляет избыток кожного сала, не пересушивая, тщательно очищает поры и при регулярном применении делает кожу более чистой на вид."
+        : "Очищувальний гель із саліциловою кислотою та олією чайного дерева. Видаляє надлишок шкірного сала, не пересушуючи, ретельно очищує пори та за регулярного застосування робить шкіру чистішою на вигляд.",
       image: "/Renew/renew-dermo-control-produkt-1.png",
       hoverImage: "/Renew/renew-dermo-control-produkt-1-detail.jpeg",
       variants: [
@@ -38,9 +38,9 @@ const DermoControl = () => {
       id: "dermo-control-mask",
       name: language === 'de' ? "Dermo Control Maske" : language === 'ru' ? "Маска Дермо Контроль" : "Маска Дермо Контроль",
       description: language === 'de'
-        ? "Reinigende Maske mit Kaolin und Zink. Absorbiert überschüssigen Talg, verfeinert die Poren und beruhigt entzündete Haut."
-        : language === 'ru' ? "Очищающая маска с каолином и цинком. Абсорбирует избыток кожного сала, сужает поры и успокаивает воспаленную кожу."
-        : "Очищувальна маска з каоліном та цинком. Абсорбує надлишок шкірного сала, звужує пори та заспокоює запалену шкіру.",
+        ? "Reinigende Maske mit Kaolin und Zink. Absorbiert überschüssigen Talg, lässt die Poren verfeinert wirken und beruhigt gerötet wirkende Haut."
+        : language === 'ru' ? "Очищающая маска с каолином и цинком. Абсорбирует избыток кожного сала, визуально сужает поры и успокаивает кожу, склонную к покраснениям."
+        : "Очищувальна маска з каоліном та цинком. Абсорбує надлишок шкірного сала, візуально звужує пори та заспокоює шкіру, схильну до почервонінь.",
       image: "/Renew/renew-dermo-control-produkt-3.png",
       hoverImage: "/Renew/renew-dermo-control-produkt-3-detail.jpeg",
       variants: [
@@ -52,9 +52,9 @@ const DermoControl = () => {
       id: "dermo-control-lotion",
       name: language === 'de' ? "Dermo Control Lotion" : language === 'ru' ? "Лосьон Дермо Контроль" : "Лосьйон Дермо Контроль",
       description: language === 'de'
-        ? "Ausgleichende Lotion mit BHA. Klärt die Haut, reguliert die Talgproduktion und beugt Unreinheiten vor. Täglich nach der Reinigung anwenden."
-        : language === 'ru' ? "Балансирующий лосьон с BHA. Очищает кожу, регулирует выработку себума и предотвращает высыпания. Применять ежедневно после очищения."
-        : "Балансувальний лосьйон з BHA. Очищує шкіру, регулює вироблення себуму та запобігає висипанням. Застосовувати щоденно після очищення.",
+        ? "Ausgleichende Lotion mit BHA für ölige und Mischhaut. Hilft, überschüssigen Glanz zu reduzieren, und sorgt bei regelmäßiger Anwendung für ein reiner wirkendes Hautbild. Täglich nach der Reinigung anwenden."
+        : language === 'ru' ? "Балансирующий лосьон с BHA для жирной и комбинированной кожи. Помогает уменьшить жирный блеск и при регулярном применении делает кожу более чистой на вид. Применять ежедневно после очищения."
+        : "Балансувальний лосьйон з BHA для жирної та комбінованої шкіри. Допомагає зменшити жирний блиск і за регулярного застосування робить шкіру чистішою на вигляд. Застосовувати щоденно після очищення.",
       image: "/Renew/renew-dermo-control-produkt-4.png",
       hoverImage: "/Renew/renew-dermo-control-produkt-4-detail.jpeg",
       variants: [
@@ -66,9 +66,9 @@ const DermoControl = () => {
       id: "balance-recovery-peeling",
       name: "Balance Recovery Peeling",
       description: language === 'de'
-        ? "Sanftes Enzympeeling zur Wiederherstellung des Hautgleichgewichts. Entfernt Verhornungen und reguliert die Talgproduktion ohne zu reizen."
-        : language === 'ru' ? "Мягкий энзимный пилинг для восстановления баланса кожи. Удаляет ороговевшие клетки и регулирует выработку себума без раздражения."
-        : "М'який ензимний пілінг для відновлення балансу шкіри. Видаляє зроговілі клітини та регулює вироблення себуму без подразнення.",
+        ? "Sanftes Enzympeeling für ein ausgeglichen wirkendes Hautbild. Löst schonend abgestorbene Hautschüppchen und lässt die Haut glatter und matter wirken."
+        : language === 'ru' ? "Мягкий энзимный пилинг для сбалансированного вида кожи. Бережно удаляет ороговевшие частички и придает коже более гладкий и матовый вид."
+        : "М'який ензимний пілінг для збалансованого вигляду шкіри. Дбайливо видаляє зроговілі частинки та надає шкірі більш гладкого й матового вигляду.",
       image: "/Renew/renew-dermo-control-produkt-5.jpeg",
       variants: [{ volume: "70ml" }]
     },
@@ -76,9 +76,9 @@ const DermoControl = () => {
       id: "moisturizing-cream-spf15",
       name: language === 'de' ? "Feuchtigkeitscreme SPF-15" : language === 'ru' ? "Увлажняющий крем SPF-15" : "Зволожувальний крем SPF-15",
       description: language === 'de'
-        ? "Leichte Tagescreme mit Sonnenschutz für fettige Haut. Mattiert, schützt vor UV-Strahlung und spendet Feuchtigkeit ohne zu glänzen."
-        : language === 'ru' ? "Легкий дневной крем с защитой от солнца для жирной кожи. Матирует, защищает от УФ-излучения и увлажняет без жирного блеска."
-        : "Легкий денний крем із захистом від сонця для жирної шкіри. Матує, захищає від УФ-випромінювання та зволожує без жирного блиску.",
+        ? "Leichte Tagescreme mit Sonnenschutz (SPF 15) für fettige Haut. Mattiert, spendet Feuchtigkeit ohne zu glänzen und hilft, die Haut vor UV-Strahlung zu schützen."
+        : language === 'ru' ? "Легкий дневной крем с защитой от солнца (SPF 15) для жирной кожи. Матирует, увлажняет без жирного блеска и помогает защитить кожу от УФ-излучения."
+        : "Легкий денний крем із захистом від сонця (SPF 15) для жирної шкіри. Матує, зволожує без жирного блиску та допомагає захистити шкіру від УФ-випромінювання.",
       image: "/Renew/renew-dermo-control-produkt-6.png",
       hoverImage: "/Renew/renew-dermo-control-produkt-6-detail.jpeg",
       variants: [
@@ -104,9 +104,9 @@ const DermoControl = () => {
       id: "phyto-complex",
       name: "Phyto Complex",
       description: language === 'de'
-        ? "Pflanzliches Konzentrat mit Teebaumöl und Salbei. Beruhigt Entzündungen, klärt Unreinheiten und reguliert die Talgproduktion."
-        : language === 'ru' ? "Растительный концентрат с маслом чайного дерева и шалфеем. Успокаивает воспаления, очищает несовершенства и регулирует выработку себума."
-        : "Рослинний концентрат з олією чайного дерева та шавлією. Заспокоює запалення, очищує недосконалості та регулює вироблення себуму.",
+        ? "Pflanzliches Konzentrat mit Teebaumöl und Salbei für zu Unreinheiten neigende Haut. Beruhigt gerötet wirkende Haut und sorgt für ein klarer und matter wirkendes Hautbild."
+        : language === 'ru' ? "Растительный концентрат с маслом чайного дерева и шалфеем для кожи, склонной к несовершенствам. Успокаивает кожу, склонную к покраснениям, и делает ее более чистой и матовой на вид."
+        : "Рослинний концентрат з олією чайного дерева та шавлією для шкіри, схильної до недосконалостей. Заспокоює шкіру, схильну до почервонінь, і робить її чистішою та матовішою на вигляд.",
       image: "/Renew/renew-dermo-control-produkt-8.jpeg",
       variants: [{ volume: "30ml" }]
     },
@@ -114,9 +114,9 @@ const DermoControl = () => {
       id: "drying-treatment",
       name: "Drying Treatment",
       description: language === 'de'
-        ? "Lokale SOS-Behandlung zum Austrocknen von Unreinheiten. Punktgenau auf Pickel auftragen für schnelle Reduzierung von Rötungen und Schwellungen."
-        : language === 'ru' ? "Локальное SOS-средство для подсушивания воспалений. Точечно наносить на прыщи для быстрого уменьшения покраснений и отечности."
-        : "Локальний SOS-засіб для підсушування запалень. Точково наносити на прищі для швидкого зменшення почервонінь та набряклості.",
+        ? "Lokale SOS-Pflege mit austrocknendem Effekt für einzelne Unreinheiten. Punktgenau auftragen – kann Rötungen sichtbar mildern und Unreinheiten weniger auffällig wirken lassen."
+        : language === 'ru' ? "Локальное SOS-средство с подсушивающим эффектом для отдельных несовершенств. Наносить точечно – может визуально уменьшить покраснения и сделать несовершенства менее заметными."
+        : "Локальний SOS-засіб з підсушувальним ефектом для окремих недосконалостей. Наносити точково – може візуально зменшити почервоніння та зробити недосконалості менш помітними.",
       image: "/Renew/renew-dermo-control-produkt-9.jpeg",
       variants: [{ volume: "30ml" }]
     }
@@ -148,9 +148,9 @@ const DermoControl = () => {
             </h1>
             <p className="text-lg text-brand-coffee/80 max-w-3xl mx-auto leading-relaxed">
               {language === 'de'
-                ? "Spezialisierte Linie für fettige und problematische Haut. Reguliert die Talgproduktion, mattiert und beugt Unreinheiten vor. Mit Salicylsäure, Teebaumöl und beruhigenden Pflanzenextrakten."
-                : language === 'ru' ? "Специализированная линия для жирной и проблемной кожи. Регулирует выработку себума, матирует и предотвращает высыпания. С салициловой кислотой, маслом чайного дерева и успокаивающими растительными экстрактами."
-                : "Спеціалізована лінія для жирної та проблемної шкіри. Регулює вироблення себуму, матує та запобігає висипанням. Із саліциловою кислотою, олією чайного дерева та заспокійливими рослинними екстрактами."}
+                ? "Spezialisierte Linie für ölige und zu Unreinheiten neigende Haut. Mattiert, reinigt die Poren gründlich und sorgt bei regelmäßiger Anwendung für ein reiner wirkendes Hautbild. Mit Salicylsäure, Teebaumöl und beruhigenden Pflanzenextrakten."
+                : language === 'ru' ? "Специализированная линия для жирной кожи, склонной к несовершенствам. Матирует, тщательно очищает поры и при регулярном применении делает кожу более чистой на вид. С салициловой кислотой, маслом чайного дерева и успокаивающими растительными экстрактами."
+                : "Спеціалізована лінія для жирної шкіри, схильної до недосконалостей. Матує, ретельно очищує пори та за регулярного застосування робить шкіру чистішою на вигляд. Із саліциловою кислотою, олією чайного дерева та заспокійливими рослинними екстрактами."}
             </p>
           </div>
 

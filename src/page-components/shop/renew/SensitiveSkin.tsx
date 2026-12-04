@@ -13,22 +13,22 @@ const SensitiveSkin = () => {
   const products = [
     {
       id: "redness-concentrate",
-      name: language === 'de' ? "Rötungen Konzentrat" : language === 'ru' ? "Концентрат против покраснений" : "Концентрат проти почервонінь",
+      name: language === 'de' ? "Konzentrat für gerötete Haut" : language === 'ru' ? "Концентрат для кожи, склонной к покраснениям" : "Концентрат для шкіри, схильної до почервонінь",
       description: language === 'de'
-        ? "Konzentrat mit Vitamin K und Arnika. Stärkt die Kapillarwände, reduziert Rötungen und Couperose. Verbessert sichtbar das Erscheinungsbild von erweiterten Äderchen."
-        : language === 'ru' ? "Концентрат с витамином К и арникой. Укрепляет стенки капилляров, уменьшает покраснения и купероз. Заметно улучшает вид расширенных сосудов."
-        : "Концентрат з вітаміном К та арнікою. Зміцнює стінки капілярів, зменшує почервоніння та купероз. Помітно покращує вигляд розширених судин.",
+        ? "Konzentrat mit Vitamin K und Arnika für empfindliche, zu Rötungen neigende Haut. Pflegt und beruhigt die Haut und kann bei regelmäßiger Anwendung Rötungen optisch mildern. Für ein ebenmäßiger wirkendes Hautbild."
+        : language === 'ru' ? "Концентрат с витамином К и арникой для чувствительной кожи, склонной к покраснениям. Ухаживает за кожей, успокаивает её и при регулярном применении может визуально смягчать покраснения. Для более ровного вида кожи."
+        : "Концентрат з вітаміном К та арнікою для чутливої шкіри, схильної до почервонінь. Доглядає за шкірою, заспокоює її та при регулярному застосуванні може візуально пом'якшувати почервоніння. Для рівнішого вигляду шкіри.",
       image: "/Renew/renew-sensitive-skin-produkt-1.png",
       hoverImage: "/Renew/renew-sensitive-skin-produkt-1-detail.jpeg",
       variants: [{ volume: "30ml" }]
     },
     {
       id: "redness-gentle-peel",
-      name: language === 'de' ? "Sanftes Peeling für Rötungen" : language === 'ru' ? "Мягкий пилинг для чувствительной кожи" : "М'який пілінг для чутливої шкіри",
+      name: language === 'de' ? "Sanftes Peeling für empfindliche Haut" : language === 'ru' ? "Мягкий пилинг для чувствительной кожи" : "М'який пілінг для чутливої шкіри",
       description: language === 'de'
-        ? "Extra sanftes Peeling speziell für empfindliche Haut mit Rötungen. Mit beruhigenden Wirkstoffen wie Bisabolol und Allantoin. Erneuert die Haut ohne Irritation."
-        : language === 'ru' ? "Экстра мягкий пилинг специально для чувствительной кожи с покраснениями. С успокаивающими компонентами: бисабололом и аллантоином. Обновляет кожу без раздражения."
-        : "Екстра м'який пілінг спеціально для чутливої шкіри з почервоніннями. З заспокійливими компонентами: бісабололом та алантоїном. Оновлює шкіру без подразнення.",
+        ? "Extra sanftes Peeling speziell für empfindliche, zu Rötungen neigende Haut. Mit beruhigenden Inhaltsstoffen wie Bisabolol und Allantoin. Peelt schonend und lässt die Haut glatter wirken."
+        : language === 'ru' ? "Экстра мягкий пилинг специально для чувствительной кожи, склонной к покраснениям. С успокаивающими компонентами: бисабололом и аллантоином. Бережно отшелушивает и делает кожу визуально более гладкой."
+        : "Екстра м'який пілінг спеціально для чутливої шкіри, схильної до почервонінь. Із заспокійливими компонентами: бісабололом та алантоїном. Дбайливо відлущує та робить шкіру візуально гладшою.",
       image: "/Renew/renew-peeling-produkt-10.jpg",
       variants: [{ volume: "50ml" }]
     },
@@ -36,9 +36,9 @@ const SensitiveSkin = () => {
       id: "redness-balm",
       name: language === 'de' ? "Beruhigender Balsam" : language === 'ru' ? "Успокаивающий бальзам" : "Заспокійливий бальзам",
       description: language === 'de'
-        ? "Beruhigender Balsam mit Centella Asiatica für gerötete und irritierte Haut. Lindert Irritationen, stärkt die Hautbarriere und reduziert Empfindlichkeit langfristig."
-        : language === 'ru' ? "Успокаивающий бальзам с центеллой азиатской для покрасневшей и раздраженной кожи. Снимает раздражение, укрепляет кожный барьер и долгосрочно уменьшает чувствительность."
-        : "Заспокійливий бальзам з центелою азіатською для почервонілої та подразненої шкіри. Знімає подразнення, зміцнює шкірний бар'єр та довгостроково зменшує чутливість.",
+        ? "Beruhigender Balsam mit Centella Asiatica für gerötet und gereizt wirkende Haut. Beruhigt, pflegt die Hautbarriere und sorgt bei regelmäßiger Anwendung für ein angenehmeres Hautgefühl."
+        : language === 'ru' ? "Успокаивающий бальзам с центеллой азиатской для кожи, склонной к покраснению и раздражению. Успокаивает, ухаживает за кожным барьером и при регулярном применении дарит ощущение комфорта."
+        : "Заспокійливий бальзам з центелою азіатською для шкіри, схильної до почервоніння та подразнення. Заспокоює, доглядає за шкірним бар'єром та при регулярному застосуванні дарує відчуття комфорту.",
       image: "/Renew/renew-sensitive-skin-produkt-3.webp",
       hoverImage: "/Renew/renew-sensitive-skin-produkt-3-detail.webp",
       hoverFitContain: true,
@@ -46,11 +46,11 @@ const SensitiveSkin = () => {
     },
     {
       id: "redness-mask",
-      name: language === 'de' ? "Anti-Rötungen Maske" : language === 'ru' ? "Маска против покраснений" : "Маска проти почервонінь",
+      name: language === 'de' ? "Beruhigende Maske für gerötete Haut" : language === 'ru' ? "Успокаивающая маска для кожи, склонной к покраснениям" : "Заспокійлива маска для шкіри, схильної до почервонінь",
       description: language === 'de'
-        ? "Kühlende Maske mit Aloe und Kamille. Sofortige Beruhigung bei Rötungen, Reizungen und Sonnenbrand. Spendet Feuchtigkeit und lindert Spannungsgefühl."
-        : language === 'ru' ? "Охлаждающая маска с алоэ и ромашкой. Мгновенное успокоение при покраснениях, раздражениях и солнечных ожогах. Увлажняет и снимает чувство стянутости."
-        : "Охолоджувальна маска з алое та ромашкою. Миттєве заспокоєння при почервоніннях, подразненнях та сонячних опіках. Зволожує та знімає відчуття стягнутості.",
+        ? "Kühlende Maske mit Aloe und Kamille. Beruhigt gerötet wirkende, beanspruchte Haut, auch nach dem Sonnenbad. Spendet Feuchtigkeit und mildert das Spannungsgefühl."
+        : language === 'ru' ? "Охлаждающая маска с алоэ и ромашкой. Успокаивает кожу, склонную к покраснению, в том числе после пребывания на солнце. Увлажняет и смягчает чувство стянутости."
+        : "Охолоджувальна маска з алое та ромашкою. Заспокоює шкіру, схильну до почервоніння, зокрема після перебування на сонці. Зволожує та пом'якшує відчуття стягнутості.",
       image: "/Renew/renew-sensitive-skin-produkt-4.png",
       hoverImage: "/Renew/renew-sensitive-skin-produkt-4-detail.jpeg",
       variants: [{ volume: "70ml" }, { volume: "250ml" }]
@@ -79,13 +79,13 @@ const SensitiveSkin = () => {
               ← {language === 'de' ? "Zurück zum Shop" : language === 'ru' ? "Назад в магазин" : "Назад до магазину"}
             </Link>
             <h1 className="text-4xl md:text-5xl font-heading font-semibold text-brand-espresso mb-4">
-              {language === 'de' ? "Empfindliche Haut & Couperose" : language === 'ru' ? "Чувствительная кожа и купероз" : "Чутлива шкіра та купероз"}
+              {language === 'de' ? "Empfindliche & gerötete Haut" : language === 'ru' ? "Чувствительная и склонная к покраснению кожа" : "Чутлива та схильна до почервоніння шкіра"}
             </h1>
             <p className="text-lg text-brand-coffee/80 max-w-3xl mx-auto leading-relaxed">
               {language === 'de'
-                ? "Spezialisierte Pflege für empfindliche Haut mit Rötungen und Couperose. Mit beruhigenden Wirkstoffen wie Vitamin K, Centella Asiatica und Kamille. Stärkt die Kapillaren, reduziert Rötungen und beruhigt irritierte Haut nachhaltig."
-                : language === 'ru' ? "Специализированный уход для чувствительной кожи с покраснениями и куперозом. С успокаивающими компонентами: витамином К, центеллой азиатской и ромашкой. Укрепляет капилляры, уменьшает покраснения и надолго успокаивает раздраженную кожу."
-                : "Спеціалізований догляд для чутливої шкіри з почервоніннями та куперозом. З заспокійливими компонентами: вітаміном К, центелою азіатською та ромашкою. Зміцнює капіляри, зменшує почервоніння та надовго заспокоює подразнену шкіру."}
+                ? "Spezialisierte Pflege für empfindliche Haut, die zu Rötungen neigt. Mit beruhigenden Inhaltsstoffen wie Vitamin K, Centella Asiatica und Kamille. Pflegt die Haut, kann Rötungen optisch mildern und beruhigt gereizt wirkende Haut."
+                : language === 'ru' ? "Специализированный уход для чувствительной кожи, склонной к покраснениям. С успокаивающими компонентами: витамином К, центеллой азиатской и ромашкой. Ухаживает за кожей, может визуально смягчать покраснения и успокаивает кожу, склонную к раздражению."
+                : "Спеціалізований догляд для чутливої шкіри, схильної до почервонінь. Із заспокійливими компонентами: вітаміном К, центелою азіатською та ромашкою. Доглядає за шкірою, може візуально пом'якшувати почервоніння та заспокоює шкіру, схильну до подразнення."}
             </p>
           </div>
 

@@ -15,10 +15,10 @@ const Masks = () => {
       id: "gentle-mask-passiflora",
       name: "Gentle Mask Passiflora",
       description: language === 'de'
-        ? "Beruhigende Maske mit Passionsblume und Aloe Vera. Ideal für empfindliche und gereizte Haut. Lindert Rötungen, spendet Feuchtigkeit und beruhigt gestresste Haut sofort."
+        ? "Beruhigende Maske mit Passionsblume und Aloe Vera. Ideal für empfindliche Haut. Beruhigt gerötet und gereizt wirkende Haut, spendet Feuchtigkeit und sorgt für ein angenehmes Hautgefühl."
         : language === 'ru'
-        ? "Успокаивающая маска с пассифлорой и алоэ вера. Идеально для чувствительной и раздраженной кожи. Снимает покраснения, увлажняет и мгновенно успокаивает стрессовую кожу."
-        : "Заспокійлива маска з пасифлорою та алое вера. Ідеально для чутливої та подразненої шкіри. Знімає почервоніння, зволожує та миттєво заспокоює стресову шкіру.",
+        ? "Успокаивающая маска с пассифлорой и алоэ вера. Идеально для чувствительной кожи. Успокаивает кожу, склонную к покраснению и раздражению, увлажняет и дарит ощущение комфорта."
+        : "Заспокійлива маска з пасифлорою та алое вера. Ідеально для чутливої шкіри. Заспокоює шкіру, схильну до почервоніння та подразнення, зволожує та дарує відчуття комфорту.",
       image: "/Renew/renew-maske-produkt-1.png",
       hoverImage: "/Renew/renew-maske-produkt-1-detail.jpeg",
       variants: [{ volume: "250ml" }, { volume: "70ml" }]
@@ -27,10 +27,10 @@ const Masks = () => {
       id: "purifying-mask",
       name: language === 'de' ? "Reinigende Maske" : language === 'ru' ? "Очищающая маска" : "Очищувальна маска",
       description: language === 'de'
-        ? "Tiefenreinigende Maske mit Kaolin und grünem Tee. Entgiftet die Haut, absorbiert überschüssigen Talg und verfeinert die Poren. Für ein klares, mattes Hautbild."
+        ? "Gründlich reinigende Maske mit Kaolin und grünem Tee. Nimmt überschüssigen Talg auf und lässt die Poren feiner erscheinen. Für ein klarer wirkendes, mattes Hautbild."
         : language === 'ru'
-        ? "Глубоко очищающая маска с каолином и зеленым чаем. Детоксифицирует кожу, абсорбирует избыток кожного сала и сужает поры. Для чистого матового цвета лица."
-        : "Глибоко очищувальна маска з каоліном та зеленим чаєм. Детоксифікує шкіру, абсорбує надлишок шкірного сала та звужує пори. Для чистого матового кольору обличчя.",
+        ? "Тщательно очищающая маска с каолином и зеленым чаем. Впитывает излишки кожного сала и делает поры визуально менее заметными. Для чистого на вид, матового цвета лица."
+        : "Ретельно очищувальна маска з каоліном та зеленим чаєм. Вбирає надлишок шкірного сала та робить пори візуально менш помітними. Для чистого на вигляд, матового кольору обличчя.",
       image: "/Renew/renew-maske-produkt-2.png",
       hoverImage: "/Renew/renew-maske-produkt-2-detail.jpeg",
       variants: [{ volume: "250ml" }, { volume: "70ml" }]
@@ -63,10 +63,10 @@ const Masks = () => {
             </h1>
             <p className="text-lg text-brand-coffee/80 max-w-3xl mx-auto leading-relaxed">
               {language === 'de'
-                ? "Intensive Gesichtsmasken für gezielte Hautpflege. Beruhigende Masken mit Passionsblume für empfindliche Haut und tiefenreinigende Masken mit Kaolin für Porenverfeinerung. Professionelle Ergebnisse für zu Hause."
+                ? "Intensive Gesichtsmasken für gezielte Hautpflege. Beruhigende Masken mit Passionsblume für empfindliche Haut und gründlich reinigende Masken mit Kaolin für ein verfeinert wirkendes Hautbild. Professionelle Pflege für zu Hause."
                 : language === 'ru'
-                ? "Интенсивные маски для лица для целевого ухода за кожей. Успокаивающие маски с пассифлорой для чувствительной кожи и глубоко очищающие маски с каолином для сужения пор. Профессиональные результаты в домашних условиях."
-                : "Інтенсивні маски для обличчя для цільового догляду за шкірою. Заспокійливі маски з пасифлорою для чутливої шкіри та глибоко очищувальні маски з каоліном для звуження пор. Професійні результати в домашніх умовах."}
+                ? "Интенсивные маски для лица для целевого ухода за кожей. Успокаивающие маски с пассифлорой для чувствительной кожи и тщательно очищающие маски с каолином для визуально более гладкой кожи. Профессиональный уход в домашних условиях."
+                : "Інтенсивні маски для обличчя для цільового догляду за шкірою. Заспокійливі маски з пасифлорою для чутливої шкіри та ретельно очищувальні маски з каоліном для візуально гладшої шкіри. Професійний догляд у домашніх умовах."}
             </p>
           </div>
 

@@ -15,9 +15,9 @@ const SunProtection = () => {
       id: "sunscreen-spf30-demi-makeup",
       name: "Sunscreen SPF-30 Demi Make-Up",
       description: language === 'de'
-        ? "Getönter Sonnenschutz mit SPF 30. Vereinheitlicht den Teint, schützt vor UVA/UVB-Strahlung und verleiht einen natürlichen, gepflegten Look. Ideal als Make-up-Basis."
-        : language === 'ru' ? "Тонированный солнцезащитный крем с SPF 30. Выравнивает тон кожи, защищает от UVA/UVB-излучения и придает естественный ухоженный вид. Идеально как основа под макияж."
-        : "Тонувальний сонцезахисний крем з SPF 30. Вирівнює тон шкіри, захищає від UVA/UVB-випромінювання та надає природний доглянутий вигляд. Ідеально як основа під макіяж.",
+        ? "Getönter Sonnenschutz mit SPF 30. Gleicht den Teint optisch aus, bietet hohen Schutz vor UVA- und UVB-Strahlung und verleiht einen natürlichen, gepflegten Look. Ideal als Make-up-Basis."
+        : language === 'ru' ? "Тонирующий солнцезащитный крем с SPF 30. Визуально выравнивает тон кожи, обеспечивает высокую защиту от UVA- и UVB-излучения и придает естественный ухоженный вид. Идеально как основа под макияж."
+        : "Тонувальний сонцезахисний крем з SPF 30. Візуально вирівнює тон шкіри, забезпечує високий захист від UVA- та UVB-випромінювання і надає природного доглянутого вигляду. Ідеально як основа під макіяж.",
       image: "/Renew/renew-sonnenschutz-produkt-1.jpeg",
       variants: [{ volume: "80ml" }]
     },
@@ -25,9 +25,9 @@ const SunProtection = () => {
       id: "sunscreen-spf50",
       name: "Sunscreen SPF-50",
       description: language === 'de'
-        ? "Maximaler Sonnenschutz mit SPF 50 für empfindliche Haut und intensive Sonneneinstrahlung. Leichte Textur, wasserfest und nicht komedogen. Schützt vor Photoaging."
-        : language === 'ru' ? "Максимальная защита от солнца с SPF 50 для чувствительной кожи и интенсивного солнечного излучения. Легкая текстура, водостойкий и некомедогенный. Защищает от фотостарения."
-        : "Максимальний захист від сонця з SPF 50 для чутливої шкіри та інтенсивного сонячного випромінювання. Легка текстура, водостійкий та некомедогенний. Захищає від фотостаріння.",
+        ? "Hoher Schutz vor UVA- und UVB-Strahlung mit SPF 50, geeignet für empfindliche Haut und intensive Sonneneinstrahlung. Leichte Textur, laut Hersteller wasserfest und nicht komedogen. Hilft, das Risiko lichtbedingter Hautalterung zu verringern."
+        : language === 'ru' ? "Высокая защита от UVA- и UVB-излучения с SPF 50, подходит для чувствительной кожи и интенсивного солнечного излучения. Легкая текстура, по данным производителя водостойкий и некомедогенный. Помогает снизить риск фотостарения кожи."
+        : "Високий захист від UVA- та UVB-випромінювання з SPF 50, підходить для чутливої шкіри та інтенсивного сонячного випромінювання. Легка текстура, за даними виробника водостійкий та некомедогенний. Допомагає знизити ризик фотостаріння шкіри.",
       image: "/Renew/renew-sonnenschutz-produkt-2.jpeg",
       variants: [{ volume: "80ml" }]
     },
@@ -35,9 +35,9 @@ const SunProtection = () => {
       id: "sunscreen-spf30",
       name: "Sunscreen SPF-30",
       description: language === 'de'
-        ? "Leichter täglicher Sonnenschutz mit SPF 30. Zieht schnell ein, hinterlässt keinen weißen Film und eignet sich für alle Hauttypen. Täglicher Schutz vor UV-Strahlung."
-        : language === 'ru' ? "Легкий ежедневный солнцезащитный крем с SPF 30. Быстро впитывается, не оставляет белых следов и подходит для всех типов кожи. Ежедневная защита от УФ-излучения."
-        : "Легкий щоденний сонцезахисний крем з SPF 30. Швидко вбирається, не залишає білих слідів та підходить для всіх типів шкіри. Щоденний захист від УФ-випромінювання.",
+        ? "Leichter täglicher Sonnenschutz mit SPF 30. Zieht schnell ein, hinterlässt keinen weißen Film und eignet sich für alle Hauttypen. Für den täglichen Schutz vor UV-Strahlung."
+        : language === 'ru' ? "Легкий ежедневный солнцезащитный крем с SPF 30. Быстро впитывается, не оставляет белых следов и подходит для всех типов кожи. Для ежедневной защиты от УФ-излучения."
+        : "Легкий щоденний сонцезахисний крем з SPF 30. Швидко вбирається, не залишає білих слідів та підходить для всіх типів шкіри. Для щоденного захисту від УФ-випромінювання.",
       image: "/Renew/renew-sonnenschutz-produkt-3.jpeg",
       variants: [{ volume: "80ml" }]
     }
@@ -69,9 +69,9 @@ const SunProtection = () => {
             </h1>
             <p className="text-lg text-brand-coffee/80 max-w-3xl mx-auto leading-relaxed">
               {language === 'de'
-                ? "Professioneller Sonnenschutz gegen UV-Strahlung und Photoaging. SPF 30 bis SPF 50 für unterschiedliche Bedürfnisse - von leichtem täglichem Schutz bis zu maximaler Protektion. Schützt vor vorzeitiger Hautalterung, Pigmentflecken und Sonnenschäden."
-                : language === 'ru' ? "Профессиональная защита от солнца против УФ-излучения и фотостарения. SPF 30 до SPF 50 для разных потребностей - от легкой ежедневной защиты до максимальной протекции. Защищает от преждевременного старения кожи, пигментных пятен и солнечных повреждений."
-                : "Професійний захист від сонця проти УФ-випромінювання та фотостаріння. SPF 30 до SPF 50 для різних потреб - від легкого щоденного захисту до максимального протекції. Захищає від передчасного старіння шкіри, пігментних плям та сонячних пошкоджень."}
+                ? "Professioneller Sonnenschutz vor UVA- und UVB-Strahlung. SPF 30 bis SPF 50 für unterschiedliche Bedürfnisse - von leichtem täglichem Schutz bis zu hohem Schutz (SPF 50). Hilft, das Risiko lichtbedingter Hautalterung und Pigmentflecken zu verringern. Kein Sonnenschutzmittel bietet vollständigen Schutz - regelmäßig und ausreichend auftragen."
+                : language === 'ru' ? "Профессиональная защита от UVA- и UVB-излучения. От SPF 30 до SPF 50 для разных потребностей - от легкой ежедневной защиты до высокой защиты (SPF 50). Помогает снизить риск фотостарения кожи и появления пигментных пятен. Ни одно солнцезащитное средство не дает полной защиты - наносите регулярно и в достаточном количестве."
+                : "Професійний захист від UVA- та UVB-випромінювання. Від SPF 30 до SPF 50 для різних потреб - від легкого щоденного захисту до високого захисту (SPF 50). Допомагає знизити ризик фотостаріння шкіри та появи пігментних плям. Жоден сонцезахисний засіб не забезпечує повного захисту - наносьте регулярно та в достатній кількості."}
             </p>
           </div>
 

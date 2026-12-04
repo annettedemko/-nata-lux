@@ -16,9 +16,9 @@ const AntiAge = () => {
       name: language === 'de' ? "Anti-Aging Straffende Maske" : language === 'ru' ? "Антивозрастная укрепляющая маска" : "Антивікова зміцнювальна маска",
       line: "Anti Age",
       description: language === 'de'
-        ? "Straffende Maske mit Kollagen und Elastin. Sofortiger Lifting-Effekt und intensive Feuchtigkeitsversorgung. Ideal vor besonderen Anlässen."
-        : language === 'ru' ? "Укрепляющая маска с коллагеном и эластином. Мгновенный лифтинг-эффект и интенсивное увлажнение. Идеально перед особыми мероприятиями."
-        : "Зміцнювальна маска з колагеном та еластином. Миттєвий ліфтинг-ефект та інтенсивне зволоження. Ідеально перед особливими заходами.",
+        ? "Straffende Maske mit Kollagen und Elastin. Für ein sofort frischer und straffer wirkendes Hautbild und intensive Feuchtigkeitsversorgung. Ideal vor besonderen Anlässen."
+        : language === 'ru' ? "Укрепляющая маска с коллагеном и эластином. Для сразу более свежего и подтянутого вида кожи и интенсивного увлажнения. Идеально перед особыми мероприятиями."
+        : "Зміцнювальна маска з колагеном та еластином. Для одразу свіжішого та підтягнутішого вигляду шкіри та інтенсивного зволоження. Ідеально перед особливими заходами.",
       image: "/Renew/renew-anti-age-produkt-1.webp",
       hoverImage: "/Renew/renew-anti-age-produkt-1-detail.jpeg",
       variants: [{ volume: "50ml" }, { volume: "250ml" }]
@@ -28,20 +28,20 @@ const AntiAge = () => {
       name: "Intense Skin Revitalizer",
       line: "Anti Age",
       description: language === 'de'
-        ? "Intensivserum mit Stammzellen-Extrakt. Stimuliert die Zellerneuerung und verjüngt die Haut von innen. Sichtbare Ergebnisse nach 2 Wochen."
-        : language === 'ru' ? "Интенсивная сыворотка с экстрактом стволовых клеток. Стимулирует обновление клеток и омолаживает кожу изнутри. Видимые результаты через 2 недели."
-        : "Інтенсивна сироватка з екстрактом стовбурових клітин. Стимулює оновлення клітин та омолоджує шкіру зсередини. Видимі результати через 2 тижні.",
+        ? "Intensivserum mit Stammzellen-Extrakt. Intensivpflege für ein frischer und jünger wirkendes Hautbild. Bei regelmäßiger Anwendung wirkt die Haut glatter und vitaler."
+        : language === 'ru' ? "Интенсивная сыворотка с экстрактом стволовых клеток. Интенсивный уход для более свежего и молодого вида кожи. При регулярном применении кожа выглядит более гладкой и сияющей."
+        : "Інтенсивна сироватка з екстрактом стовбурових клітин. Інтенсивний догляд для свіжішого та молодшого вигляду шкіри. При регулярному застосуванні шкіра виглядає гладкішою та сяйливішою.",
       image: "/Renew/renew-anti-age-produkt-2.webp",
       variants: [{ volume: "30ml" }]
     },
     {
       id: "restoring-eye-cream",
-      name: language === 'de' ? "Regenerierende Augencreme" : language === 'ru' ? "Восстанавливающий крем для глаз" : "Відновлювальний крем для очей",
+      name: language === 'de' ? "Revitalisierende Augencreme" : language === 'ru' ? "Ревитализирующий крем для глаз" : "Ревіталізувальний крем для очей",
       line: "Anti Age",
       description: language === 'de'
-        ? "Regenerierende Augencreme mit Peptiden. Glättet Fältchen, festigt die empfindliche Augenpartie und reduziert Anzeichen von Müdigkeit."
-        : language === 'ru' ? "Восстанавливающий крем для глаз с пептидами. Разглаживает морщинки, укрепляет нежную кожу вокруг глаз и уменьшает признаки усталости."
-        : "Відновлювальний крем для очей з пептидами. Розгладжує зморшки, зміцнює ніжну шкіру навколо очей та зменшує ознаки втоми.",
+        ? "Pflegende Augencreme mit Peptiden. Kann Fältchen weniger sichtbar machen, pflegt die empfindliche Augenpartie und lässt sie weniger müde wirken."
+        : language === 'ru' ? "Ухаживающий крем для глаз с пептидами. Может сделать морщинки менее заметными, ухаживает за нежной кожей вокруг глаз и придает взгляду менее усталый вид."
+        : "Доглядовий крем для очей з пептидами. Може зробити зморшки менш помітними, доглядає за ніжною шкірою навколо очей та надає погляду менш втомленого вигляду.",
       image: "/Renew/renew-anti-age-produkt-3.webp",
       hoverImage: "/Renew/renew-anti-age-produkt-3-detail.jpeg",
       variants: [{ volume: "30ml" }, { volume: "250ml" }]
@@ -51,9 +51,9 @@ const AntiAge = () => {
       name: "Aqua Vital Revitalizing Cream",
       line: "Anti Age",
       description: language === 'de'
-        ? "Revitalisierende Creme mit Hyaluronsäure. Durchfeuchtet alle Hautschichten, polstert Falten auf und verleiht der Haut neue Vitalität."
-        : language === 'ru' ? "Ревитализирующий крем с гиалуроновой кислотой. Увлажняет все слои кожи, заполняет морщины и придает коже новую жизненную силу."
-        : "Ревіталізувальний крем з гіалуроновою кислотою. Зволожує всі шари шкіри, заповнює зморшки та надає шкірі нову життєву силу.",
+        ? "Revitalisierende Creme mit Hyaluronsäure. Spendet intensiv Feuchtigkeit, lässt Fältchen optisch aufgepolstert wirken und verleiht der Haut ein vitales Aussehen."
+        : language === 'ru' ? "Ревитализирующий крем с гиалуроновой кислотой. Интенсивно увлажняет, визуально делает морщинки менее заметными и придает коже свежий, сияющий вид."
+        : "Ревіталізувальний крем з гіалуроновою кислотою. Інтенсивно зволожує, візуально робить зморшки менш помітними та надає шкірі свіжого, сяйливого вигляду.",
       image: "/Renew/renew-anti-age-produkt-4.webp",
       hoverImage: "/Renew/renew-anti-age-produkt-4-detail.jpeg",
       variants: [{ volume: "50ml" }, { volume: "250ml" }]
@@ -63,9 +63,9 @@ const AntiAge = () => {
       name: "Energy Refill Anti Aging Cream",
       line: "Anti Age",
       description: language === 'de'
-        ? "Energiespendende Creme mit Coenzym Q10. Belebt müde Haut, schützt vor freien Radikalen und verleiht neue Energie und Ausstrahlung."
-        : language === 'ru' ? "Энергетический крем с коэнзимом Q10. Оживляет уставшую кожу, защищает от свободных радикалов и придает новую энергию и сияние."
-        : "Енергетичний крем з коензимом Q10. Оживлює втомлену шкіру, захищає від вільних радикалів та надає нову енергію та сяйво.",
+        ? "Energiespendende Creme mit Coenzym Q10. Lässt müde wirkende Haut belebt aussehen, hilft, sie vor freien Radikalen aus der Umwelt zu schützen, und verleiht ihr frische Ausstrahlung."
+        : language === 'ru' ? "Энергетический крем с коэнзимом Q10. Придает уставшей на вид коже бодрый вид, помогает защитить ее от свободных радикалов из окружающей среды и дарит свежее сияние."
+        : "Енергетичний крем з коензимом Q10. Надає втомленій на вигляд шкірі бадьорого вигляду, допомагає захистити її від вільних радикалів з навколишнього середовища та дарує свіже сяйво.",
       image: "/Renew/renew-anti-age-produkt-5.webp",
       hoverImage: "/Renew/renew-anti-age-produkt-5-detail.jpeg",
       variants: [{ volume: "50ml" }, { volume: "250ml" }]
@@ -98,9 +98,9 @@ const AntiAge = () => {
             </h1>
             <p className="text-lg text-brand-coffee/80 max-w-3xl mx-auto leading-relaxed">
               {language === 'de'
-                ? "Verjüngung für erste Zeichen der Hautalterung 35+. Mit Kollagen, Elastin, Stammzellen-Extrakt und Coenzym Q10."
-                : language === 'ru' ? "Омоложение для первых признаков старения 35+. С коллагеном, эластином, экстрактом стволовых клеток и коэнзимом Q10."
-                : "Омолодження для перших ознак старіння 35+. З колагеном, еластином, екстрактом стовбурових клітин та коензимом Q10."}
+                ? "Pflege für ein frischer wirkendes Hautbild bei ersten sichtbaren Zeichen der Hautalterung 35+. Mit Kollagen, Elastin, Stammzellen-Extrakt und Coenzym Q10."
+                : language === 'ru' ? "Уход для более свежего вида кожи при первых видимых признаках старения 35+. С коллагеном, эластином, экстрактом стволовых клеток и коэнзимом Q10."
+                : "Догляд для свіжішого вигляду шкіри при перших видимих ознаках старіння 35+. З колагеном, еластином, екстрактом стовбурових клітин та коензимом Q10."}
             </p>
           </div>
 

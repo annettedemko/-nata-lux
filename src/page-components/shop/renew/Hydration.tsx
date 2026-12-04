@@ -16,10 +16,10 @@ const Hydration = () => {
       name: "Fresh Calming Skin Foam",
       line: "Aqualia",
       description: language === 'de'
-        ? "Reinigungsschaum für jeden Hauttyp mit tiefenwirksamer Feuchtigkeitspflege. Enthält PHA-Säure Gluconolacton für sanfte Hauterneuerung ohne Reizung mit sofortigem Lifting-Effekt nach der Reinigung"
+        ? "Reinigungsschaum für jeden Hauttyp mit Feuchtigkeitspflege. Enthält die PHA-Säure Gluconolacton für eine sanfte, hautschonende Reinigung. Nach der Reinigung fühlt sich die Haut frisch und glatt an"
         : language === 'ru'
-        ? "Пенка для очищения кожи любого типа с эффектом глубокого увлажнения. Содержит РНА-кислоту глюконолактон, которая бережно восстанавливает кожу без раздражения, оказывая эффект лифтинга сразу после умывания"
-        : "Пінка для очищення шкіри будь-якого типу з ефектом глибокого зволоження. Містить РНА-кислоту глюконолактон, яка дбайливо відновлює шкіру без подразнення, надаючи ефект ліфтингу одразу після вмивання",
+        ? "Пенка для очищения кожи любого типа с увлажняющим уходом. Содержит РНА-кислоту глюконолактон для мягкого, бережного очищения. После умывания кожа ощущается свежей и гладкой"
+        : "Пінка для очищення шкіри будь-якого типу зі зволожувальним доглядом. Містить РНА-кислоту глюконолактон для м'якого, дбайливого очищення. Після вмивання шкіра відчувається свіжою та гладкою",
       image: "/Renew/renew-aqualia-produkt-1.jpeg",
       variants: [{ volume: "200ml" }]
     },
@@ -28,10 +28,10 @@ const Hydration = () => {
       name: language === 'de' ? "Augen & Lippen Make-up Entferner" : language === 'ru' ? "Средство для снятия макияжа с глаз и губ" : "Засіб для зняття макіяжу з очей та губ",
       line: "Aqualia",
       description: language === 'de'
-        ? "Speziell entwickeltes Mittel zur Make-up-Entfernung und Hautreinigung. Reizt nicht die empfindliche Haut um die Augen und entfernt effektiv Kosmetik sowie Verschmutzungen"
+        ? "Speziell entwickeltes Mittel zur Make-up-Entfernung und Hautreinigung. Schonend zur empfindlichen Haut um die Augen, entfernt gründlich Kosmetik sowie Verschmutzungen"
         : language === 'ru'
-        ? "Специально разработанное средство для снятия макияжа и очищения кожи. Не раздражает чувствительную кожу вокруг глаз и эффективно удаляет косметику, а также загрязнения с поверхности кожи"
-        : "Спеціально розроблений засіб для зняття макіяжу та очищення шкіри. Не подразнює чутливу шкіру навколо очей та ефективно видаляє косметику, а також забруднення з поверхні шкіри",
+        ? "Специально разработанное средство для снятия макияжа и очищения кожи. Деликатно к чувствительной коже вокруг глаз, тщательно удаляет косметику, а также загрязнения с поверхности кожи"
+        : "Спеціально розроблений засіб для зняття макіяжу та очищення шкіри. Делікатний до чутливої шкіри навколо очей, ретельно видаляє косметику, а також забруднення з поверхні шкіри",
       image: "/Renew/renew-aqualia-produkt-2.jpeg",
       hoverImage: "/Renew/renew-aqualia-produkt-2-detail.jpeg",
       variants: [{ volume: "200ml" }]
@@ -41,10 +41,10 @@ const Hydration = () => {
       name: "PHA Refining Skin Tonic",
       line: "Aqualia",
       description: language === 'de'
-        ? "Feuchtigkeitsspendendes Tonikum mit ausgeprägter antioxidativer Wirkung für jeden Hauttyp. Enthält 5% PHA-Gluconsäure für Hauterneuerung mit strahlendem, gesundem Aussehen"
+        ? "Feuchtigkeitsspendendes Tonikum mit Antioxidantien für jeden Hauttyp. Enthält 5% PHA-Gluconsäure für ein ebenmäßig und strahlend wirkendes Hautbild"
         : language === 'ru'
-        ? "Увлажняющий тоник с выраженным антиоксидантным действием для кожи любого типа. Содержит 5% РНА-глюконовой кислоты для обновления кожи, придавая ей сияние и здоровый вид"
-        : "Зволожувальний тонік з вираженою антиоксидантною дією для шкіри будь-якого типу. Містить 5% РНА-глюконової кислоти для оновлення шкіри, надаючи їй сяйво та здоровий вигляд",
+        ? "Увлажняющий тоник с антиоксидантами для кожи любого типа. Содержит 5% РНА-глюконовой кислоты для более ровного и сияющего вида кожи"
+        : "Зволожувальний тонік з антиоксидантами для шкіри будь-якого типу. Містить 5% РНА-глюконової кислоти для рівнішого та сяйливого вигляду шкіри",
       image: "/Renew/renew-aqualia-produkt-3.jpeg",
       hoverImage: "/Renew/renew-aqualia-produkt-3-detail.jpeg",
       variants: [{ volume: "200ml" }]
@@ -54,22 +54,22 @@ const Hydration = () => {
       name: "Soft Peeling Gel",
       line: "Aqualia",
       description: language === 'de'
-        ? "Abrollendes Gel zur sanften Reinigung jeden Hauttyps. Einzigartige Synergie von Hyaluronsäure mit Pflanzenextrakten sättigt die Haut mit Mikroelementen und Vitaminen"
+        ? "Abrollendes Gel zur sanften Reinigung jeden Hauttyps. Die Kombination aus Hyaluronsäure und Pflanzenextrakten mit Mikroelementen und Vitaminen pflegt die Haut"
         : language === 'ru'
-        ? "Скатывающийся гель для мягкого очищения кожи любого типа. Уникальная синергия гиалуроновой кислоты с растительными экстрактами насыщает кожу микроэлементами и витаминами"
-        : "Скатний гель для м'якого очищення шкіри будь-якого типу. Унікальна синергія гіалуронової кислоти з рослинними екстрактами насичує шкіру мікроелементами та вітамінами",
+        ? "Скатывающийся гель для мягкого очищения кожи любого типа. Сочетание гиалуроновой кислоты и растительных экстрактов с микроэлементами и витаминами ухаживает за кожей"
+        : "Скатний гель для м'якого очищення шкіри будь-якого типу. Поєднання гіалуронової кислоти та рослинних екстрактів з мікроелементами та вітамінами доглядає за шкірою",
       image: "/Renew/renew-aqualia-produkt-4.jpeg",
       variants: [{ volume: "70ml" }]
     },
     {
       id: "skin-repair-moisturizing-mask",
-      name: language === 'de' ? "Reparierende Feuchtigkeitsmaske" : language === 'ru' ? "Восстанавливающая увлажняющая маска" : "Відновлювальна зволожувальна маска",
+      name: language === 'de' ? "Pflegende Feuchtigkeitsmaske" : language === 'ru' ? "Ухаживающая увлажняющая маска" : "Доглядова зволожувальна маска",
       line: "Aqualia",
       description: language === 'de'
-        ? "Angenehme Gelmaske mit aktiven Komponenten zur Normalisierung physiologischer Prozesse in der Epidermis, Aufrechterhaltung des Wasserhaushalts und Hautverjüngung"
+        ? "Angenehme Gelmaske mit pflegenden Komponenten, die die Haut mit Feuchtigkeit versorgen, ihren Feuchtigkeitshaushalt unterstützen und für ein frisches, jugendlich wirkendes Aussehen sorgen"
         : language === 'ru'
-        ? "Приятная гелевая маска с активными компонентами, нормализующими физиологические процессы в эпидермисе, поддерживающими водный баланс и способствующими омоложению кожи"
-        : "Приємна гелева маска з активними компонентами, що нормалізують фізіологічні процеси в епідермісі, підтримують водний баланс та сприяють омолодженню шкіри",
+        ? "Приятная гелевая маска с ухаживающими компонентами, которые увлажняют кожу, помогают поддерживать её водный баланс и придают ей свежий, молодой вид"
+        : "Приємна гелева маска з доглядовими компонентами, які зволожують шкіру, допомагають підтримувати її водний баланс та надають їй свіжого, молодого вигляду",
       image: "/Renew/renew-aqualia-produkt-5.jpeg",
       hoverImage: "/Renew/renew-aqualia-produkt-5-detail.jpeg",
       variants: [{ volume: "70ml" }]
@@ -79,10 +79,10 @@ const Hydration = () => {
       name: "Hydro Comfort Glow Moisturizer",
       line: "Aqualia",
       description: language === 'de'
-        ? "Feuchtigkeitscreme verleiht der Haut sofort Ausstrahlung und gesundes Aussehen. Erhält den Feuchtigkeitshaushalt, stellt Barriereeigenschaften wieder her, verbessert die Durchblutung. SPF 25"
+        ? "Feuchtigkeitscreme für einen frischen, strahlenden Teint. Unterstützt den Feuchtigkeitshaushalt, pflegt die Hautbarriere und verleiht ein rosiges, gesund wirkendes Aussehen. SPF 25"
         : language === 'ru'
-        ? "Увлажняющий крем мгновенно придает коже сияние и здоровый вид. Поддерживает баланс увлажненности, восстанавливает барьерные свойства эпидермиса, улучшает кровообращение. SPF 25"
-        : "Зволожувальний крем миттєво надає шкірі сяйво та здоровий вигляд. Підтримує баланс зволоженості, відновлює бар'єрні властивості епідермісу, покращує кровообіг. SPF 25",
+        ? "Увлажняющий крем для свежего, сияющего цвета лица. Помогает поддерживать баланс увлажненности, ухаживает за защитным барьером кожи и придает ей свежий, здоровый вид. SPF 25"
+        : "Зволожувальний крем для свіжого, сяйливого кольору обличчя. Допомагає підтримувати баланс зволоженості, доглядає за захисним бар'єром шкіри та надає їй свіжого, здорового вигляду. SPF 25",
       image: "/Renew/renew-aqualia-produkt-6.webp",
       hoverImage: "/Renew/renew-aqualia-produkt-6-detail.jpeg",
       variants: [{ volume: "50ml" }]
@@ -92,10 +92,10 @@ const Hydration = () => {
       name: language === 'de' ? "Augenkontur-Gel" : language === 'ru' ? "Гель для контура глаз" : "Гель для контуру очей",
       line: "Aqualia",
       description: language === 'de'
-        ? "Gel mit leichter Textur und starker Wirkung glättet und hellt die Haut um die Augen auf. Spezieller Peptidkomplex BIO-Placenta reguliert Wachstum und Teilung der Epidermiszellen"
+        ? "Gel mit leichter Textur pflegt die zarte Haut um die Augen und lässt sie glatter und frischer wirken. Mit dem speziellen Peptidkomplex BIO-Placenta"
         : language === 'ru'
-        ? "Гель легкой текстуры и мощного действия разглаживает и осветляет кожу вокруг глаз. Специальный комплекс пептидов BIO-Placenta регулирует рост и деление клеток эпидермиса"
-        : "Гель легкої текстури та потужної дії розгладжує та освітлює шкіру навколо очей. Спеціальний комплекс пептидів BIO-Placenta регулює ріст та поділ клітин епідермісу",
+        ? "Гель легкой текстуры ухаживает за нежной кожей вокруг глаз, делая ее визуально более гладкой и свежей. Со специальным комплексом пептидов BIO-Placenta"
+        : "Гель легкої текстури доглядає за ніжною шкірою навколо очей, роблячи її візуально гладшою та свіжішою. Зі спеціальним комплексом пептидів BIO-Placenta",
       image: "/Renew/renew-aqualia-produkt-7.jpeg",
       hoverImage: "/Renew/renew-aqualia-produkt-7-detail.jpeg",
       variants: [{ volume: "30ml" }]
@@ -105,10 +105,10 @@ const Hydration = () => {
       name: language === 'de' ? "Antistress Nährcreme" : language === 'ru' ? "Антистресс питательный крем" : "Антистрес поживний крем",
       line: "Aqualia",
       description: language === 'de'
-        ? "Zarte Creme mit nährenden Eigenschaften bildet ein Schutzsystem gegen äußere Aggressionen. Babassuöl beruhigt gereizte und empfindliche Haut, AQUAXYL spendet Feuchtigkeit"
+        ? "Zarte Creme mit nährenden Eigenschaften pflegt die Haut und hilft, sie vor äußeren Umwelteinflüssen zu schützen. Babassuöl pflegt empfindliche, gereizt wirkende Haut, AQUAXYL spendet Feuchtigkeit"
         : language === 'ru'
-        ? "Нежный крем с питательными свойствами формирует защитную систему для сопротивления внешней агрессии. Масло бабассу смягчает раздраженную и чувствительную кожу, AQUAXYL увлажняет"
-        : "Ніжний крем з поживними властивостями формує захисну систему для протидії зовнішній агресії. Олія бабасу пом'якшує подразнену та чутливу шкіру, AQUAXYL зволожує",
+        ? "Нежный крем с питательными свойствами ухаживает за кожей и помогает защитить ее от внешних воздействий. Масло бабассу смягчает чувствительную кожу, склонную к раздражению, AQUAXYL увлажняет"
+        : "Ніжний крем з поживними властивостями доглядає за шкірою та допомагає захистити її від зовнішніх впливів. Олія бабасу пом'якшує чутливу шкіру, схильну до подразнення, AQUAXYL зволожує",
       image: "/Renew/renew-aqualia-produkt-8.jpeg",
       hoverImage: "/Renew/renew-aqualia-produkt-8-detail.jpeg",
       variants: [{ volume: "50ml" }]
@@ -119,10 +119,10 @@ const Hydration = () => {
       name: "Vitamin C Gentle Foam",
       line: "Vitamin C",
       description: language === 'de'
-        ? "Zarter Schaum ideal zur Reinigung jeden Hauttyps. Reinigt sanft und effektiv, entfernt Make-up ohne die Haut auszutrocknen oder zu reizen. Enthält 3-O-Ethyl-Ascorbinsäure"
+        ? "Zarter Schaum ideal zur Reinigung jeden Hauttyps. Reinigt sanft und gründlich, entfernt Make-up und ist dabei schonend zur Haut. Enthält 3-O-Ethyl-Ascorbinsäure"
         : language === 'ru'
-        ? "Деликатная пенка идеально подходит для умывания кожи любого типа. Мягко и эффективно очищает, снимает макияж, не пересушивая и не раздражая кожу. Содержит 3-О-Ethyl аскорбиновую кислоту"
-        : "Делікатна пінка ідеально підходить для вмивання шкіри будь-якого типу. М'яко та ефективно очищує, знімає макіяж, не пересушуючи та не подразнюючи шкіру. Містить 3-О-Ethyl аскорбінову кислоту",
+        ? "Деликатная пенка идеально подходит для умывания кожи любого типа. Мягко и тщательно очищает, снимает макияж и при этом бережна к коже. Содержит 3-О-Ethyl аскорбиновую кислоту"
+        : "Делікатна пінка ідеально підходить для вмивання шкіри будь-якого типу. М'яко та ретельно очищує, знімає макіяж і при цьому дбайлива до шкіри. Містить 3-О-Ethyl аскорбінову кислоту",
       image: "/Renew/renew-hydration-produkt-9.jpeg",
       variants: [{ volume: "200ml" }]
     },
@@ -131,10 +131,10 @@ const Hydration = () => {
       name: "Vitamin C Peel Lotion",
       line: "Vitamin C",
       description: language === 'de'
-        ? "Lotion mit pH 3,5 und 4% AHA-Säuren, 2% Salicylsäure zur effektiven Gesichtsreinigung und Vorbereitung auf weitere Produkte. Peelt sanft abgestorbene Hautzellen"
+        ? "Lotion mit pH 3,5 und 4% AHA-Säuren, 2% Salicylsäure zur effektiven Gesichtsreinigung und Vorbereitung auf weitere Produkte. Löst sanft abgestorbene Hautschüppchen"
         : language === 'ru'
-        ? "Лосьон с рН 3,5 и содержанием АНА кислот 4%, салициловой кислоты 2% для эффективного очищения кожи лица и подготовки её к нанесению других препаратов. Мягко отшелушивает мертвые клетки"
-        : "Лосьйон з рН 3,5 та вмістом АНА кислот 4%, саліцилової кислоти 2% для ефективного очищення шкіри обличчя та підготовки її до нанесення інших препаратів. М'яко відлущує мертві клітини",
+        ? "Лосьон с рН 3,5 и содержанием АНА кислот 4%, салициловой кислоты 2% для эффективного очищения кожи лица и подготовки её к нанесению других средств. Мягко отшелушивает ороговевшие клетки"
+        : "Лосьйон з рН 3,5 та вмістом АНА кислот 4%, саліцилової кислоти 2% для ефективного очищення шкіри обличчя та підготовки її до нанесення інших засобів. М'яко відлущує ороговілі клітини",
       image: "/Renew/renew-hydration-produkt-10.jpeg",
       hoverImage: "/Renew/renew-hydration-produkt-10-detail.jpeg",
       variants: [{ volume: "200ml" }]
@@ -144,10 +144,10 @@ const Hydration = () => {
       name: "Age Reverse Mask",
       line: "Vitamin C",
       description: language === 'de'
-        ? "Cremige Maske mit hoher Konzentration an stabilem Vitamin C in Kombination mit Silizium für normale Kollagensynthese und Schutz vor schädlichen Umwelteinflüssen"
+        ? "Cremige Maske mit hoher Konzentration an stabilem Vitamin C in Kombination mit Silizium für ein frischer und elastischer wirkendes Hautbild. Antioxidative Pflege bei Belastung durch Umwelteinflüsse"
         : language === 'ru'
-        ? "Маска приятной кремообразной текстуры с высокой концентрацией витамина С в стабильной форме в сочетании с кремнием для нормального синтеза коллагена и защиты от вредного воздействия"
-        : "Маска приємної кремоподібної текстури з високою концентрацією вітаміну С у стабільній формі в поєднанні з кремнієм для нормального синтезу колагену та захисту від шкідливого впливу",
+        ? "Маска приятной кремообразной текстуры с высокой концентрацией витамина С в стабильной форме в сочетании с кремнием для более свежего и упругого вида кожи. Антиоксидантный уход при воздействии окружающей среды"
+        : "Маска приємної кремоподібної текстури з високою концентрацією вітаміну С у стабільній формі в поєднанні з кремнієм для свіжішого та пружнішого вигляду шкіри. Антиоксидантний догляд при впливі навколишнього середовища",
       image: "/Renew/renew-hydration-produkt-11.webp",
       hoverImage: "/Renew/renew-hydration-produkt-11-detail.jpeg",
       variants: [{ volume: "70ml" }]
@@ -157,10 +157,10 @@ const Hydration = () => {
       name: "Age Reverse Serum",
       line: "Vitamin C",
       description: language === 'de'
-        ? "Reichhaltiger Komplex natürlicher Extrakte und Öle mit reinem Vitamin C. Schützt die Haut vor schädlichen Umwelteinflüssen, neutralisiert freie Radikale, fördert die Kollagenproduktion"
+        ? "Reichhaltiger Komplex natürlicher Extrakte und Öle mit reinem Vitamin C. Antioxidative Pflege, die die Haut bei Belastung durch Umwelteinflüsse unterstützt und sie frischer und strahlender wirken lässt"
         : language === 'ru'
-        ? "Богатый комплекс натуральных экстрактов и масел, содержащих чистый витамин С. Защищает кожу от вредного воздействия окружающей среды, нейтрализует свободные радикалы, способствует выработке коллагена"
-        : "Багатий комплекс натуральних екстрактів та олій, що містять чистий вітамін С. Захищає шкіру від шкідливого впливу навколишнього середовища, нейтралізує вільні радикали, сприяє виробленню колагену",
+        ? "Богатый комплекс натуральных экстрактов и масел, содержащих чистый витамин С. Антиоксидантный уход, который поддерживает кожу при воздействии окружающей среды и придает ей более свежий и сияющий вид"
+        : "Багатий комплекс натуральних екстрактів та олій, що містять чистий вітамін С. Антиоксидантний догляд, який підтримує шкіру при впливі навколишнього середовища та надає їй свіжішого й сяйливішого вигляду",
       image: "/Renew/renew-hydration-produkt-12.jpeg",
       hoverImage: "/Renew/renew-hydration-produkt-12-detail.jpeg",
       variants: [{ volume: "30ml" }]
@@ -170,10 +170,10 @@ const Hydration = () => {
       name: "Age Reverse Cream",
       line: "Vitamin C",
       description: language === 'de'
-        ? "Nährende Creme mit Vitamin C enthält einzigartige Kombination aktiver Inhaltsstoffe zur schnellen Regeneration und Pflege ohne komedogene Wirkung. Erneuert die Haut, gleicht Ton und Relief aus"
+        ? "Nährende Creme mit Vitamin C und einer Kombination aktiver Inhaltsstoffe zur Pflege der Haut, laut Hersteller nicht komedogen. Für einen ebenmäßiger wirkenden Teint und ein glatteres Hautbild"
         : language === 'ru'
-        ? "Питательный крем с витамином С содержит уникальную композицию активных ингредиентов, способных быстро восстанавливать кожу и питать её без комедогенного воздействия. Обновляет кожу, выравнивает тон и рельеф"
-        : "Поживний крем з вітаміном С містить унікальну композицію активних інгредієнтів, здатних швидко відновлювати шкіру та живити її без комедогенного впливу. Оновлює шкіру, вирівнює тон та рельєф",
+        ? "Питательный крем с витамином С и композицией активных ингредиентов для ухода за кожей, по данным производителя некомедогенный. Для более ровного тона и гладкой на вид кожи"
+        : "Поживний крем з вітаміном С та композицією активних інгредієнтів для догляду за шкірою, за даними виробника некомедогенний. Для рівнішого тону та візуально гладшої шкіри",
       image: "/Renew/renew-hydration-produkt-13.jpeg",
       hoverImage: "/Renew/renew-hydration-produkt-13-detail.jpeg",
       variants: [{ volume: "50ml" }]
@@ -196,10 +196,10 @@ const Hydration = () => {
       name: language === 'de' ? "Feuchtigkeitscreme SPF-25" : language === 'ru' ? "Увлажняющий крем SPF-25" : "Зволожувальний крем SPF-25",
       line: "Vitamin C",
       description: language === 'de'
-        ? "Zarte Feuchtigkeitscreme mit angenehmem Zitrusduft zieht schnell ein ohne Fettgefühl. Hohe Konzentration an stabilem fettlöslichem Vitamin C als starkes Antioxidans. SPF-25"
+        ? "Zarte Feuchtigkeitscreme mit angenehmem Zitrusduft zieht schnell ein ohne Fettgefühl. Hohe Konzentration an stabilem fettlöslichem Vitamin C mit antioxidativen Eigenschaften. SPF-25"
         : language === 'ru'
-        ? "Нежный увлажняющий крем с приятным цитрусовым ароматом быстро впитывается, не оставляя ощущения жирности. Высокая концентрация витамина С в стабильной жирорастворимой форме как мощный антиоксидант. SPF-25"
-        : "Ніжний зволожувальний крем з приємним цитрусовим ароматом швидко вбирається, не залишаючи відчуття жирності. Висока концентрація вітаміну С у стабільній жиророзчинній формі як потужний антиоксидант. SPF-25",
+        ? "Нежный увлажняющий крем с приятным цитрусовым ароматом быстро впитывается, не оставляя ощущения жирности. Высокая концентрация витамина С в стабильной жирорастворимой форме с антиоксидантными свойствами. SPF-25"
+        : "Ніжний зволожувальний крем з приємним цитрусовим ароматом швидко вбирається, не залишаючи відчуття жирності. Висока концентрація вітаміну С у стабільній жиророзчинній формі з антиоксидантними властивостями. SPF-25",
       image: "/Renew/renew-hydration-produkt-15.png",
       hoverImage: "/Renew/renew-hydration-produkt-15-detail.jpeg",
       variants: [{ volume: "50ml" }]
