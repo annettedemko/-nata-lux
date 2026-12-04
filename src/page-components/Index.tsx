@@ -293,8 +293,8 @@ const Index = () => {
 
       <SectionDivider compact />
 
-      {/* Search Section */}
-      <section className="py-2 md:py-4 relative overflow-hidden z-10">
+      {/* Search Section: no overflow-hidden and above the next section, so the results dropdown can extend below the card */}
+      <section className="py-2 md:py-4 relative z-20">
         <div className="container mx-auto px-4 relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
