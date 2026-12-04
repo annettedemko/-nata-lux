@@ -84,12 +84,6 @@
     max-width: 100vw;
   }
 
-  /* Hide default cursor on interactive elements - only on desktop */
-  @media (hover: hover) and (pointer: fine) {
-    *, a, button, input, textarea, select, div, section, main, header, footer, nav {
-      cursor: none !important;
-    }
-  }
   
   h1, h2, h3, h4, h5, h6 {
     @apply font-heading text-brand-espresso tracking-wide;

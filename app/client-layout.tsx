@@ -12,7 +12,6 @@ import { Footer } from "@/components/Footer"
 import { FloatingButtons } from "@/components/FloatingButtons"
 import { InstagramSection } from "@/components/InstagramSection"
 import { PageParallaxBackground } from "@/components/PageParallaxBackground"
-import { GoldenCursor } from "@/components/GoldenCursor"
 import { ScrollToTop } from "@/components/ScrollToTop"
 import { CookieConsent } from "@/components/CookieConsent"
 import { Providers } from './providers'
@@ -53,7 +52,6 @@ export function ClientLayout({ children }: { children: ReactNode }) {
               <FloatingButtons />
             </div>
           </PageParallaxBackground>
-          <GoldenCursor />
           <CookieConsent />
         </LanguageProvider>
       </TooltipProvider>

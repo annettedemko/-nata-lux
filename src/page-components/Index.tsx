@@ -26,7 +26,8 @@ import {
   Phone,
   MapPin,
   ChevronLeft,
-  ChevronRight
+  ChevronRight,
+  Gift
 } from 'lucide-react';
 ;
 import { motion, AnimatePresence } from 'framer-motion';
@@ -396,7 +397,7 @@ const Index = () => {
             </div>
           </motion.div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 lg:gap-8 max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 lg:gap-8 max-w-7xl mx-auto sm:max-lg:[&>*:last-child:nth-child(odd)]:col-span-2 sm:max-lg:[&>*:last-child:nth-child(odd)]:justify-self-center sm:max-lg:[&>*:last-child:nth-child(odd)]:w-[calc(50%-0.75rem)] lg:[&>*:last-child:nth-child(3n+1)]:col-start-2">
             {serviceCategories.map((category, index) => (
               <CategoryCard
                 key={category.title}
@@ -406,69 +407,94 @@ const Index = () => {
             ))}
           </div>
 
-          {/* Massagen Promo Banner */}
+        </div>
+      </section>
+
+      <SectionDivider compact />
+
+      {/* Special offer: own section so it stands out from the service cards */}
+      <section className="py-4 md:py-8 relative z-10">
+        <div className="container mx-auto px-4 relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
-            className="mt-8 md:mt-12 max-w-4xl mx-auto"
+            className="max-w-4xl mx-auto"
           >
+            <div className="text-center mb-5 md:mb-8">
+              <span className="inline-flex items-center gap-2 bg-brand-gold text-white text-xs md:text-sm font-semibold uppercase tracking-wider px-4 py-1.5 rounded-full shadow-sm">
+                <Gift className="w-4 h-4" />
+                {language === 'de' ? 'Angebot' : language === 'ru' ? 'Акция' : 'Акція'}
+              </span>
+              <h2 className="mt-3 md:mt-4 text-xl md:text-2xl lg:text-3xl xl:text-4xl font-heading font-semibold text-brand-espresso">
+                {language === 'de' ? 'Sonderangebot' : language === 'ru' ? 'Специальное предложение' : 'Спеціальна пропозиція'}
+              </h2>
+            </div>
+
             <Link href="/massagen" className="block group">
-              <div className="relative overflow-hidden rounded-2xl glass-strong border border-brand-gold/20 p-6 md:p-8 transition-all duration-300 group-hover:border-brand-gold/40 group-hover:shadow-xl group-hover:scale-[1.01]">
-                <div className="relative z-10 flex flex-col md:flex-row items-center gap-4 md:gap-8">
-                  <div className="flex-shrink-0 w-16 h-16 md:w-20 md:h-20 rounded-full bg-brand-gold/10 flex items-center justify-center group-hover:bg-brand-gold/20 transition-colors">
-                    <Heart className="w-8 h-8 md:w-10 md:h-10 text-brand-gold" />
-                  </div>
-                  <div className="flex-grow text-center md:text-left">
-                    <div className="flex items-center justify-center md:justify-start gap-2 mb-2">
-                      <h3 className="text-xl md:text-2xl font-heading font-semibold text-brand-espresso">
-                        {language === 'de' ? 'Apparative Massagen' : language === 'ru' ? 'Аппаратные массажи' : 'Апаратні масажі'}
-                      </h3>
-                      <span className="bg-brand-gold/15 text-brand-gold text-xs font-semibold px-2.5 py-1 rounded-full uppercase tracking-wider">
-                        {language === 'de' ? 'Neu' : language === 'ru' ? 'Новинка' : 'Новинка'}
-                      </span>
+              {/* Gold gradient frame */}
+              <div className="rounded-3xl p-[2px] bg-gradient-to-br from-brand-gold via-brand-gold-light to-brand-gold shadow-lg transition-shadow duration-300 group-hover:shadow-xl">
+                <div className="relative rounded-[calc(1.5rem-2px)] glass-strong bg-white/80 p-5 pt-12 md:p-8 lg:p-10">
+                  {/* Saving badge */}
+                  <span className="absolute top-3 right-3 md:top-4 md:right-4 bg-brand-gold text-white font-heading font-bold text-sm md:text-base px-3 py-1 rounded-full shadow">
+                    −91 €
+                  </span>
+
+                  <div className="flex flex-col md:flex-row items-center gap-4 md:gap-8">
+                    <div className="flex-shrink-0 w-16 h-16 md:w-24 md:h-24 rounded-full bg-brand-gold/10 flex items-center justify-center group-hover:bg-brand-gold/20 transition-colors">
+                      <Heart className="w-8 h-8 md:w-12 md:h-12 text-brand-gold" />
                     </div>
-                    <p className="text-brand-coffee/60 text-sm md:text-base mb-3">
-                      {language === 'de'
-                        ? 'Lymphdrainage-Massage · Anti-Cellulite-Massage · Bodyforming · Glatter wirkende Haut'
-                        : language === 'ru'
-                        ? 'Лимфодренажный массаж · Антицеллюлитный массаж · Бодиформинг · Более гладкий вид кожи'
-                        : 'Лімфодренажний масаж · Антицелюлітний масаж · Бодіформінг · Гладкіший вигляд шкіри'}
-                    </p>
-                    <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4">
-                      <span className="text-brand-gold font-heading font-bold text-2xl md:text-3xl">
-                        79 €
-                        <span className="text-brand-coffee/50 text-sm font-normal ml-1">
-                          {language === 'de' ? '/ Behandlung' : language === 'ru' ? '/ процедура' : '/ процедура'}
+
+                    <div className="flex-grow text-center md:text-left">
+                      <div className="flex flex-wrap items-center justify-center md:justify-start gap-2 mb-2">
+                        <h3 className="text-xl md:text-2xl lg:text-3xl font-heading font-semibold text-brand-espresso">
+                          {language === 'de' ? 'Apparative Massagen' : language === 'ru' ? 'Аппаратные массажи' : 'Апаратні масажі'}
+                        </h3>
+                        <span className="bg-brand-gold/15 text-brand-gold text-xs font-semibold px-2.5 py-1 rounded-full uppercase tracking-wider">
+                          {language === 'de' ? 'Neu' : language === 'ru' ? 'Новинка' : 'Новинка'}
                         </span>
-                      </span>
-                      <span className="bg-brand-gold/10 text-brand-espresso text-xs md:text-sm font-medium px-4 py-1.5 rounded-full border border-brand-gold/20">
+                      </div>
+                      <p className="text-brand-coffee/70 text-sm md:text-base mb-4 md:mb-5">
                         {language === 'de'
-                          ? '10 Sitzungen = 699 € (91 € Rabatt!)'
+                          ? 'Lymphdrainage-Massage · Anti-Cellulite-Massage · Bodyforming · Glatter wirkende Haut'
                           : language === 'ru'
-                          ? '10 сеансов = 699 € (скидка 91 €!)'
-                          : '10 сеансів = 699 € (знижка 91 €!)'}
-                      </span>
+                          ? 'Лимфодренажный массаж · Антицеллюлитный массаж · Бодиформинг · Более гладкий вид кожи'
+                          : 'Лімфодренажний масаж · Антицелюлітний масаж · Бодіформінг · Гладкіший вигляд шкіри'}
+                      </p>
+
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div className="rounded-2xl bg-white/70 border border-brand-gold/15 px-4 py-3">
+                          <div className="text-xs uppercase tracking-wider text-brand-coffee/60">
+                            {language === 'de' ? 'Einzelbehandlung' : language === 'ru' ? 'Разовая процедура' : 'Разова процедура'}
+                          </div>
+                          <div className="font-heading font-bold text-2xl md:text-3xl text-brand-espresso">79 €</div>
+                        </div>
+                        <div className="rounded-2xl bg-brand-gold/10 border-2 border-brand-gold/40 px-4 py-3">
+                          <div className="text-xs uppercase tracking-wider text-brand-gold font-semibold">
+                            {language === 'de' ? '10er-Kurs' : language === 'ru' ? 'Курс из 10 процедур' : 'Курс із 10 процедур'}
+                          </div>
+                          <div className="font-heading font-bold text-2xl md:text-3xl text-brand-gold">
+                            699 €
+                            <span className="ml-2 align-middle text-sm font-sans font-normal text-brand-coffee/60">
+                              {language === 'de' ? 'statt 790 €' : language === 'ru' ? 'вместо 790 €' : 'замість 790 €'}
+                            </span>
+                          </div>
+                        </div>
+                      </div>
                     </div>
                   </div>
-                  <div className="flex-shrink-0 hidden md:block">
-                    <div className="w-10 h-10 rounded-full bg-brand-gold/10 flex items-center justify-center group-hover:bg-brand-gold/20 transition-colors">
-                      <ChevronRight className="w-5 h-5 text-brand-gold group-hover:translate-x-0.5 transition-transform" />
-                    </div>
+
+                  <div className="mt-5 md:mt-6 flex justify-center md:justify-end">
+                    <span className="inline-flex w-full md:w-auto items-center justify-center gap-2 rounded-full bg-brand-gold text-white font-medium px-6 py-3 min-h-[44px] transition-colors group-hover:bg-brand-gold/90">
+                      {language === 'de' ? 'Mehr erfahren' : language === 'ru' ? 'Подробнее' : 'Детальніше'}
+                      <ChevronRight className="w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
+                    </span>
                   </div>
                 </div>
-                <p className="relative z-10 text-center text-brand-gold/70 text-xs md:text-sm mt-3 font-medium">
-                  {language === 'de'
-                    ? 'Sparen Sie 91 € mit dem 10er-Kurs!'
-                    : language === 'ru'
-                    ? 'Сэкономьте 91 € с курсом из 10 процедур!'
-                    : 'Заощадьте 91 € з курсом із 10 процедур!'}
-                </p>
               </div>
             </Link>
           </motion.div>
-
         </div>
       </section>
 
