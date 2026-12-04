@@ -93,7 +93,7 @@ export const searchIndex: SearchItem[] = [
     },
     category: CAT.lash,
     keywords: [
-      'wimpernentfernung', 'wimpern entfernen', 'wimpern entfernung', 'wimpernverlängerung entfernen', 'lash removal', 'extensions entfernen',
+      'wimpernentfernung', 'wimpern entfernen', 'wimpern entfernung', 'wimpernverlängerung entfernen', 'extensions entfernen',
       'снятие ресниц', 'снять ресницы', 'снятие наращивания', 'зняття вій', 'зняти вії', 'зняття нарощування',
     ],
   },
