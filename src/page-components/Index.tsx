@@ -291,10 +291,10 @@ const Index = () => {
       {/* Hero Section with Parallax */}
       <HeroSection />
 
-      <SectionDivider />
+      <SectionDivider compact />
 
       {/* Search Section */}
-      <section className="py-4 pb-8 md:py-9 md:pb-32 relative overflow-hidden z-10">
+      <section className="py-2 md:py-4 relative overflow-hidden z-10">
         <div className="container mx-auto px-4 relative z-10">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
@@ -321,7 +321,7 @@ const Index = () => {
                 ? 'Поиск по всему нашему ассортименту бьюти-услуг'
                 : 'Пошук по всьому нашому асортименту б’юті-послуг'}
               </p>
-              <div className="max-w-xl mx-auto mb-6 md:mb-8">
+              <div className="max-w-xl mx-auto">
                 <SearchBar />
               </div>
             </div>
@@ -329,7 +329,7 @@ const Index = () => {
         </div>
       </section>
 
-      <SectionDivider />
+      <SectionDivider compact />
 
       {/* Service Categories */}
       <section className="py-6 md:py-11 relative overflow-hidden z-10">

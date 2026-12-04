@@ -88,7 +88,7 @@ export const SearchBar = ({ autoFocus = false, onNavigate }: SearchBarProps = {}
             autoFocus={autoFocus}
             aria-label={t('search.placeholder')}
             placeholder={t('search.placeholder')}
-            className="w-full pl-14 pr-12 py-4 rounded-3xl bg-white/95 backdrop-blur-xl border-2 transition-all duration-300 font-medium text-base"
+            className="block w-full pl-14 pr-12 py-4 rounded-3xl bg-white/95 backdrop-blur-xl border-2 transition-all duration-300 font-medium text-base"
             style={{
               borderColor: isOpen ? 'rgba(197,151,80,0.4)' : 'rgba(197,151,80,0.15)',
               boxShadow: isOpen

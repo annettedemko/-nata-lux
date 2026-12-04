@@ -18,7 +18,7 @@ export const HeroSection = () => {
       className="relative min-h-[100dvh] flex items-center justify-center overflow-hidden z-10 font-sans"
     >
       {/* Content */}
-      <div className="container mx-auto px-4 md:px-6 lg:px-8 relative z-20 py-12 md:py-32">
+      <div className="container mx-auto px-4 md:px-6 lg:px-8 relative z-20 pt-12 pb-6 md:pt-32 md:pb-10">
         <div className="max-w-4xl mx-auto lg:ml-auto lg:mr-8 text-center lg:text-right">
 
           {/* Logo - эффект возрождения с золотой пылью */}

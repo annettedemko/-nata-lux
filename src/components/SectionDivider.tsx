@@ -2,9 +2,10 @@
 
 import { motion } from 'framer-motion';
 
-export const SectionDivider = () => {
+/** compact: shorter beam for tightly related sections (home hero → search → services) */
+export const SectionDivider = ({ compact = false }: { compact?: boolean }) => {
   return (
-    <div className="relative w-full h-16 md:h-40 overflow-hidden my-4 md:my-8">
+    <div className={`relative w-full overflow-hidden ${compact ? 'h-12 md:h-20 my-1 md:my-2' : 'h-16 md:h-40 my-4 md:my-8'}`}>
       {/* Soft golden light beam from top - more visible */}
       <motion.div
         initial={{ opacity: 0, scaleY: 0 }}
