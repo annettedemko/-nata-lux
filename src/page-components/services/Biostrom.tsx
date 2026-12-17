@@ -4,9 +4,23 @@ import { ServicePageLayout } from '@/components/ServicePageLayout';
 import { Activity, Droplet, Sun, Zap } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { ServiceCard } from '@/components/ServiceCard';
+import { ProcedureSchema } from '@/components/ProcedureSchema';
 
 const Biostrom = () => {
   const { language } = useLanguage();
+  // Procedure photo
+  const SchemaSection = () => (
+    <ProcedureSchema
+      germanImages={['/anti-aging-ergebnis.webp']}
+      russianImages={['/anti-aging-ergebnis.webp']}
+      ukrainianImages={['/anti-aging-ergebnis.webp']}
+      altTextGerman="Mikrostrom-Behandlung im Gesicht mit Elektroden und Goldmaske"
+      altTextRussian="Микротоковая процедура для лица с электродами и золотой маской"
+      altTextUkrainian="Мікрострумова процедура для обличчя з електродами та золотою маскою"
+      scale={0.67}
+    />
+  );
+
   // Custom section for recommended combinations
   const RecommendedServices = () => (
     <div className="mt-12">
@@ -168,6 +182,7 @@ const Biostrom = () => {
           description: 'Щоб результат зберігався якомога довше, ви отримаєте індивідуальні рекомендації з догляду вдома та план наступних процедур.'
         }
       ]}
+      procedureSchema={<SchemaSection />}
       priceSection="apparative-antiaging"
       contraindications={language === 'de' ? [
         'Schwangerschaft',
