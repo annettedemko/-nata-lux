@@ -4,23 +4,9 @@ import { ServicePageLayout } from '@/components/ServicePageLayout';
 import { Activity, Droplet, Sun, Zap } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { ServiceCard } from '@/components/ServiceCard';
-import { ProcedureSchema } from '@/components/ProcedureSchema';
 
 const Biostrom = () => {
   const { language } = useLanguage();
-  // Schema section
-  const SchemaSection = () => (
-    <ProcedureSchema
-      germanImages={['/biostrom-zertifikat-muenchen.webp']}
-      russianImages={['/biostrom-lichttherapie.webp']}
-      ukrainianImages={['/biostrom-lichttherapie-ua.webp']}
-      altTextGerman="Mikrostrom-Behandlung Schema"
-      altTextRussian="Схема микротоковой процедуры"
-      altTextUkrainian="Схема мікрострумової процедури"
-      scale={0.67}
-    />
-  );
-
   // Custom section for recommended combinations
   const RecommendedServices = () => (
     <div className="mt-12">
@@ -182,7 +168,6 @@ const Biostrom = () => {
           description: 'Щоб результат зберігався якомога довше, ви отримаєте індивідуальні рекомендації з догляду вдома та план наступних процедур.'
         }
       ]}
-      procedureSchema={<SchemaSection />}
       priceSection="apparative-antiaging"
       contraindications={language === 'de' ? [
         'Schwangerschaft',
