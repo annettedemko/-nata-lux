@@ -109,8 +109,9 @@ export const ProcedureSchema = ({
         {/* Scale wrapper - only applies on desktop */}
         <div
           style={isDesktop && scale !== 1 ? {
-            transform: `scale(${scale})`,
-            transformOrigin: 'top center'
+            maxWidth: `${scale * 100}%`,
+            marginLeft: 'auto',
+            marginRight: 'auto'
           } : undefined}
         >
           {images.map((imagePath, index) => (

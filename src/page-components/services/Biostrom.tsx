@@ -11,12 +11,12 @@ const Biostrom = () => {
   // Procedure photo
   const SchemaSection = () => (
     <ProcedureSchema
-      germanImages={['/mikrostrom-behandlung-goldmaske.webp']}
-      russianImages={['/mikrostrom-behandlung-goldmaske.webp']}
-      ukrainianImages={['/mikrostrom-behandlung-goldmaske.webp']}
-      altTextGerman="Mikrostrom-Behandlung im Gesicht mit Elektroden und Goldmaske"
-      altTextRussian="Микротоковая процедура для лица с электродами и золотой маской"
-      altTextUkrainian="Мікрострумова процедура для обличчя з електродами та золотою маскою"
+      germanImages={['/mikrostrom-behandlung-gesicht.webp']}
+      russianImages={['/mikrostrom-behandlung-gesicht.webp']}
+      ukrainianImages={['/mikrostrom-behandlung-gesicht.webp']}
+      altTextGerman="Mikrostrom-Behandlung im Gesicht mit Kugelelektroden"
+      altTextRussian="Микротоковая процедура для лица с электродами-шариками"
+      altTextUkrainian="Мікрострумова процедура для обличчя з електродами-кульками"
       scale={0.67}
     />
   );
